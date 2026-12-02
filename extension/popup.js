@@ -1,376 +1,914 @@
-'use strict';
+import { buildLaunchUrl, validatePublicImageUrl } from './lib/launch-url.js';
+import {
+  clearRecents,
+  isIncognitoContext,
+  loadAllState,
+  normalizeLocale,
+  recordRecent,
+  setLocale,
+  toggleFavorite,
+} from './lib/state.js';
 
-const STORAGE_LANG_KEY = 'angrydance_ext_locale';
-const HELPER_BASE_URL =
-  'https://angrydance.com/?utm_source=chrome_extension&utm_medium=popup_helper';
-const MAX_IMAGE_URL_LENGTH = 1800;
+const SVG_NS = 'http://www.w3.org/2000/svg';
 
-const DICTIONARY = {
-  en: {
-    langAttr: 'en',
-    headerBadge: 'AI VIDEO LAUNCHER',
-    headerSubtitle: 'One-click AI dance, pet motion & daily trend radar',
-    heroTag: 'STUDIO',
-    cardStudioTitle: 'Studio Generator',
-    cardStudioDesc: 'Upload any portrait or character photo & pick motion',
-    cardStudioCta: 'Open Studio',
-    sectionEffects: 'POPULAR EFFECTS & RADAR',
-    cardDogTitle: 'Dog & Pet Dance AI',
-    cardDogDesc: 'Turn dog & cat photos into viral dance clips',
-    cardDogTag: 'HOT',
-    cardHugTitle: 'AI Hug Video',
-    cardHugDesc: 'Animate single or duo photos into a warm embrace',
-    cardHugTag: 'WARM',
-    cardImg2VidTitle: 'Image to Video',
-    cardImg2VidDesc: 'Cinematic camera & character motion from 1 photo',
-    cardImg2VidTag: 'TOOL',
-    cardTrendsTitle: 'Daily Viral AI Trend Radar',
-    cardTrendsDesc: 'Live TikTok, Reels & Shorts AI video trend tracker',
-    cardTrendsTag: 'LIVE',
-    quickImageLabel: 'IMAGE URL QUICK LAUNCH',
-    quickImagePlaceholder: 'Paste image URL (https://...) to animate',
-    quickImageBtn: 'Animate',
-    quickImageInvalid: 'Please enter a valid http:// or https:// image URL.',
-    tipRightClick:
-      'Tip: Right-click any web image → “Make This Photo Dance with Angry Dance AI”',
-    footerHome: 'AngryDance.com',
-    footerEffects: 'All Effects',
-    footerTools: 'Free Tools',
-    footerInvite: 'Free Credits',
-    footerPrivacy: 'Privacy',
-  },
-  zh_CN: {
-    langAttr: 'zh-CN',
-    headerBadge: 'AI 视频工作台',
-    headerSubtitle: '一键启动 AI 跳舞、萌宠动效与每日热梗雷达',
-    heroTag: '创作台',
-    cardStudioTitle: 'Studio 创作工作台',
-    cardStudioDesc: '上传人像或角色照片，自由定制舞蹈动作与镜头表现',
-    cardStudioCta: '打开工作台',
-    sectionEffects: '热门特效与趋势雷达',
-    cardDogTitle: '狗狗与宠物跳舞 AI',
-    cardDogDesc: '让猫狗萌宠照片秒变魔性卡点跳舞短视频',
-    cardDogTag: '爆款',
-    cardHugTitle: 'AI 温暖拥抱视频',
-    cardHugDesc: '将单人或双人照片自然驱动为温情拥抱短片',
-    cardHugTag: '温情',
-    cardImg2VidTitle: '图生视频工具',
-    cardImg2VidDesc: '单张静态图片一键生成电影级运镜与自然动态',
-    cardImg2VidTag: '工具',
-    cardTrendsTitle: '每日爆款 AI 热梗雷达',
-    cardTrendsDesc: '每日追踪 TikTok、Reels 与 Shorts 飙升 AI 视频玩法',
-    cardTrendsTag: '实时',
-    quickImageLabel: '图片链接直达生成',
-    quickImagePlaceholder: '粘贴网页图片链接 (https://...) 直达创作台',
-    quickImageBtn: '去生成',
-    quickImageInvalid: '请输入有效的 http:// 或 https:// 图片链接。',
-    tipRightClick:
-      '提示：在任意网页图片上右键 → 选择「使用 Angry Dance AI 让这张照片跳起来」',
-    footerHome: '官方网站',
-    footerEffects: '全部特效',
-    footerTools: '免费工具',
-    footerInvite: '邀请得积分',
-    footerPrivacy: '隐私政策',
-  },
-  ja: {
-    langAttr: 'ja',
-    headerBadge: 'AI 動画ランチャー',
-    headerSubtitle: 'ワンクリックでAIダンス・ペット動画・トレンド確認',
-    heroTag: 'スタジオ',
-    cardStudioTitle: 'スタジオ生成ツール',
-    cardStudioDesc: '人物やキャラの写真をアップロードしてダンス生成',
-    cardStudioCta: 'スタジオを開く',
-    sectionEffects: '人気エフェクト＆トレンド',
-    cardDogTitle: '犬＆ペットダンス AI',
-    cardDogDesc: '愛犬・愛猫の写真をかわいいダンス動画に変換',
-    cardDogTag: '人気',
-    cardHugTitle: 'AI ハグ動画',
-    cardHugDesc: '1〜2枚の写真を温かいハグ動画へアニメーション化',
-    cardHugTag: '感動',
-    cardImg2VidTitle: '画像から動画生成',
-    cardImg2VidDesc: '1枚の静止画から映画のようなカメラモーションを生成',
-    cardImg2VidTag: 'ツール',
-    cardTrendsTitle: '毎日の AI トレンドレーダー',
-    cardTrendsDesc: 'TikTok・Reels・Shorts の急上昇AI動画を追跡',
-    cardTrendsTag: 'LIVE',
-    quickImageLabel: '画像 URL クイック起動',
-    quickImagePlaceholder: '画像 URL (https://...) を貼り付けて起動',
-    quickImageBtn: '作成',
-    quickImageInvalid:
-      '有効な http:// または https:// の画像 URL を入力してください。',
-    tipRightClick:
-      'ヒント：Web上の画像を右クリック →「Angry Dance AI でこの写真を踊らせる」',
-    footerHome: '公式サイト',
-    footerEffects: '全エフェクト',
-    footerTools: '無料ツール',
-    footerInvite: '無料クレジット',
-    footerPrivacy: 'プライバシー',
-  },
-  ko: {
-    langAttr: 'ko',
-    headerBadge: 'AI 비디오 런처',
-    headerSubtitle: '원클릭 AI 댄스, 반려동물 모션 & 실시간 트렌드',
-    heroTag: '스튜디오',
-    cardStudioTitle: '스튜디오 생성기',
-    cardStudioDesc: '인물·캐릭터 사진 업로드 후 원하는 댄스 모션 선택',
-    cardStudioCta: '스튜디오 열기',
-    sectionEffects: '인기 이펙트 & 트렌드 레이더',
-    cardDogTitle: '강아지 & 반려동물 춤 AI',
-    cardDogDesc: '강아지·고양이 사진을 귀여운 댄스 숏폼으로 변환',
-    cardDogTag: '인기',
-    cardHugTitle: 'AI 포옹 비디오',
-    cardHugDesc: '사진 속 인물을 따뜻한 포옹 영상으로 자연스럽게 연결',
-    cardHugTag: '감동',
-    cardImg2VidTitle: '이미지 투 비디오',
-    cardImg2VidDesc: '사진 한 장으로 시네마틱 카메라 무빙과 모션 생성',
-    cardImg2VidTag: '도구',
-    cardTrendsTitle: '실시간 바이럴 AI 트렌드 레이더',
-    cardTrendsDesc: '틱톡, 릴스, 쇼츠 급상승 AI 영상 포맷 추적',
-    cardTrendsTag: 'LIVE',
-    quickImageLabel: '이미지 URL 빠른 실행',
-    quickImagePlaceholder: '이미지 URL(https://...) 붙여넣기',
-    quickImageBtn: '생성',
-    quickImageInvalid:
-      '유효한 http:// 또는 https:// 이미지 URL을 입력해 주세요.',
-    tipRightClick:
-      '팁: 웹 이미지 우클릭 → ‘Angry Dance AI로 이 사진을 춤추게 만들기’ 선택',
-    footerHome: '공식 사이트',
-    footerEffects: '전체 효과',
-    footerTools: '무료 도구',
-    footerInvite: '무료 크레딧',
-    footerPrivacy: '개인정보',
-  },
-  es: {
-    langAttr: 'es',
-    headerBadge: 'LANZADOR DE VIDEO IA',
-    headerSubtitle: 'Baile IA en un clic, mascotas y radar de tendencias',
-    heroTag: 'ESTUDIO',
-    cardStudioTitle: 'Generador de Estudio',
-    cardStudioDesc: 'Sube cualquier retrato o personaje y elige el baile',
-    cardStudioCta: 'Abrir Estudio',
-    sectionEffects: 'EFECTOS POPULARES Y RADAR',
-    cardDogTitle: 'Baile de Perros y Mascotas IA',
-    cardDogDesc: 'Convierte fotos de perros y gatos en clips de baile',
-    cardDogTag: 'TOP',
-    cardHugTitle: 'Video de Abrazo con IA',
-    cardHugDesc: 'Anima fotos individuales o en pareja en un abrazo',
-    cardHugTag: 'CÁLIDO',
-    cardImg2VidTitle: 'Imagen a Video',
-    cardImg2VidDesc: 'Movimiento cinematográfico a partir de una sola foto',
-    cardImg2VidTag: 'IA',
-    cardTrendsTitle: 'Radar Diario de Tendencias IA',
-    cardTrendsDesc: 'Tendencias en vivo de TikTok, Reels y Shorts',
-    cardTrendsTag: 'VIVO',
-    quickImageLabel: 'LANZAR CON URL DE IMAGEN',
-    quickImagePlaceholder: 'Pega la URL de la imagen (https://...)',
-    quickImageBtn: 'Animar',
-    quickImageInvalid:
-      'Introduce una URL de imagen válida con http:// o https://.',
-    tipRightClick:
-      'Consejo: Clic derecho en cualquier imagen → “Hacer bailar esta foto con Angry Dance AI”',
-    footerHome: 'AngryDance.com',
-    footerEffects: 'Efectos',
-    footerTools: 'Herramientas',
-    footerInvite: 'Créditos Gratis',
-    footerPrivacy: 'Privacidad',
-  },
-  pt_BR: {
-    langAttr: 'pt-BR',
-    headerBadge: 'ATALHO DE VÍDEO IA',
-    headerSubtitle: 'Dança IA em um clique, pets e radar de tendências',
-    heroTag: 'ESTÚDIO',
-    cardStudioTitle: 'Gerador do Estúdio',
-    cardStudioDesc: 'Envie qualquer retrato ou personagem e escolha o movimento',
-    cardStudioCta: 'Abrir Estúdio',
-    sectionEffects: 'EFEITOS POPULARES E RADAR',
-    cardDogTitle: 'Dança de Cachorro e Pet IA',
-    cardDogDesc: 'Transforme fotos de cães e gatos em vídeos dançando',
-    cardDogTag: 'ALTA',
-    cardHugTitle: 'Vídeo de Abraço com IA',
-    cardHugDesc: 'Anime fotos em um abraço emocionante e realista',
-    cardHugTag: 'AFETO',
-    cardImg2VidTitle: 'Imagem para Vídeo',
-    cardImg2VidDesc: 'Movimento cinematográfico a partir de uma única foto',
-    cardImg2VidTag: 'IA',
-    cardTrendsTitle: 'Radar Diário de Tendências IA',
-    cardTrendsDesc: 'Tendências ao vivo do TikTok, Reels e Shorts',
-    cardTrendsTag: 'VIVO',
-    quickImageLabel: 'ABRIR COM URL DE IMAGEM',
-    quickImagePlaceholder: 'Cole a URL da imagem (https://...)',
-    quickImageBtn: 'Animar',
-    quickImageInvalid:
-      'Insira uma URL de imagem válida com http:// ou https://.',
-    tipRightClick:
-      'Dica: Clique direito em qualquer imagem → “Fazer esta foto dançar com Angry Dance AI”',
-    footerHome: 'AngryDance.com',
-    footerEffects: 'Efeitos',
-    footerTools: 'Ferramentas',
-    footerInvite: 'Créditos Grátis',
-    footerPrivacy: 'Privacidade',
-  },
+const HELPER_EFFECT_KEYS = Object.freeze({
+  'angry-dance': 'ctxAngryDance',
+  'christmas-dance-ai': 'ctxChristmasDance',
+  'jingle-bell-rock-dance-ai': 'ctxJingleBellRock',
+  'dog-dance-ai': 'ctxDogDance',
+  'ai-hug-video': 'ctxAiHug',
+  studio: 'ctxQuickStudio',
+});
+
+/** @type {Map<string, Record<string, { message: string }>>} */
+const localeCache = new Map();
+
+/** @type {{ locale: string, messages: Record<string, { message: string }>, catalog: any, favorites: string[], recents: Array<{ id: string, ts: number }>, activeTab: string, activeCategory: string, searchQuery: string, selectedHelperEffect: string }} */
+const app = {
+  locale: 'en',
+  messages: {},
+  catalog: null,
+  favorites: [],
+  recents: [],
+  activeTab: 'studio',
+  activeCategory: 'all',
+  searchQuery: '',
+  selectedHelperEffect: 'angry-dance',
 };
 
-function normalizeUiLanguage(raw) {
-  if (!raw || typeof raw !== 'string') return 'en';
-  const low = raw.toLowerCase();
-  if (low.startsWith('zh')) return 'zh_CN';
-  if (low.startsWith('ja')) return 'ja';
-  if (low.startsWith('ko')) return 'ko';
-  if (low.startsWith('es')) return 'es';
-  if (low.startsWith('pt')) return 'pt_BR';
-  return 'en';
+let toastTimer = null;
+
+/**
+ * Resolves an extension-packaged asset URL safely.
+ *
+ * @param {string} relPath
+ * @returns {string}
+ */
+function assetUrl(relPath) {
+  if (
+    typeof chrome !== 'undefined' &&
+    chrome.runtime &&
+    typeof chrome.runtime.getURL === 'function'
+  ) {
+    return chrome.runtime.getURL(relPath);
+  }
+  return `./${relPath}`;
 }
 
-function detectInitialLocale() {
+/**
+ * Loads `_locales/<locale>/messages.json` directly from packaged extension assets.
+ *
+ * @param {string} locale
+ * @returns {Promise<Record<string, { message: string }>>}
+ */
+async function loadLocaleMessages(locale) {
+  const safe = normalizeLocale(locale);
+  if (localeCache.has(safe)) {
+    return localeCache.get(safe) || {};
+  }
+
   try {
-    const saved = window.localStorage.getItem(STORAGE_LANG_KEY);
-    if (saved && Object.prototype.hasOwnProperty.call(DICTIONARY, saved)) {
-      return saved;
-    }
+    const res = await fetch(assetUrl(`_locales/${safe}/messages.json`));
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    localeCache.set(safe, data);
+    return data;
   } catch {
-    // Ignore storage read errors in restricted contexts.
-  }
-
-  const uiLang =
-    (typeof chrome !== 'undefined' &&
-      chrome.i18n &&
-      typeof chrome.i18n.getUILanguage === 'function' &&
-      chrome.i18n.getUILanguage()) ||
-    navigator.language ||
-    'en';
-
-  return normalizeUiLanguage(uiLang);
-}
-
-let currentLocale = detectInitialLocale();
-
-function applyLocale(locale) {
-  currentLocale = Object.prototype.hasOwnProperty.call(DICTIONARY, locale)
-    ? locale
-    : 'en';
-  const messages = DICTIONARY[currentLocale];
-  document.documentElement.lang = messages.langAttr || 'en';
-
-  document.querySelectorAll('[data-i18n]').forEach((el) => {
-    const key = el.getAttribute('data-i18n');
-    if (key && messages[key]) {
-      el.textContent = messages[key];
+    if (safe !== 'en') {
+      return loadLocaleMessages('en');
     }
-  });
-
-  document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-    const key = el.getAttribute('data-i18n-placeholder');
-    if (key && messages[key]) {
-      el.setAttribute('placeholder', messages[key]);
-    }
-  });
-
-  const selectEl = document.getElementById('lang-select');
-  if (selectEl && selectEl.value !== currentLocale) {
-    selectEl.value = currentLocale;
-  }
-
-  const errorEl = document.getElementById('helper-error');
-  if (errorEl && !errorEl.hidden) {
-    errorEl.textContent = messages.quickImageInvalid;
+    return {};
   }
 }
 
-function localizeSiteHref(rawHref, locale) {
-  const prefixMap = {
-    en: '',
-    zh_CN: '/zh',
-    ja: '/ja',
-    ko: '/ko',
-    es: '/es',
-    pt_BR: '/pt',
+/**
+ * Loads the offline template & tools catalog (`data/catalog.json`).
+ *
+ * @returns {Promise<any>}
+ */
+async function loadCatalog() {
+  const res = await fetch(assetUrl('data/catalog.json'));
+  if (!res.ok) {
+    throw new Error(`Failed to load catalog: HTTP ${res.status}`);
+  }
+  return res.json();
+}
+
+/**
+ * Looks up a message from the active locale bundle.
+ *
+ * @param {string} key
+ * @param {string} [fallback]
+ * @returns {string}
+ */
+function t(key, fallback = '') {
+  const entry = app.messages && app.messages[key];
+  if (entry && typeof entry.message === 'string') {
+    return entry.message;
+  }
+  return fallback;
+}
+
+/**
+ * Picks the localized text from a catalog map (`{ en, zh_CN, ja, ko, es, pt_BR }`).
+ *
+ * @param {Record<string, string> | undefined} map
+ * @returns {string}
+ */
+function pickLocalized(map) {
+  if (!map || typeof map !== 'object') return '';
+  return map[app.locale] || map.en || '';
+}
+
+/**
+ * Displays a brief accessible status toast at the bottom of the popup.
+ *
+ * @param {string} text
+ */
+function showToast(text) {
+  const toastEl = document.getElementById('toast');
+  if (!toastEl) return;
+  toastEl.textContent = text;
+  toastEl.hidden = false;
+  toastEl.classList.add('is-visible');
+
+  if (toastTimer) {
+    clearTimeout(toastTimer);
+  }
+  toastTimer = setTimeout(() => {
+    toastEl.classList.remove('is-visible');
+    toastEl.hidden = true;
+  }, 2200);
+}
+
+/**
+ * Creates a crisp inline SVG icon via DOM APIs (zero innerHTML).
+ *
+ * @param {string} name
+ * @returns {SVGSVGElement}
+ */
+function createIconSvg(name) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 20 20');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('aria-hidden', 'true');
+
+  const add = (tag, attrs) => {
+    const node = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      node.setAttribute(k, String(v));
+    }
+    svg.appendChild(node);
   };
-  const prefix = prefixMap[locale] || '';
-  if (!prefix) return rawHref;
-  try {
-    const u = new URL(rawHref);
-    if (u.origin !== 'https://angrydance.com') return rawHref;
-    u.pathname =
-      u.pathname === '/' ? prefix : `${prefix}${u.pathname}`;
-    return u.href;
-  } catch {
-    return rawHref;
+
+  switch (name) {
+    case 'paw':
+      add('circle', { cx: 6.2, cy: 6.5, r: 1.7, fill: 'currentColor' });
+      add('circle', { cx: 13.8, cy: 6.5, r: 1.7, fill: 'currentColor' });
+      add('circle', { cx: 4, cy: 10.5, r: 1.4, fill: 'currentColor' });
+      add('circle', { cx: 16, cy: 10.5, r: 1.4, fill: 'currentColor' });
+      add('path', {
+        d: 'M10 9.5C7.6 9.5 6 11.4 6 13.4C6 14.9 7.2 16 8.7 16H11.3C12.8 16 14 14.9 14 13.4C14 11.4 12.4 9.5 10 9.5Z',
+        fill: 'currentColor',
+      });
+      break;
+    case 'heart':
+      add('path', {
+        d: 'M10 16.2C10 16.2 3.8 12.3 3.8 7.8C3.8 5.8 5.4 4.3 7.3 4.3C8.5 4.3 9.5 4.9 10 5.8C10.5 4.9 11.5 4.3 12.7 4.3C14.6 4.3 16.2 5.8 16.2 7.8C16.2 12.3 10 16.2 10 16.2Z',
+        fill: 'currentColor',
+      });
+      break;
+    case 'music':
+      add('path', {
+        d: 'M8 14.8V5.2L15.5 3.8V13.2',
+        stroke: 'currentColor',
+        'stroke-width': 1.8,
+        'stroke-linecap': 'round',
+        'stroke-linejoin': 'round',
+      });
+      add('circle', { cx: 6.2, cy: 14.8, r: 2, fill: 'currentColor' });
+      add('circle', { cx: 13.7, cy: 13.2, r: 2, fill: 'currentColor' });
+      break;
+    case 'bolt':
+      add('path', {
+        d: 'M11.2 2.8L5 11H10L8.8 17.2L15 9H10L11.2 2.8Z',
+        fill: 'currentColor',
+      });
+      break;
+    case 'film':
+      add('rect', {
+        x: 3,
+        y: 4.5,
+        width: 14,
+        height: 11,
+        rx: 2.4,
+        stroke: 'currentColor',
+        'stroke-width': 1.7,
+      });
+      add('path', {
+        d: 'M8.5 7.8L12.8 10L8.5 12.2V7.8Z',
+        fill: 'currentColor',
+      });
+      break;
+    case 'frame':
+      add('rect', {
+        x: 3.2,
+        y: 4.2,
+        width: 13.6,
+        height: 11.6,
+        rx: 2.2,
+        stroke: 'currentColor',
+        'stroke-width': 1.7,
+      });
+      add('circle', { cx: 7.4, cy: 8.2, r: 1.3, fill: 'currentColor' });
+      add('path', {
+        d: 'M4.5 14L8.5 10.6L11.2 13L13.4 11.2L15.6 14',
+        stroke: 'currentColor',
+        'stroke-width': 1.6,
+        'stroke-linecap': 'round',
+        'stroke-linejoin': 'round',
+      });
+      break;
+    case 'star':
+      add('path', {
+        d: 'M10 2.6L12.2 7.1L17.2 7.8L13.6 11.3L14.5 16.3L10 13.9L5.5 16.3L6.4 11.3L2.8 7.8L7.8 7.1L10 2.6Z',
+        stroke: 'currentColor',
+        'stroke-width': 1.6,
+        'stroke-linejoin': 'round',
+        fill: 'var(--star-fill, none)',
+      });
+      break;
+    case 'sparkle':
+    default:
+      add('path', {
+        d: 'M10 2.8L11.8 8.2L17.2 10L11.8 11.8L10 17.2L8.2 11.8L2.8 10L8.2 8.2L10 2.8Z',
+        fill: 'currentColor',
+      });
+      break;
   }
+
+  return svg;
 }
 
-function openExternalUrl(url) {
-  const localized = localizeSiteHref(url, currentLocale);
+/**
+ * Opens an already-resolved external URL in a new Chrome tab (or window fallback).
+ *
+ * @param {string} resolvedUrl
+ */
+function openResolvedUrl(resolvedUrl) {
   if (
     typeof chrome !== 'undefined' &&
     chrome.tabs &&
     typeof chrome.tabs.create === 'function'
   ) {
-    chrome.tabs.create({ url: localized });
+    chrome.tabs.create({ url: resolvedUrl });
     window.close();
   } else {
-    window.open(localized, '_blank', 'noopener,noreferrer');
+    window.open(resolvedUrl, '_blank', 'noopener,noreferrer');
   }
 }
 
-function parsePublicHttpImageUrl(rawValue) {
-  if (typeof rawValue !== 'string') {
-    return null;
-  }
-  const trimmed = rawValue.trim();
-  if (!trimmed || trimmed.length > MAX_IMAGE_URL_LENGTH) {
-    return null;
-  }
-  try {
-    const parsed = new URL(trimmed);
-    if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
-      return parsed.href;
+/**
+ * Attaches click behavior to a launch anchor while keeping its real `href` intact
+ * for middle-click, Ctrl/Cmd+click, and copy-link.
+ *
+ * @param {HTMLAnchorElement} anchor
+ * @param {string} [trackId]
+ */
+function bindLaunchAnchor(anchor, trackId) {
+  anchor.addEventListener('click', (event) => {
+    const isModifiedClick =
+      event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0;
+
+    if (trackId) {
+      void recordRecent(trackId).then((next) => {
+        app.recents = next;
+      });
     }
-  } catch {
-    return null;
-  }
-  return null;
+
+    if (isModifiedClick) {
+      return;
+    }
+
+    event.preventDefault();
+    const href = anchor.href;
+    if (href) {
+      openResolvedUrl(href);
+    }
+  });
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  applyLocale(currentLocale);
+/**
+ * Applies static `[data-i18n]`, `[data-i18n-placeholder]`, `[data-i18n-aria]` strings
+ * and updates all static `[data-site-link]` resolved `href`s for the active locale.
+ */
+function applyStaticTranslationsAndLinks() {
+  document.documentElement.lang = t('langAttr', 'en');
 
-  const selectEl = document.getElementById('lang-select');
-  if (selectEl) {
-    selectEl.addEventListener('change', (e) => {
-      const nextLocale = e.target.value;
-      try {
-        window.localStorage.setItem(STORAGE_LANG_KEY, nextLocale);
-      } catch {
-        // Ignore storage write errors.
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const key = el.getAttribute('data-i18n');
+    const val = key ? t(key) : '';
+    if (val) {
+      el.textContent = val;
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    const val = key ? t(key) : '';
+    if (val) {
+      el.setAttribute('placeholder', val);
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-aria');
+    const val = key ? t(key) : '';
+    if (val) {
+      el.setAttribute('aria-label', val);
+    }
+  });
+
+  document.querySelectorAll('a[data-site-link]').forEach((anchor) => {
+    const path = anchor.getAttribute('data-path') || '/';
+    const surface = anchor.getAttribute('data-surface') || 'popup';
+    anchor.setAttribute(
+      'href',
+      buildLaunchUrl({
+        path,
+        locale: app.locale,
+        surface,
+      })
+    );
+  });
+
+  const langSelect = document.getElementById('lang-select');
+  if (langSelect && langSelect.value !== app.locale) {
+    langSelect.value = app.locale;
+  }
+
+  const errorEl = document.getElementById('helper-error');
+  if (errorEl && !errorEl.hidden) {
+    errorEl.textContent = t('quickImageInvalid');
+  }
+}
+
+/**
+ * Renders the 6 featured seasonal & viral effect cards on the Studio tab.
+ */
+function renderStudioFeaturedCards() {
+  const container = document.getElementById('featured-effects-grid');
+  if (!container || !app.catalog) return;
+
+  container.textContent = '';
+  const featured = app.catalog.templates.filter((item) => item.featured);
+
+  for (const item of featured) {
+    const card = document.createElement('a');
+    card.className = 'launch-card lift';
+    card.target = '_blank';
+    card.rel = 'noopener noreferrer';
+    card.href = buildLaunchUrl({
+      effectId: item.effectId,
+      path: item.path,
+      locale: app.locale,
+      surface: 'popup_studio',
+      content: item.id,
+    });
+
+    const top = document.createElement('div');
+    top.className = 'card-top';
+
+    const iconWrap = document.createElement('span');
+    iconWrap.className = `card-icon swatch-${item.swatch || 'butter'}`;
+    iconWrap.setAttribute('aria-hidden', 'true');
+    iconWrap.appendChild(createIconSvg(item.icon || 'sparkle'));
+
+    const tag = document.createElement('span');
+    tag.className = `tag tag-${item.swatch || 'butter'}`;
+    tag.textContent = item.badge || 'HOT';
+
+    top.appendChild(iconWrap);
+    top.appendChild(tag);
+
+    const title = document.createElement('h2');
+    title.className = 'card-title';
+    title.textContent = pickLocalized(item.title);
+
+    const desc = document.createElement('p');
+    desc.className = 'card-desc';
+    desc.textContent = pickLocalized(item.desc);
+
+    card.appendChild(top);
+    card.appendChild(title);
+    card.appendChild(desc);
+
+    bindLaunchAnchor(card, item.id);
+    container.appendChild(card);
+  }
+}
+
+/**
+ * Renders the Effect Selector dropdown inside the Image URL Quick-Launch Helper.
+ */
+function renderHelperEffectSelector() {
+  const select = document.getElementById('helper-effect-select');
+  if (!select || !app.catalog) return;
+
+  const previous = app.selectedHelperEffect;
+  select.textContent = '';
+
+  const effectIds = Array.isArray(app.catalog.helperEffects)
+    ? app.catalog.helperEffects
+    : Object.keys(HELPER_EFFECT_KEYS);
+
+  for (const effectId of effectIds) {
+    const option = document.createElement('option');
+    option.value = effectId;
+    const msgKey = HELPER_EFFECT_KEYS[effectId];
+    option.textContent = msgKey ? t(msgKey, effectId) : effectId;
+    select.appendChild(option);
+  }
+
+  select.value = effectIds.includes(previous) ? previous : effectIds[0];
+  app.selectedHelperEffect = select.value;
+}
+
+/**
+ * Copies a prompt via Clipboard API, falling back to an inline selectable textarea
+ * if clipboard permission is blocked.
+ *
+ * @param {string} promptText
+ * @param {HTMLElement} cardEl
+ */
+async function copyPromptWithFallback(promptText, cardEl) {
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(promptText);
+      showToast(t('toastCopied', 'TikTok prompt copied!'));
+      return;
+    }
+    throw new Error('Clipboard API unavailable');
+  } catch {
+    // Provide accessible selectable fallback right inside the card.
+    const existing = cardEl.querySelector('.copy-fallback-wrap');
+    if (existing) {
+      const ta = existing.querySelector('textarea');
+      if (ta) {
+        ta.focus();
+        ta.select();
       }
-      applyLocale(nextLocale);
+      return;
+    }
+
+    const wrap = document.createElement('div');
+    wrap.className = 'copy-fallback-wrap';
+
+    const hint = document.createElement('p');
+    hint.className = 'copy-fallback-hint';
+    hint.textContent = t(
+      'copyFallbackHint',
+      'Clipboard blocked — press Ctrl/Cmd+C to copy:'
+    );
+
+    const ta = document.createElement('textarea');
+    ta.className = 'copy-fallback-input';
+    ta.rows = 2;
+    ta.readOnly = true;
+    ta.value = promptText;
+    ta.setAttribute('aria-label', t('btnCopyPrompt', 'Copy Prompt'));
+
+    wrap.appendChild(hint);
+    wrap.appendChild(ta);
+    cardEl.appendChild(wrap);
+    ta.focus();
+    ta.select();
+  }
+}
+
+/**
+ * Filters offline templates based on active category pill + search query.
+ *
+ * @returns {any[]}
+ */
+function getFilteredTemplates() {
+  if (!app.catalog || !Array.isArray(app.catalog.templates)) {
+    return [];
+  }
+
+  const templates = app.catalog.templates;
+  const byId = new Map(templates.map((item) => [item.id, item]));
+  let list;
+
+  if (app.activeCategory === 'saved') {
+    list = templates.filter((item) => app.favorites.includes(item.id));
+  } else if (app.activeCategory === 'recent') {
+    list = app.recents
+      .map((entry) => byId.get(entry.id))
+      .filter(Boolean);
+  } else if (app.activeCategory === 'all') {
+    list = templates;
+  } else {
+    list = templates.filter(
+      (item) =>
+        Array.isArray(item.categories) &&
+        item.categories.includes(app.activeCategory)
+    );
+  }
+
+  const q = app.searchQuery.trim().toLowerCase();
+  if (!q) {
+    return list;
+  }
+
+  return list.filter((item) => {
+    const haystack = [
+      item.id,
+      item.hashtag,
+      item.prompt,
+      ...(Array.isArray(item.keywords) ? item.keywords : []),
+      ...Object.values(item.title || {}),
+      ...Object.values(item.desc || {}),
+    ]
+      .join(' ')
+      .toLowerCase();
+    return haystack.includes(q);
+  });
+}
+
+/**
+ * Renders the Trends & Prompts searchable list, meta notices, and empty states.
+ */
+function renderTrendsList() {
+  const listEl = document.getElementById('trends-list');
+  const emptyEl = document.getElementById('trends-empty');
+  const metaRow = document.getElementById('trends-meta-row');
+  const incognitoNote = document.getElementById('incognito-notice');
+  const clearRecentsBtn = document.getElementById('clear-recents-btn');
+
+  if (!listEl || !emptyEl) return;
+
+  const isRecentTab = app.activeCategory === 'recent';
+  const incognito = isIncognitoContext();
+
+  if (metaRow && incognitoNote && clearRecentsBtn) {
+    const showIncognito = isRecentTab && incognito;
+    const showClear = isRecentTab && app.recents.length > 0;
+    incognitoNote.hidden = !showIncognito;
+    clearRecentsBtn.hidden = !showClear;
+    metaRow.hidden = !showIncognito && !showClear;
+  }
+
+  const items = getFilteredTemplates();
+  listEl.textContent = '';
+
+  if (items.length === 0) {
+    emptyEl.hidden = false;
+    if (app.searchQuery.trim()) {
+      emptyEl.textContent = t('emptySearch');
+    } else if (app.activeCategory === 'saved') {
+      emptyEl.textContent = t('emptySaved');
+    } else if (app.activeCategory === 'recent') {
+      emptyEl.textContent = t('emptyRecent');
+    } else {
+      emptyEl.textContent = t('emptySearch');
+    }
+    return;
+  }
+
+  emptyEl.hidden = true;
+
+  for (const item of items) {
+    const isFav = app.favorites.includes(item.id);
+    const card = document.createElement('article');
+    card.className = 'trend-card';
+
+    const header = document.createElement('div');
+    header.className = 'trend-head';
+
+    const badges = document.createElement('div');
+    badges.className = 'trend-badges';
+
+    const tag = document.createElement('span');
+    tag.className = `tag tag-${item.swatch || 'butter'}`;
+    tag.textContent = item.badge || 'HOT';
+
+    const hash = document.createElement('span');
+    hash.className = 'trend-hashtag';
+    hash.textContent = item.hashtag || '';
+
+    badges.appendChild(tag);
+    badges.appendChild(hash);
+
+    const favBtn = document.createElement('button');
+    favBtn.type = 'button';
+    favBtn.className = `fav-btn${isFav ? ' is-fav' : ''}`;
+    favBtn.setAttribute('aria-pressed', String(isFav));
+    favBtn.setAttribute(
+      'aria-label',
+      isFav ? t('ariaFavoriteRemove') : t('ariaFavoriteAdd')
+    );
+    favBtn.appendChild(createIconSvg('star'));
+    favBtn.addEventListener('click', () => {
+      void toggleFavorite(item.id).then(({ favorites }) => {
+        app.favorites = favorites;
+        renderTrendsList();
+      });
+    });
+
+    header.appendChild(badges);
+    header.appendChild(favBtn);
+
+    const title = document.createElement('h3');
+    title.className = 'trend-title';
+    title.textContent = pickLocalized(item.title);
+
+    const desc = document.createElement('p');
+    desc.className = 'trend-desc';
+    desc.textContent = pickLocalized(item.desc);
+
+    const promptBox = document.createElement('p');
+    promptBox.className = 'prompt-snippet';
+    promptBox.textContent = item.prompt || '';
+
+    const actions = document.createElement('div');
+    actions.className = 'trend-actions';
+
+    const copyBtn = document.createElement('button');
+    copyBtn.type = 'button';
+    copyBtn.className = 'action-btn action-secondary';
+    copyBtn.textContent = t('btnCopyPrompt', 'Copy Prompt');
+    copyBtn.addEventListener('click', () => {
+      void copyPromptWithFallback(item.prompt || '', card);
+    });
+
+    const launchLink = document.createElement('a');
+    launchLink.className = 'action-btn action-primary';
+    launchLink.target = '_blank';
+    launchLink.rel = 'noopener noreferrer';
+    launchLink.textContent = t('btnLaunchStudio', 'Launch Studio');
+    launchLink.href = buildLaunchUrl({
+      path: '/',
+      effectId: item.effectId,
+      prompt: item.prompt,
+      locale: app.locale,
+      surface: 'popup_trends',
+      content: item.id,
+    });
+    bindLaunchAnchor(launchLink, item.id);
+
+    actions.appendChild(copyBtn);
+    actions.appendChild(launchLink);
+
+    card.appendChild(header);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(promptBox);
+    card.appendChild(actions);
+
+    listEl.appendChild(card);
+  }
+}
+
+/**
+ * Renders the 4 free $0 microtools + Earn + Invite (+60) + Extension Docs cards.
+ */
+function renderFreeToolsTab() {
+  const toolsEl = document.getElementById('free-tools-list');
+  const growthEl = document.getElementById('growth-links-grid');
+  const docsSlot = document.getElementById('docs-link-slot');
+
+  if (!toolsEl || !growthEl || !docsSlot || !app.catalog) return;
+
+  toolsEl.textContent = '';
+  for (const tool of app.catalog.freeTools || []) {
+    const link = document.createElement('a');
+    link.className = 'tool-card lift';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.href = buildLaunchUrl({
+      path: tool.path,
+      locale: app.locale,
+      surface: 'popup_tools',
+      content: tool.id,
+    });
+
+    const icon = document.createElement('span');
+    icon.className = `card-icon swatch-${tool.swatch || 'sky'}`;
+    icon.setAttribute('aria-hidden', 'true');
+    icon.appendChild(createIconSvg(tool.icon || 'frame'));
+
+    const body = document.createElement('div');
+    body.className = 'tool-body';
+
+    const row = document.createElement('div');
+    row.className = 'tool-title-row';
+
+    const title = document.createElement('h2');
+    title.className = 'card-title';
+    title.textContent = pickLocalized(tool.title);
+
+    const badge = document.createElement('span');
+    badge.className = `tag tag-${tool.swatch || 'sage'}`;
+    badge.textContent = tool.badge || '$0';
+
+    row.appendChild(title);
+    row.appendChild(badge);
+
+    const desc = document.createElement('p');
+    desc.className = 'card-desc';
+    desc.textContent = pickLocalized(tool.desc);
+
+    body.appendChild(row);
+    body.appendChild(desc);
+
+    const cta = document.createElement('span');
+    cta.className = 'tool-open-pill';
+    cta.textContent = `${t('toolsOpenCta', 'Open')} →`;
+
+    link.appendChild(icon);
+    link.appendChild(body);
+    link.appendChild(cta);
+
+    bindLaunchAnchor(link);
+    toolsEl.appendChild(link);
+  }
+
+  growthEl.textContent = '';
+  docsSlot.textContent = '';
+
+  for (const item of app.catalog.growthLinks || []) {
+    const link = document.createElement('a');
+    link.className = item.external ? 'docs-card lift' : 'launch-card lift';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.href = item.external
+      ? item.path
+      : buildLaunchUrl({
+          path: item.path,
+          locale: app.locale,
+          surface: 'popup_tools',
+          content: item.id,
+        });
+
+    const top = document.createElement('div');
+    top.className = 'card-top';
+
+    const title = document.createElement('h3');
+    title.className = 'card-title';
+    title.textContent = pickLocalized(item.title);
+
+    const badge = document.createElement('span');
+    badge.className = `tag tag-${item.swatch || 'butter'}`;
+    badge.textContent = item.badge || 'FREE';
+
+    top.appendChild(title);
+    top.appendChild(badge);
+
+    const desc = document.createElement('p');
+    desc.className = 'card-desc';
+    desc.textContent = pickLocalized(item.desc);
+
+    link.appendChild(top);
+    link.appendChild(desc);
+    bindLaunchAnchor(link);
+
+    if (item.external) {
+      docsSlot.appendChild(link);
+    } else {
+      growthEl.appendChild(link);
+    }
+  }
+}
+
+/**
+ * Re-renders all locale-dependent UI sections.
+ */
+function renderAll() {
+  applyStaticTranslationsAndLinks();
+  renderStudioFeaturedCards();
+  renderHelperEffectSelector();
+  renderTrendsList();
+  renderFreeToolsTab();
+}
+
+/**
+ * Switches the active workspace tab and updates ARIA selection states.
+ *
+ * @param {string} tabId
+ * @param {{ focusTab?: boolean }} [options]
+ */
+function switchTab(tabId, options = {}) {
+  app.activeTab = tabId;
+  const tabs = Array.from(document.querySelectorAll('.tab-btn[role="tab"]'));
+  const panels = Array.from(
+    document.querySelectorAll('.tab-panel[role="tabpanel"]')
+  );
+
+  for (const btn of tabs) {
+    const selected = btn.getAttribute('data-tab') === tabId;
+    btn.classList.toggle('is-active', selected);
+    btn.setAttribute('aria-selected', String(selected));
+    btn.setAttribute('tabindex', selected ? '0' : '-1');
+    if (selected && options.focusTab) {
+      btn.focus();
+    }
+  }
+
+  for (const panel of panels) {
+    panel.hidden = panel.id !== `panel-${tabId}`;
+  }
+
+  if (tabId === 'trends') {
+    renderTrendsList();
+  }
+}
+
+/**
+ * Wires up all interactive controls (language switcher, tabs, URL helper, search, filters).
+ */
+function bindEvents() {
+  // Static site links (brand, hero, footer).
+  document.querySelectorAll('a[data-site-link]').forEach((anchor) => {
+    bindLaunchAnchor(anchor);
+  });
+
+  // 6-locale language switcher (updates popup copy, hrefs, AND context menu labels).
+  const langSelect = document.getElementById('lang-select');
+  if (langSelect) {
+    langSelect.addEventListener('change', (event) => {
+      const target = event.target;
+      const nextLocale = normalizeLocale(target && target.value);
+      void (async () => {
+        app.locale = await setLocale(nextLocale);
+        app.messages = await loadLocaleMessages(app.locale);
+        renderAll();
+
+        // Notify background service worker to rebuild right-click context menu labels.
+        try {
+          if (
+            typeof chrome !== 'undefined' &&
+            chrome.runtime &&
+            typeof chrome.runtime.sendMessage === 'function'
+          ) {
+            chrome.runtime.sendMessage(
+              { type: 'LOCALE_CHANGED', locale: app.locale },
+              () => {
+                void chrome.runtime.lastError;
+              }
+            );
+          }
+        } catch {
+          // Ignore when background worker is unavailable in standalone preview.
+        }
+      })();
     });
   }
 
-  document.querySelectorAll('[data-launch-link]').forEach((anchor) => {
-    anchor.addEventListener('click', (event) => {
-      if (
-        event.metaKey ||
-        event.ctrlKey ||
-        event.shiftKey ||
-        event.button !== 0
-      ) {
-        return;
+  // Accessible tab bar (click + Left/Right/Home/End keyboard support).
+  const tabButtons = Array.from(
+    document.querySelectorAll('.tab-btn[role="tab"]')
+  );
+  tabButtons.forEach((btn, idx) => {
+    btn.addEventListener('click', () => {
+      const next = btn.getAttribute('data-tab');
+      if (next) switchTab(next);
+    });
+
+    btn.addEventListener('keydown', (event) => {
+      let nextIdx = -1;
+      if (event.key === 'ArrowRight') {
+        nextIdx = (idx + 1) % tabButtons.length;
+      } else if (event.key === 'ArrowLeft') {
+        nextIdx = (idx - 1 + tabButtons.length) % tabButtons.length;
+      } else if (event.key === 'Home') {
+        nextIdx = 0;
+      } else if (event.key === 'End') {
+        nextIdx = tabButtons.length - 1;
       }
-      event.preventDefault();
-      const href = anchor.getAttribute('href');
-      if (href) {
-        openExternalUrl(href);
+
+      if (nextIdx >= 0) {
+        event.preventDefault();
+        const nextTab = tabButtons[nextIdx].getAttribute('data-tab');
+        if (nextTab) switchTab(nextTab, { focusTab: true });
       }
     });
   });
 
+  // Studio Image URL Helper with Effect Selector.
+  const effectSelect = document.getElementById('helper-effect-select');
+  if (effectSelect) {
+    effectSelect.addEventListener('change', (event) => {
+      app.selectedHelperEffect = event.target.value || 'angry-dance';
+    });
+  }
+
   const form = document.getElementById('quick-image-form');
-  const input = document.getElementById('image-url-input');
+  const urlInput = document.getElementById('image-url-input');
   const errorEl = document.getElementById('helper-error');
 
-  if (form && input && errorEl) {
-    input.addEventListener('input', () => {
+  if (form && urlInput && errorEl) {
+    urlInput.addEventListener('input', () => {
       if (!errorEl.hidden) {
         errorEl.hidden = true;
       }
@@ -378,16 +916,96 @@ document.addEventListener('DOMContentLoaded', () => {
 
     form.addEventListener('submit', (event) => {
       event.preventDefault();
-      const validUrl = parsePublicHttpImageUrl(input.value);
+      const validUrl = validatePublicImageUrl(urlInput.value);
       if (!validUrl) {
-        errorEl.textContent = DICTIONARY[currentLocale].quickImageInvalid;
+        errorEl.textContent = t('quickImageInvalid');
         errorEl.hidden = false;
-        input.focus();
+        urlInput.focus();
         return;
       }
+
       errorEl.hidden = true;
-      const target = `${HELPER_BASE_URL}&image=${encodeURIComponent(validUrl)}`;
-      openExternalUrl(target);
+      const chosenEffect =
+        (effectSelect && effectSelect.value) || app.selectedHelperEffect;
+      const targetUrl = buildLaunchUrl({
+        effectId: chosenEffect,
+        locale: app.locale,
+        surface: 'popup_helper',
+        imageUrl: validUrl,
+        content: chosenEffect,
+      });
+
+      if (chosenEffect && chosenEffect !== 'studio') {
+        void recordRecent(chosenEffect).then((next) => {
+          app.recents = next;
+        });
+      }
+
+      openResolvedUrl(targetUrl);
     });
   }
+
+  // Trends & Prompts instant search + clear button.
+  const searchInput = document.getElementById('trends-search');
+  const clearSearchBtn = document.getElementById('trends-search-clear');
+
+  if (searchInput && clearSearchBtn) {
+    searchInput.addEventListener('input', () => {
+      app.searchQuery = searchInput.value;
+      clearSearchBtn.hidden = !app.searchQuery;
+      renderTrendsList();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      app.searchQuery = '';
+      searchInput.value = '';
+      clearSearchBtn.hidden = true;
+      searchInput.focus();
+      renderTrendsList();
+    });
+  }
+
+  // Trends category pills.
+  document.querySelectorAll('#category-pills .cat-pill').forEach((pill) => {
+    pill.addEventListener('click', () => {
+      const cat = pill.getAttribute('data-category') || 'all';
+      app.activeCategory = cat;
+
+      document.querySelectorAll('#category-pills .cat-pill').forEach((el) => {
+        const active = el === pill;
+        el.classList.toggle('is-active', active);
+        el.setAttribute('aria-pressed', String(active));
+      });
+
+      renderTrendsList();
+    });
+  });
+
+  // Clear recent history button.
+  const clearRecentsBtn = document.getElementById('clear-recents-btn');
+  if (clearRecentsBtn) {
+    clearRecentsBtn.addEventListener('click', () => {
+      void clearRecents().then((next) => {
+        app.recents = next;
+        renderTrendsList();
+        showToast(t('toastRecentsCleared', 'Recent history cleared.'));
+      });
+    });
+  }
+}
+
+async function init() {
+  const [state, catalog] = await Promise.all([loadAllState(), loadCatalog()]);
+  app.locale = state.locale;
+  app.favorites = state.favorites;
+  app.recents = state.recents;
+  app.catalog = catalog;
+  app.messages = await loadLocaleMessages(app.locale);
+
+  renderAll();
+  bindEvents();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  void init();
 });

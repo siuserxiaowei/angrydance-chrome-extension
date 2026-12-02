@@ -8,22 +8,58 @@
     "description": "Short extension name for toolbar and app launcher (max 12 chars)."
   },
   "extDescription": {
-    "message": "Turn photos into viral AI dance, dog dance, and AI hug videos in seconds. Quick launcher & right-click image tool by Angry Dance.",
+    "message": "Turn photos into viral AI dance, Christmas dance, pet dance & AI hug videos. Multi-effect right-click menu, prompts & $0 tools.",
     "description": "Store-compliant manifest summary (strictly <= 132 characters)."
   },
   "actionTitle": {
-    "message": "Angry Dance AI — Photo to Dance & Video Launcher",
+    "message": "Angry Dance AI — Photo to Dance & Video Studio",
     "description": "Tooltip displayed when hovering over the extension toolbar icon."
   },
   "contextMenuTitle": {
-    "message": "Make This Photo Dance with Angry Dance AI",
-    "description": "Right-click context menu item shown on web images."
+    "message": "Animate with Angry Dance AI",
+    "description": "Parent right-click context menu item shown on web images."
+  },
+  "ctxAngryDance": {
+    "message": "Angry Dance AI"
+  },
+  "ctxChristmasDance": {
+    "message": "AI Christmas Dance"
+  },
+  "ctxJingleBellRock": {
+    "message": "Jingle Bell Rock Dance"
+  },
+  "ctxDogDance": {
+    "message": "Dog & Pet Dance AI"
+  },
+  "ctxAiHug": {
+    "message": "AI Hug Video"
+  },
+  "ctxQuickStudio": {
+    "message": "Quick Studio"
+  },
+  "langAttr": {
+    "message": "en"
   },
   "headerBadge": {
-    "message": "AI VIDEO LAUNCHER"
+    "message": "AI VIDEO STUDIO"
   },
   "headerSubtitle": {
-    "message": "One-click AI dance, pet motion & daily trend radar"
+    "message": "One-click AI dance, seasonal templates & $0 tools"
+  },
+  "ariaLangSelect": {
+    "message": "Select extension interface language"
+  },
+  "ariaMainTabs": {
+    "message": "Workspace sections"
+  },
+  "tabStudio": {
+    "message": "Studio"
+  },
+  "tabTrends": {
+    "message": "Trends & Prompts"
+  },
+  "tabTools": {
+    "message": "Free Tools"
   },
   "heroTag": {
     "message": "STUDIO"
@@ -32,73 +68,124 @@
     "message": "Studio Generator"
   },
   "cardStudioDesc": {
-    "message": "Upload any portrait or character photo & pick motion"
+    "message": "Upload any portrait or pet photo & pick motion"
   },
   "cardStudioCta": {
     "message": "Open Studio"
   },
   "sectionEffects": {
-    "message": "POPULAR EFFECTS & RADAR"
-  },
-  "cardDogTitle": {
-    "message": "Dog & Pet Dance AI"
-  },
-  "cardDogDesc": {
-    "message": "Turn dog & cat photos into viral dance clips"
-  },
-  "cardDogTag": {
-    "message": "HOT"
-  },
-  "cardHugTitle": {
-    "message": "AI Hug Video"
-  },
-  "cardHugDesc": {
-    "message": "Animate single or duo photos into a warm embrace"
-  },
-  "cardHugTag": {
-    "message": "WARM"
-  },
-  "cardImg2VidTitle": {
-    "message": "Image to Video"
-  },
-  "cardImg2VidDesc": {
-    "message": "Cinematic camera & character motion from 1 photo"
-  },
-  "cardImg2VidTag": {
-    "message": "TOOL"
-  },
-  "cardTrendsTitle": {
-    "message": "Daily Viral AI Trend Radar"
-  },
-  "cardTrendsDesc": {
-    "message": "Live TikTok, Reels & Shorts AI video trend tracker"
-  },
-  "cardTrendsTag": {
-    "message": "LIVE"
+    "message": "SEASONAL & VIRAL EFFECTS"
   },
   "quickImageLabel": {
     "message": "IMAGE URL QUICK LAUNCH"
   },
+  "quickImageEffectLabel": {
+    "message": "Effect"
+  },
+  "ariaEffectSelect": {
+    "message": "Choose target AI effect for image URL"
+  },
   "quickImagePlaceholder": {
-    "message": "Paste image URL (https://...) to animate"
+    "message": "Paste public image URL (https://...)"
   },
   "quickImageBtn": {
     "message": "Animate"
   },
   "quickImageInvalid": {
-    "message": "Please enter a valid http:// or https:// image URL."
+    "message": "Enter a public http:// or https:// image URL (no localhost, private IP, data:, or credentials)."
   },
   "tipRightClick": {
-    "message": "Tip: Right-click any web image → “Make This Photo Dance with Angry Dance AI”"
+    "message": "Tip: Right-click any web image → “Animate with Angry Dance AI” to pick from 6 effects."
+  },
+  "trendsSearchPlaceholder": {
+    "message": "Search Christmas, dance, pet, prank, 2027..."
+  },
+  "ariaTrendsSearch": {
+    "message": "Search offline trends and TikTok prompts"
+  },
+  "ariaClearSearch": {
+    "message": "Clear search query"
+  },
+  "ariaCategoryFilters": {
+    "message": "Filter templates by category"
+  },
+  "catAll": {
+    "message": "All"
+  },
+  "catSeasonal": {
+    "message": "Seasonal"
+  },
+  "catDance": {
+    "message": "Dance"
+  },
+  "catPet": {
+    "message": "Pet"
+  },
+  "catPrank": {
+    "message": "Prank"
+  },
+  "catSaved": {
+    "message": "Saved"
+  },
+  "catRecent": {
+    "message": "Recent"
+  },
+  "btnCopyPrompt": {
+    "message": "Copy Prompt"
+  },
+  "btnLaunchStudio": {
+    "message": "Launch Studio"
+  },
+  "btnClearRecents": {
+    "message": "Clear history"
+  },
+  "ariaFavoriteAdd": {
+    "message": "Save template to favorites"
+  },
+  "ariaFavoriteRemove": {
+    "message": "Remove template from favorites"
+  },
+  "toastCopied": {
+    "message": "TikTok prompt copied!"
+  },
+  "toastRecentsCleared": {
+    "message": "Recent history cleared."
+  },
+  "copyFallbackHint": {
+    "message": "Clipboard blocked — press Ctrl/Cmd+C to copy:"
+  },
+  "emptySearch": {
+    "message": "No templates match your search. Try “Christmas”, “pet”, or “prank”."
+  },
+  "emptySaved": {
+    "message": "No saved templates yet. Tap the star on any card to bookmark it."
+  },
+  "emptyRecent": {
+    "message": "No recent launches yet. Open any effect from the popup or right-click menu."
+  },
+  "incognitoNotice": {
+    "message": "Incognito mode: recent history is paused for privacy."
+  },
+  "sectionFreeTools": {
+    "message": "FREE $0 BROWSER CREATOR MICROTOOLS"
+  },
+  "sectionGrowth": {
+    "message": "CREDITS & DOCUMENTATION"
+  },
+  "toolsOpenCta": {
+    "message": "Open"
   },
   "footerHome": {
     "message": "AngryDance.com"
   },
   "footerEffects": {
-    "message": "All Effects"
+    "message": "Effects"
+  },
+  "footerTrends": {
+    "message": "Trend Radar"
   },
   "footerTools": {
-    "message": "Free Tools"
+    "message": "Tools"
   },
   "footerInvite": {
     "message": "Free Credits"
