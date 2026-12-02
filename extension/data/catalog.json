@@ -14,13 +14,29 @@
       "id": "christmas-dance-ai",
       "effectId": "christmas-dance-ai",
       "path": "/effects/christmas-dance-ai",
-      "categories": ["seasonal", "dance"],
+      "categories": [
+        "seasonal",
+        "dance"
+      ],
       "featured": true,
       "swatch": "rose",
       "icon": "sparkle",
       "badge": "XMAS",
       "hashtag": "#christmasdance",
-      "keywords": ["christmas", "xmas", "holiday", "santa", "december", "snow", "sweater", "圣诞", "クリスマス", "크리스마스", "navidad", "natal"],
+      "keywords": [
+        "christmas",
+        "xmas",
+        "holiday",
+        "santa",
+        "december",
+        "snow",
+        "sweater",
+        "圣诞",
+        "クリスマス",
+        "크리스마스",
+        "navidad",
+        "natal"
+      ],
       "prompt": "Joyful Christmas dance in a cozy holiday knit sweater beside glowing tree lights, crisp beat-synced choreography, warm cinematic bokeh, vertical 9:16",
       "title": {
         "en": "AI Christmas Dance",
@@ -43,13 +59,29 @@
       "id": "jingle-bell-rock-dance-ai",
       "effectId": "jingle-bell-rock-dance-ai",
       "path": "/effects/jingle-bell-rock-dance-ai",
-      "categories": ["seasonal", "dance"],
+      "categories": [
+        "seasonal",
+        "dance"
+      ],
       "featured": true,
       "swatch": "butter",
       "icon": "music",
       "badge": "HOT",
       "hashtag": "#jinglebellrock",
-      "keywords": ["jingle", "bell", "rock", "christmas", "holiday", "retro", "party", "铃儿响叮当", "ジングルベル", "징글벨", "villancico", "natal"],
+      "keywords": [
+        "jingle",
+        "bell",
+        "rock",
+        "christmas",
+        "holiday",
+        "retro",
+        "party",
+        "铃儿响叮当",
+        "ジングルベル",
+        "징글벨",
+        "villancico",
+        "natal"
+      ],
       "prompt": "Energetic Jingle Bell Rock dance routine with rhythmic clap and step moves, sparkling holiday stage lights, joyful expression, smooth 9:16 TikTok edit",
       "title": {
         "en": "Jingle Bell Rock Dance",
@@ -72,13 +104,27 @@
       "id": "angry-dance",
       "effectId": "angry-dance",
       "path": "/effects/angry-dance",
-      "categories": ["dance"],
+      "categories": [
+        "dance"
+      ],
       "featured": true,
       "swatch": "butter",
       "icon": "bolt",
       "badge": "VIRAL",
       "hashtag": "#angrydance",
-      "keywords": ["angry", "dance", "stomp", "meme", "viral", "tiktok", "愤怒之舞", "アングリーダンス", "앵그리댄스", "baile", "dança"],
+      "keywords": [
+        "angry",
+        "dance",
+        "stomp",
+        "meme",
+        "viral",
+        "tiktok",
+        "愤怒之舞",
+        "アングリーダンス",
+        "앵그리댄스",
+        "baile",
+        "dança"
+      ],
       "prompt": "High-energy Angry Dance stomp routine with bold expressive facial attitude, snappy beat-drop shoulder bounce, punchy handheld camera feel, vertical 9:16",
       "title": {
         "en": "Angry Dance AI",
@@ -101,13 +147,32 @@
       "id": "dog-dance-ai",
       "effectId": "dog-dance-ai",
       "path": "/effects/dog-dance-ai",
-      "categories": ["pet", "dance"],
+      "categories": [
+        "pet",
+        "dance"
+      ],
       "featured": true,
       "swatch": "sage",
       "icon": "paw",
       "badge": "PET",
       "hashtag": "#dogdance",
-      "keywords": ["dog", "puppy", "pet", "cat", "animal", "cute", "dance", "狗狗", "萌宠", "犬", "ペット", "강아지", "반려동물", "perro", "cachorro"],
+      "keywords": [
+        "dog",
+        "puppy",
+        "pet",
+        "cat",
+        "animal",
+        "cute",
+        "dance",
+        "狗狗",
+        "萌宠",
+        "犬",
+        "ペット",
+        "강아지",
+        "반려동물",
+        "perro",
+        "cachorro"
+      ],
       "prompt": "Adorable dog standing on hind legs grooving happily on the beat in a sunlit living room, floppy ears bouncing naturally, crisp fur texture, vertical 9:16",
       "title": {
         "en": "Dog & Pet Dance AI",
@@ -130,13 +195,29 @@
       "id": "ai-hug-video",
       "effectId": "ai-hug-video",
       "path": "/effects/ai-hug-video",
-      "categories": ["seasonal"],
+      "categories": [
+        "seasonal"
+      ],
       "featured": true,
       "swatch": "rose",
       "icon": "heart",
       "badge": "WARM",
       "hashtag": "#aihug",
-      "keywords": ["hug", "embrace", "family", "couple", "memory", "warm", "holiday", "拥抱", "亲情", "ハグ", "포옹", "abrazo", "abraço"],
+      "keywords": [
+        "hug",
+        "embrace",
+        "family",
+        "couple",
+        "memory",
+        "warm",
+        "holiday",
+        "拥抱",
+        "亲情",
+        "ハグ",
+        "포옹",
+        "abrazo",
+        "abraço"
+      ],
       "prompt": "Two people gently turning toward each other into a warm heartfelt embrace, soft golden hour lighting, natural smiling expressions, smooth cinematic motion",
       "title": {
         "en": "AI Hug Video",
@@ -159,13 +240,30 @@
       "id": "gta-5-goodbye-ai",
       "effectId": "gta-5-goodbye-ai",
       "path": "/effects/gta-5-goodbye-ai",
-      "categories": ["seasonal", "prank"],
+      "categories": [
+        "seasonal",
+        "prank"
+      ],
       "featured": true,
       "swatch": "sky",
       "icon": "film",
       "badge": "2027",
       "hashtag": "#goodbye2026",
-      "keywords": ["goodbye", "2026", "2027", "new year", "gta", "walk away", "recap", "跨年", "再见2026", "新年", "새해", "añonuevo", "anonovo"],
+      "keywords": [
+        "goodbye",
+        "2026",
+        "2027",
+        "new year",
+        "gta",
+        "walk away",
+        "recap",
+        "跨年",
+        "再见2026",
+        "新年",
+        "새해",
+        "añonuevo",
+        "anonovo"
+      ],
       "prompt": "Dramatic cinematic Goodbye 2026 Welcome 2027 walk-away transition in open-world sunset lighting, cool slow-motion turn with fireworks glowing on the horizon",
       "title": {
         "en": "Goodbye 2026 / 2027",
@@ -188,13 +286,29 @@
       "id": "christmas-pet-ai",
       "effectId": "christmas-pet-ai",
       "path": "/effects/christmas-pet-ai",
-      "categories": ["seasonal", "pet"],
+      "categories": [
+        "seasonal",
+        "pet"
+      ],
       "featured": false,
       "swatch": "sage",
       "icon": "paw",
       "badge": "XMAS",
       "hashtag": "#christmaspet",
-      "keywords": ["christmas", "pet", "dog", "cat", "lights", "antlers", "santa", "圣诞宠物", "クリスマス", "크리스마스", "mascota", "natal"],
+      "keywords": [
+        "christmas",
+        "pet",
+        "dog",
+        "cat",
+        "lights",
+        "antlers",
+        "santa",
+        "圣诞宠物",
+        "クリスマス",
+        "크리스마스",
+        "mascota",
+        "natal"
+      ],
       "prompt": "Playful pet tangled in glowing warm fairy lights beside wrapped Christmas gifts, gentle head tilt and tail wag, soft falling snow outside the window, 9:16",
       "title": {
         "en": "Christmas Pet & Fairy Lights",
@@ -217,13 +331,27 @@
       "id": "cat-dance-ai",
       "effectId": "cat-dance-ai",
       "path": "/effects/cat-dance-ai",
-      "categories": ["pet", "dance"],
+      "categories": [
+        "pet",
+        "dance"
+      ],
       "featured": false,
       "swatch": "butter",
       "icon": "paw",
       "badge": "PET",
       "hashtag": "#catdance",
-      "keywords": ["cat", "kitten", "kitty", "pet", "dance", "meow", "猫咪", "猫", "고양이", "gato"],
+      "keywords": [
+        "cat",
+        "kitten",
+        "kitty",
+        "pet",
+        "dance",
+        "meow",
+        "猫咪",
+        "猫",
+        "고양이",
+        "gato"
+      ],
       "prompt": "Fluffy cat upright doing playful paw-sway dance moves on a cozy rug, rhythmic shoulder bounce synced to upbeat pop tempo, crisp whiskers and eyes, 9:16",
       "title": {
         "en": "Cat Dance AI",
@@ -246,13 +374,29 @@
       "id": "stadium-kiss-cam-prank-ai",
       "effectId": "stadium-kiss-cam-prank-ai",
       "path": "/effects/stadium-kiss-cam-prank-ai",
-      "categories": ["prank"],
+      "categories": [
+        "prank"
+      ],
       "featured": false,
       "swatch": "rose",
       "icon": "bolt",
       "badge": "PRANK",
       "hashtag": "#kisscam",
-      "keywords": ["kiss", "cam", "stadium", "prank", "arena", "jumbotron", "comedy", "整蛊", "球场", "ドッキリ", "장난", "broma", "pegadinha"],
+      "keywords": [
+        "kiss",
+        "cam",
+        "stadium",
+        "prank",
+        "arena",
+        "jumbotron",
+        "comedy",
+        "整蛊",
+        "球场",
+        "ドッキリ",
+        "장난",
+        "broma",
+        "pegadinha"
+      ],
       "prompt": "Arena jumbotron Kiss Cam broadcast frame zooms in on surprised subject in cheering stadium crowd, playful shy reaction, authentic sports broadcast overlay",
       "title": {
         "en": "Stadium Kiss Cam Prank",
@@ -275,13 +419,27 @@
       "id": "infinity-pool-prank-ai",
       "effectId": "infinity-pool-prank-ai",
       "path": "/effects/infinity-pool-prank-ai",
-      "categories": ["prank"],
+      "categories": [
+        "prank"
+      ],
       "featured": false,
       "swatch": "sky",
       "icon": "bolt",
       "badge": "PRANK",
       "hashtag": "#infinitypool",
-      "keywords": ["pool", "prank", "vacation", "luxury", "comedy", "meme", "泳池", "整蛊", "プール", "수영장", "piscina"],
+      "keywords": [
+        "pool",
+        "prank",
+        "vacation",
+        "luxury",
+        "comedy",
+        "meme",
+        "泳池",
+        "整蛊",
+        "プール",
+        "수영장",
+        "piscina"
+      ],
       "prompt": "Luxury rooftop infinity pool prank reveal starting with dramatic skyline shimmer before a comedic splash twist, bright sunny resort lighting, vertical 9:16",
       "title": {
         "en": "Infinity Pool Prank AI",
@@ -304,13 +462,27 @@
       "id": "fake-tattoo-prank-ai",
       "effectId": "fake-tattoo-prank-ai",
       "path": "/effects/fake-tattoo-prank-ai",
-      "categories": ["prank"],
+      "categories": [
+        "prank"
+      ],
       "featured": false,
       "swatch": "butter",
       "icon": "bolt",
       "badge": "PRANK",
       "hashtag": "#faketattoo",
-      "keywords": ["tattoo", "prank", "ink", "reaction", "friends", "纹身", "整蛊", "タトゥー", "타투", "tatuaje", "tatuagem"],
+      "keywords": [
+        "tattoo",
+        "prank",
+        "ink",
+        "reaction",
+        "friends",
+        "纹身",
+        "整蛊",
+        "タトゥー",
+        "타투",
+        "tatuaje",
+        "tatuagem"
+      ],
       "prompt": "Realistic temporary tattoo reveal as subject casually turns to camera with confident grin, natural daylight skin texture, authentic handheld selfie video feel",
       "title": {
         "en": "Fake Tattoo Prank AI",
@@ -333,13 +505,28 @@
       "id": "give-it-all-to-me-ai",
       "effectId": "give-it-all-to-me-ai",
       "path": "/effects/give-it-all-to-me-ai",
-      "categories": ["dance"],
+      "categories": [
+        "dance"
+      ],
       "featured": false,
       "swatch": "sky",
       "icon": "music",
       "badge": "BEAT",
       "hashtag": "#giveitalltome",
-      "keywords": ["bass", "drop", "groove", "shoulder", "hiphop", "dance", "抖肩舞", "重低音", "ダンス", "힙합", "baile", "dança"],
+      "keywords": [
+        "bass",
+        "drop",
+        "groove",
+        "shoulder",
+        "hiphop",
+        "dance",
+        "抖肩舞",
+        "重低音",
+        "ダンス",
+        "힙합",
+        "baile",
+        "dança"
+      ],
       "prompt": "Confident hip-hop shoulder-bounce freestyle timed to heavy bass drop, smooth rhythmic head nod and hand groove, neon urban backdrop, vertical 9:16",
       "title": {
         "en": "Bass-Drop Groove Dance",
@@ -362,13 +549,28 @@
       "id": "ai-baby-dance",
       "effectId": "ai-baby-dance",
       "path": "/effects/ai-baby-dance",
-      "categories": ["dance"],
+      "categories": [
+        "dance"
+      ],
       "featured": false,
       "swatch": "butter",
       "icon": "sparkle",
       "badge": "CUTE",
       "hashtag": "#aibaby",
-      "keywords": ["baby", "toddler", "cute", "dance", "family", "giggle", "宝宝", "萌娃", "赤ちゃん", "아기", "bebé", "bebê"],
+      "keywords": [
+        "baby",
+        "toddler",
+        "cute",
+        "dance",
+        "family",
+        "giggle",
+        "宝宝",
+        "萌娃",
+        "赤ちゃん",
+        "아기",
+        "bebé",
+        "bebê"
+      ],
       "prompt": "Joyful giggling baby doing adorable full-body wiggle and wave dance in bright cozy room, soft natural daylight, smooth playful motion, vertical 9:16",
       "title": {
         "en": "AI Baby Groove Dance",
@@ -391,13 +593,30 @@
       "id": "leather-jacket-ceo-stage-ai",
       "effectId": "leather-jacket-ceo-stage-ai",
       "path": "/effects/leather-jacket-ceo-stage-ai",
-      "categories": ["prank"],
+      "categories": [
+        "prank"
+      ],
       "featured": false,
       "swatch": "sky",
       "icon": "film",
       "badge": "STAGE",
       "hashtag": "#keynoteceo",
-      "keywords": ["leather", "jacket", "ceo", "keynote", "stage", "tech", "boss", "黑皮衣", "发布会", "登台", "キーノート", "키노트", "escenario", "palco"],
+      "keywords": [
+        "leather",
+        "jacket",
+        "ceo",
+        "keynote",
+        "stage",
+        "tech",
+        "boss",
+        "黑皮衣",
+        "发布会",
+        "登台",
+        "キーノート",
+        "키노트",
+        "escenario",
+        "palco"
+      ],
       "prompt": "Confident keynote entrance wearing a sleek black leather jacket stepping into glowing arena spotlights, crowd cheering, wide cinematic stage push-in, 9:16",
       "title": {
         "en": "Leather Jacket CEO Stage",
@@ -420,13 +639,29 @@
       "id": "groomer-vs-dog-ai",
       "effectId": "groomer-vs-dog-ai",
       "path": "/effects/groomer-vs-dog-ai",
-      "categories": ["pet", "prank"],
+      "categories": [
+        "pet",
+        "prank"
+      ],
       "featured": false,
       "swatch": "sage",
       "icon": "paw",
       "badge": "FUNNY",
       "hashtag": "#groomervsdog",
-      "keywords": ["dog", "groomer", "bath", "pet", "comedy", "funny", "宠物洗澡", "美容", "トリミング", "미용", "peluquero", "banho"],
+      "keywords": [
+        "dog",
+        "groomer",
+        "bath",
+        "pet",
+        "comedy",
+        "funny",
+        "宠物洗澡",
+        "美容",
+        "トリミング",
+        "미용",
+        "peluquero",
+        "banho"
+      ],
       "prompt": "Hilarious dramatic reaction of a fluffy dog dodging a bubbly grooming brush with wide comedic eyes, bright pet salon lighting, crisp playful motion, 9:16",
       "title": {
         "en": "Groomer vs Dog Comedy",
@@ -449,13 +684,27 @@
       "id": "lion-riding-ai",
       "effectId": "lion-riding-ai",
       "path": "/effects/lion-riding-ai",
-      "categories": ["prank"],
+      "categories": [
+        "prank"
+      ],
       "featured": false,
       "swatch": "butter",
       "icon": "film",
       "badge": "EPIC",
       "hashtag": "#lionriding",
-      "keywords": ["lion", "savanna", "epic", "ride", "cinematic", "骑狮子", "草原", "ライオン", "사자", "león", "leão"],
+      "keywords": [
+        "lion",
+        "savanna",
+        "epic",
+        "ride",
+        "cinematic",
+        "骑狮子",
+        "草原",
+        "ライオン",
+        "사자",
+        "león",
+        "leão"
+      ],
       "prompt": "Confident portrait subject riding a majestic lion striding across a golden sunlit savanna, dust catching warm rays, cinematic tracking shot, vertical 9:16",
       "title": {
         "en": "Savanna Lion Riding AI",
@@ -637,5 +886,52 @@
         "pt_BR": "Arquitetura privada, guia e dataset CC BY 4.0"
       }
     }
-  ]
+  ],
+  "schemaVersion": 1,
+  "deterministicRevision": "2026-11-18+2026-12-03",
+  "license": {
+    "dataset": "CC BY 4.0",
+    "code": "MIT"
+  },
+  "sources": {
+    "measuredTrends": "dataset/public-trends-2026-11.json",
+    "editorialTemplates": "dataset/seasonal-templates-2026-12.json"
+  },
+  "summary": {
+    "measured": {
+      "reportDate": "2026-11-18",
+      "updatedAt": "2026-11-18T00:00:00Z",
+      "totalTrendsScanned": 573,
+      "photoEligibleClusters": 396,
+      "rankedCount": 72,
+      "combined24hDelta": 8060223,
+      "combinedTotalViews": 386196564,
+      "combinedCreatorAccounts": 2554,
+      "directEffectCount": 40,
+      "categoryCounts": {
+        "photo-to-video": 34,
+        "photo-restyle": 21,
+        "dance-motion": 17
+      },
+      "rankingFormula": "24h View Delta + (Active Creator Accounts × 3,000)",
+      "license": "CC BY 4.0"
+    },
+    "editorial": {
+      "version": "2026-12",
+      "editorialDate": "2026-12-03",
+      "templateCount": 12,
+      "badgeCounts": {
+        "Seasonal": 8,
+        "Trending": 1,
+        "Evergreen": 3
+      },
+      "categoryCounts": {
+        "dance": 5,
+        "portrait": 4,
+        "prank": 1,
+        "pet": 2
+      },
+      "license": "CC BY 4.0"
+    }
+  }
 }

@@ -1,0 +1,2694 @@
+{
+  "version": 2,
+  "updatedAt": "2026-11-18T00:00:00Z",
+  "summary": {
+    "reportDate": "2026-11-18",
+    "totalTrendsScanned": 573,
+    "photoEligibleClusters": 396,
+    "rankedCount": 72,
+    "combined24hDelta": 8060223,
+    "combinedTotalViews": 386196564,
+    "combinedCreatorAccounts": 2554,
+    "directEffectCount": 40,
+    "categoryCounts": {
+      "photo-to-video": 34,
+      "photo-restyle": 21,
+      "dance-motion": 17
+    },
+    "rankingFormula": "24h View Delta + (Active Creator Accounts × 3,000)",
+    "license": "CC BY 4.0"
+  },
+  "trends": [
+    {
+      "id": "vampire-diaries",
+      "trendKey": "vampire diaries",
+      "hashtag": "#vampirediaries",
+      "aliases": [
+        "damon salvatore"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 1,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 470057,
+      "totalViews": 29660000,
+      "creatorAccounts": 156,
+      "momentumScore": 938057,
+      "firstSeen": {
+        "hoursAgo": 720,
+        "en": "30 days ago",
+        "zh": "30 天前"
+      },
+      "title": {
+        "en": "Gothic Vampire Chapel Transformation",
+        "zh": "哥特古堡吸血鬼变装转场"
+      },
+      "description": {
+        "en": "Creators upload a single portrait to generate a moody gothic drama reveal complete with chapel lighting transitions and vampire styling.",
+        "zh": "上传一张单人肖像，AI 自动生成带古堡教堂光影转场与暗黑哥特妆造的戏剧感变装短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 1
+    },
+    {
+      "id": "creer-cette",
+      "trendKey": "creer cette",
+      "hashtag": "#creercette",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 2,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 851624,
+      "totalViews": 8660000,
+      "creatorAccounts": 28,
+      "momentumScore": 935624,
+      "firstSeen": {
+        "hoursAgo": 744,
+        "en": "31 days ago",
+        "zh": "31 天前"
+      },
+      "title": {
+        "en": "Surreal Miniature & Blister-Box Entrance Clips",
+        "zh": "超现实微缩与破盒出场特效"
+      },
+      "description": {
+        "en": "French-speaking TikTok wave turning a static selfie into surreal micro-scenes like blister-pack toy walk-outs, giant banana leaves, or red-carpet arrivals.",
+        "zh": "法语区流行的超现实图生视频玩法，上传一张照片即可生成微缩玩具破盒、巨型芭蕉叶漫步或红毯闪光灯出场短片"
+      },
+      "cta": {
+        "url": "/effects/ai-action-figure-video",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Action Figure Video",
+          "zh": "做吸塑手办破盒"
+        },
+        "previewImage": "/samples/ai-action-figure-video.jpg"
+      },
+      "overallRank": 2
+    },
+    {
+      "id": "hibidi-skibidi",
+      "trendKey": "hibidi skibidi",
+      "hashtag": "#hibidiskibidi",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 3,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 829751,
+      "totalViews": 2450000,
+      "creatorAccounts": 25,
+      "momentumScore": 904751,
+      "firstSeen": {
+        "hoursAgo": 48,
+        "en": "2 days ago",
+        "zh": "2 天前"
+      },
+      "title": {
+        "en": "Hibidi Skibidi Beat-Sync Meme Clip",
+        "zh": "Hibidi Skibidi 魔性卡点短片"
+      },
+      "description": {
+        "en": "A fast-rising meme format where one portrait is animated into an expressive facial-motion and stomp clip timed to viral comedic audio.",
+        "zh": "上传一张人物照片，生成带魔性表情律动与节奏卡点的搞笑短视频"
+      },
+      "cta": {
+        "url": "/effects/angry-dance",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Angry Dance AI",
+          "zh": "拍同款愤怒之舞"
+        },
+        "previewImage": "/samples/angry-dance.jpg"
+      },
+      "overallRank": 3
+    },
+    {
+      "id": "grand-theft-auto6",
+      "trendKey": "grand theft auto6",
+      "hashtag": "#grandtheftauto6",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 4,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 734134,
+      "totalViews": 734000,
+      "creatorAccounts": 4,
+      "momentumScore": 746134,
+      "firstSeen": {
+        "hoursAgo": 144,
+        "en": "6 days ago",
+        "zh": "6 天前"
+      },
+      "title": {
+        "en": "Open-World Action Loading Screen Intro",
+        "zh": "开放世界游戏加载立绘大片"
+      },
+      "description": {
+        "en": "Turns a personal photo into a stylized cel-shaded action-game loading screen with illustrated character key art and subtle camera parallax.",
+        "zh": "将个人照片转化为美式插画风游戏加载界面，包含角色立绘光影与镜头微推拉动态效果"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 4
+    },
+    {
+      "id": "minute-wassup",
+      "trendKey": "minute wassup",
+      "hashtag": "#minutewassup",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 5,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 702747,
+      "totalViews": 2960000,
+      "creatorAccounts": 8,
+      "momentumScore": 726747,
+      "firstSeen": {
+        "hoursAgo": 456,
+        "en": "19 days ago",
+        "zh": "19 天前"
+      },
+      "title": {
+        "en": "Wassup Bass-Drop Groove Transition",
+        "zh": "Wassup 街头重低音律动短片"
+      },
+      "description": {
+        "en": "Animates a still portrait with confident hip-hop shoulder-bounce and morphing motion synced to throwback bass-heavy edits.",
+        "zh": "上传一张照片，生成带有街头说唱抖肩律动与节奏变形效果的趣味短视频"
+      },
+      "cta": {
+        "url": "/effects/give-it-all-to-me-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Give It All to Me AI",
+          "zh": "拍重低音抖肩舞"
+        },
+        "previewImage": "/samples/give-it-all-to-me-ai.jpg"
+      },
+      "overallRank": 5
+    },
+    {
+      "id": "lion-riding",
+      "trendKey": "lion riding",
+      "hashtag": "#lionriding",
+      "aliases": [
+        "solo una",
+        "sola foto y obten"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 6,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 592875,
+      "totalViews": 3310000,
+      "creatorAccounts": 35,
+      "momentumScore": 697875,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Savanna Lion Riding Video",
+        "zh": "草原骑狮子大片"
+      },
+      "description": {
+        "en": "Upload one full-body or half-body photo and AI places you confidently riding a giant lion across a sunlit savanna in a 5-second tracking shot.",
+        "zh": "只需上传一张个人照片，AI 自动合成并生成你骑着雄狮漫步阳光草原的 5 秒电影感跟拍视频"
+      },
+      "cta": {
+        "url": "/effects/lion-riding-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Lion Riding AI",
+          "zh": "拍同款骑狮子"
+        },
+        "previewImage": "/samples/lion-riding-ai.jpg"
+      },
+      "overallRank": 6
+    },
+    {
+      "id": "football",
+      "trendKey": "football",
+      "hashtag": "#football",
+      "aliases": [
+        "vinijr"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 7,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 237082,
+      "totalViews": 36500000,
+      "creatorAccounts": 139,
+      "momentumScore": 654082,
+      "firstSeen": {
+        "hoursAgo": 816,
+        "en": "34 days ago",
+        "zh": "34 天前"
+      },
+      "title": {
+        "en": "Stadium Goal Celebration Highlight",
+        "zh": "绿茵场进球高光时刻"
+      },
+      "description": {
+        "en": "Animates a single portrait into an energetic stadium goal strike clip paired with crowd roar and broadcast replay framing.",
+        "zh": "上传一张照片生成绿茵场射门得分与庆祝高光片段，呈现体育赛事转播级的镜头动感"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 7
+    },
+    {
+      "id": "colored-sweater",
+      "trendKey": "colored sweater",
+      "hashtag": "#coloredsweater",
+      "aliases": [
+        "eye glowing"
+      ],
+      "category": "photo-restyle",
+      "categoryRank": 1,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 537179,
+      "totalViews": 1950000,
+      "creatorAccounts": 20,
+      "momentumScore": 597179,
+      "firstSeen": {
+        "hoursAgo": 48,
+        "en": "2 days ago",
+        "zh": "2 天前"
+      },
+      "title": {
+        "en": "Colored Sweater B&W Portrait",
+        "zh": "黑白电影感彩色毛衣肖像"
+      },
+      "description": {
+        "en": "Turns a selfie into a moody black-and-white film portrait where only the knit sweater stays pastel-colored and the eyes pop sharply.",
+        "zh": "上传一张自拍，生成质感黑白电影肖像，画面中唯独保留针织毛衣的柔和色彩并强化眼神光"
+      },
+      "cta": {
+        "url": "/effects/colored-sweater-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Colored Sweater AI",
+          "zh": "拍同款彩色毛衣照"
+        },
+        "previewImage": "/samples/colored-sweater-ai.jpg"
+      },
+      "overallRank": 8
+    },
+    {
+      "id": "ti-mismo",
+      "trendKey": "ti mismo",
+      "hashtag": "#timismo",
+      "aliases": [
+        "abrazo propio",
+        "autorretrato sanador"
+      ],
+      "category": "photo-restyle",
+      "categoryRank": 2,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 401050,
+      "totalViews": 3390000,
+      "creatorAccounts": 58,
+      "momentumScore": 575050,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Self-Embrace Healing Sketch (Abrazo Propio)",
+        "zh": "素描自我拥抱治愈写真"
+      },
+      "description": {
+        "en": "Over 3.39M views across 58+ creators: blends photorealism and graphite pencil sketch so a hand-drawn you hugs the full-color real you from behind.",
+        "zh": "累计超 339 万播放的治愈热梗：保留真人全彩五官肤色，同时让黑白铅笔素描版的自己从背后温柔环抱真我"
+      },
+      "cta": {
+        "url": "/effects/self-hug-sketch-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Self Hug Sketch AI",
+          "zh": "生成素描自我拥抱"
+        },
+        "previewImage": "/samples/self-hug-sketch-ai.jpg"
+      },
+      "overallRank": 9
+    },
+    {
+      "id": "christmas",
+      "trendKey": "christmas",
+      "hashtag": "#christmas",
+      "aliases": [
+        "halls"
+      ],
+      "category": "dance-motion",
+      "categoryRank": 1,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 243790,
+      "totalViews": 2410000,
+      "creatorAccounts": 103,
+      "momentumScore": 552790,
+      "firstSeen": {
+        "hoursAgo": 288,
+        "en": "12 days ago",
+        "zh": "12 天前"
+      },
+      "title": {
+        "en": "Holiday Sweater & Tangled-Lights Pet Portrait",
+        "zh": "圣诞毛衣与萌宠缠彩灯写真"
+      },
+      "description": {
+        "en": "Seasonal creator favorite converting people and pets into cozy holiday portraits with falling snow, antlers, and glowing string lights.",
+        "zh": "圣诞季高人气玩法，支持生成温馨人类圣诞毛衣雪景照，或猫狗缠彩灯拆礼物的搞笑圣诞贺卡"
+      },
+      "cta": {
+        "url": "/effects/christmas-pet-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Christmas Pet AI",
+          "zh": "拍圣诞萌宠写真"
+        },
+        "previewImage": "/samples/christmas-pet-ai.jpg"
+      },
+      "overallRank": 10
+    },
+    {
+      "id": "lamine-yamal",
+      "trendKey": "lamine yamal",
+      "hashtag": "#lamineyamal",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 8,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 287761,
+      "totalViews": 19120000,
+      "creatorAccounts": 78,
+      "momentumScore": 521761,
+      "firstSeen": {
+        "hoursAgo": 768,
+        "en": "32 days ago",
+        "zh": "32 天前"
+      },
+      "title": {
+        "en": "Rabona Trick-Shot Football Clip",
+        "zh": "插花脚神仙球射门短片"
+      },
+      "description": {
+        "en": "Transforms one selfie into a smooth rabona trick-shot football clip under stadium floodlights with zero manual video editing.",
+        "zh": "上传一张个人照片，无需剪辑即可自动生成在球场灯光下完成高难度插花脚射门的短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 11
+    },
+    {
+      "id": "window-peeper",
+      "trendKey": "window peeper",
+      "hashtag": "#windowpeeper",
+      "aliases": [
+        "mrbean"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 9,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 1,
+      "totalViews": 5810000,
+      "creatorAccounts": 166,
+      "momentumScore": 498001,
+      "firstSeen": {
+        "hoursAgo": 648,
+        "en": "27 days ago",
+        "zh": "27 天前"
+      },
+      "title": {
+        "en": "Window Peek Comedy POV Scene",
+        "zh": "窗外探头搞笑视角短片"
+      },
+      "description": {
+        "en": "Places the subject from a photo inside a humorous late-night diner window scene filmed from an outside-looking-in comedic POV.",
+        "zh": "将人物照片自然融入窗内吃汉堡、窗外探头张望的戏剧化搞笑主观镜头短片中"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 12
+    },
+    {
+      "id": "king-jin",
+      "trendKey": "king jin",
+      "hashtag": "#kingjin",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 10,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 348347,
+      "totalViews": 10150000,
+      "creatorAccounts": 37,
+      "momentumScore": 459347,
+      "firstSeen": {
+        "hoursAgo": 96,
+        "en": "4 days ago",
+        "zh": "4 天前"
+      },
+      "title": {
+        "en": "King Jin Boss-Walk Entrance",
+        "zh": "霸气慢镜出场大片"
+      },
+      "description": {
+        "en": "Generates a high-contrast, slow-motion boss entrance clip from a single portrait with dramatic lighting and beat-matched camera push.",
+        "zh": "用一张人像照片生成带戏剧光影与慢动作气场的霸气出场短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 13
+    },
+    {
+      "id": "needforspeed",
+      "trendKey": "needforspeed",
+      "hashtag": "#needforspeed",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 11,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 255597,
+      "totalViews": 1650000,
+      "creatorAccounts": 59,
+      "momentumScore": 432597,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Street Car Cinema & Miniature Crew Clip",
+        "zh": "爱车电影大片与微缩洗车特效"
+      },
+      "description": {
+        "en": "Car owners upload a parked vehicle photo to generate neon street drift sequences or miniature hard-hat crews foam-washing their real ride.",
+        "zh": "车主上传一张爱车静态照，生成街头漂移大片或迷你安全帽小人爬梯子泡沫洗真车的创意视频"
+      },
+      "cta": {
+        "url": "/effects/mini-workers-car-wash-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Mini Car Wash AI",
+          "zh": "拍迷你小人洗车"
+        },
+        "previewImage": "/samples/mini-workers-car-wash-ai.jpg"
+      },
+      "overallRank": 14
+    },
+    {
+      "id": "aibaby",
+      "trendKey": "aibaby",
+      "hashtag": "#aibaby",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 2,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 28700,
+      "totalViews": 58370000,
+      "creatorAccounts": 133,
+      "momentumScore": 427700,
+      "firstSeen": {
+        "hoursAgo": 696,
+        "en": "29 days ago",
+        "zh": "29 天前"
+      },
+      "title": {
+        "en": "Viral AI Baby Groove Dance",
+        "zh": "爆款 AI 宝宝扭臀跳舞"
+      },
+      "description": {
+        "en": "Over 58M cumulative plays: parents upload one clear baby photo and animate it into a joyful, giggling full-body dance routine.",
+        "zh": "累计突破 5837 万播放的常青爆款：上传一张清晰的宝宝全身照，即可生成开心扭动、挥手咯咯笑的萌娃跳舞视频"
+      },
+      "cta": {
+        "url": "/effects/ai-baby-dance",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Baby Dance",
+          "zh": "生成 AI 宝宝跳舞"
+        },
+        "previewImage": "/samples/ai-baby-dance.jpg"
+      },
+      "overallRank": 15
+    },
+    {
+      "id": "maquillaje-que-esta-rompiendo",
+      "trendKey": "maquillaje que esta rompiendo",
+      "hashtag": "#maquillajequeestarompiendo",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 12,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 365247,
+      "totalViews": 1720000,
+      "creatorAccounts": 16,
+      "momentumScore": 413247,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Avant-Garde Editorial Makeup Reveal",
+        "zh": "高定创意眼妆动态大片"
+      },
+      "description": {
+        "en": "Transforms a close-up selfie into an editorial beauty reveal showcasing bold chromatic eyeshadow details and studio lighting.",
+        "zh": "上传面部近照，生成突出眼部撞色细节与艺术光影的高定美妆视觉短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 16
+    },
+    {
+      "id": "sidemen",
+      "trendKey": "sidemen",
+      "hashtag": "#sidemen",
+      "aliases": [
+        "iconicmoment"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 13,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 20380000,
+      "creatorAccounts": 133,
+      "momentumScore": 399000,
+      "firstSeen": {
+        "hoursAgo": 576,
+        "en": "24 days ago",
+        "zh": "24 天前"
+      },
+      "title": {
+        "en": "20-vs-1 Surrounded Reaction Meme",
+        "zh": "20 围 1 名场面搞笑短片"
+      },
+      "description": {
+        "en": "Places a single uploaded portrait at the center of a crowded studio reaction circle for viral 'caught exaggerating' comedy skits.",
+        "zh": "上传一张照片即可把主角放进被众人围观质疑的搞笑综艺感围圈场景中"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 17
+    },
+    {
+      "id": "pick14daychallenge",
+      "trendKey": "pick14daychallenge",
+      "hashtag": "#pick14daychallenge",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 14,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 266025,
+      "totalViews": 2420000,
+      "creatorAccounts": 33,
+      "momentumScore": 365025,
+      "firstSeen": {
+        "hoursAgo": 264,
+        "en": "11 days ago",
+        "zh": "11 天前"
+      },
+      "title": {
+        "en": "Warm Couple Embrace & Lyric Clip",
+        "zh": "双人温暖相拥纪念短片"
+      },
+      "description": {
+        "en": "Animates couple or solo portraits into tender, romantic motion clips for multi-day relationship and memory posting challenges.",
+        "zh": "将合照或纪念照转化为自然转身微笑拥抱的浪漫情绪短视频"
+      },
+      "cta": {
+        "url": "/effects/ai-hug-video",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Hug Video",
+          "zh": "生成 AI 拥抱视频"
+        },
+        "previewImage": "/samples/ai-hug-video.jpg"
+      },
+      "overallRank": 18
+    },
+    {
+      "id": "gta-6",
+      "trendKey": "gta 6",
+      "hashtag": "#gta6",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 15,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 319158,
+      "totalViews": 509000,
+      "creatorAccounts": 11,
+      "momentumScore": 352158,
+      "firstSeen": {
+        "hoursAgo": 144,
+        "en": "6 days ago",
+        "zh": "6 天前"
+      },
+      "title": {
+        "en": "Vice-Neon Character Splash Clip",
+        "zh": "霓虹都市角色登场动画"
+      },
+      "description": {
+        "en": "Converts a selfie into a sunset-neon illustrated character splash screen with smooth foreground-background separation.",
+        "zh": "把自拍转换成落日霓虹色调的都市插画角色开场动画，前后景层次分明"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 19
+    },
+    {
+      "id": "bulin-47",
+      "trendKey": "bulin 47",
+      "hashtag": "#bulin47",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 3,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 52130000,
+      "creatorAccounts": 92,
+      "momentumScore": 276000,
+      "firstSeen": {
+        "hoursAgo": 816,
+        "en": "34 days ago",
+        "zh": "34 天前"
+      },
+      "title": {
+        "en": "Dembow Shoulder-Bounce Freestyle Dance",
+        "zh": "拉美街头抖肩说唱舞"
+      },
+      "description": {
+        "en": "High-energy freestyle dance format (52M+ total views) animating any static character photo with confident shoulder-bounce choreography.",
+        "zh": "累计超 5213 万播放的热门街头律动舞，让静态照片人物做出极具感染力的标志性抖肩与说唱手势"
+      },
+      "cta": {
+        "url": "/effects/give-it-all-to-me-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Give It All to Me AI",
+          "zh": "拍重低音抖肩舞"
+        },
+        "previewImage": "/samples/give-it-all-to-me-ai.jpg"
+      },
+      "overallRank": 20
+    },
+    {
+      "id": "michael-jackson",
+      "trendKey": "michael jackson",
+      "hashtag": "#michaeljackson",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 4,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 6921,
+      "totalViews": 5060000,
+      "creatorAccounts": 88,
+      "momentumScore": 270921,
+      "firstSeen": {
+        "hoursAgo": 408,
+        "en": "17 days ago",
+        "zh": "17 天前"
+      },
+      "title": {
+        "en": "Spooky Night Zombie Ambush & Dance",
+        "zh": "暗夜绿眼僵尸变身与齐舞"
+      },
+      "description": {
+        "en": "Animates portraits or pets with dramatic night-horror lighting, glowing eyes, and sudden spooky motion.",
+        "zh": "结合戏剧感暗夜惊悚灯光与发光双眼特效，把静态照片驱动为反差十足的僵尸动效短片"
+      },
+      "cta": {
+        "url": "/effects/zombie-pet-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Zombie Pet AI",
+          "zh": "试试僵尸宠物特效"
+        },
+        "previewImage": "/samples/zombie-pet-ai.jpg"
+      },
+      "overallRank": 21
+    },
+    {
+      "id": "pranking-my-friends-with-the-bob-filter",
+      "trendKey": "pranking my friends with the bob filter",
+      "hashtag": "#prankingmyfriendswiththebobfilter",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 3,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 4010000,
+      "creatorAccounts": 88,
+      "momentumScore": 264000,
+      "firstSeen": {
+        "hoursAgo": 816,
+        "en": "34 days ago",
+        "zh": "34 天前"
+      },
+      "title": {
+        "en": "Big-Head Bobblehead Friend Prank",
+        "zh": "大头摇头娃娃恶搞朋友滤镜"
+      },
+      "description": {
+        "en": "Exaggerates head proportions on group or friend photos into playful bobblehead caricatures built for group-chat reactions.",
+        "zh": "把朋友照片处理成夸张搞笑的大头摇头娃娃比例，非常适合好友群聊整蛊互动"
+      },
+      "cta": {
+        "url": "/effects/ai-caricature",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Caricature",
+          "zh": "生成同款大头漫画"
+        },
+        "previewImage": "/samples/ai-caricature.jpg"
+      },
+      "overallRank": 22
+    },
+    {
+      "id": "no-scrubs",
+      "trendKey": "no scrubs",
+      "hashtag": "#noscrubs",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 5,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 134244,
+      "totalViews": 577000,
+      "creatorAccounts": 40,
+      "momentumScore": 254244,
+      "firstSeen": {
+        "hoursAgo": 600,
+        "en": "25 days ago",
+        "zh": "25 天前"
+      },
+      "title": {
+        "en": "90s R&B Throwback Routine",
+        "zh": "90 年代复古 R&B 律动舞"
+      },
+      "description": {
+        "en": "Turns one standing portrait into crisp late-90s R&B music-video choreography with smooth hip-and-arm groove.",
+        "zh": "只需一张正面半身或全身照，即可生成流畅复刻 90 年代经典 R&B 律动的舞蹈短片"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 23
+    },
+    {
+      "id": "jean-phil",
+      "trendKey": "jean phil",
+      "hashtag": "#jeanphil",
+      "aliases": [
+        "toc toc"
+      ],
+      "category": "dance-motion",
+      "categoryRank": 6,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 15,
+      "totalViews": 3100000,
+      "creatorAccounts": 79,
+      "momentumScore": 237015,
+      "firstSeen": {
+        "hoursAgo": 816,
+        "en": "34 days ago",
+        "zh": "34 天前"
+      },
+      "title": {
+        "en": "Toc-Toc Bodybuilder Comedy Dance",
+        "zh": "肌肉猛男反差萌律动舞"
+      },
+      "description": {
+        "en": "Pairs an exaggerated muscular physique restyle with upbeat comedic dance moves for high-shareability reaction clips.",
+        "zh": "把普通人像变成夸张健美肌肉身材并配合欢快节奏跳舞，凭强烈反差感收获高转发"
+      },
+      "cta": {
+        "url": "/effects/ai-muscle-generator",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Muscle Generator",
+          "zh": "体验 AI 肌肉生成"
+        },
+        "previewImage": "/samples/ai-muscle-generator.jpg"
+      },
+      "overallRank": 24
+    },
+    {
+      "id": "en-bas",
+      "trendKey": "en bas",
+      "hashtag": "#enbas",
+      "aliases": [
+        "post super trendy",
+        "reproduire facilement les mouvements"
+      ],
+      "category": "dance-motion",
+      "categoryRank": 7,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 3460000,
+      "creatorAccounts": 71,
+      "momentumScore": 213000,
+      "firstSeen": {
+        "hoursAgo": 792,
+        "en": "33 days ago",
+        "zh": "33 天前"
+      },
+      "title": {
+        "en": "Crossed-Arms Tsundere Pout & Stomp",
+        "zh": "傲娇抱胸鼓腮跺脚舞"
+      },
+      "description": {
+        "en": "Turns a half-body portrait or couple selfie into an adorably dramatic crossed-arms pout, head-turn 'hmph!', and rhythmic foot stomp.",
+        "zh": "把半身自拍或穿搭照驱动为双手抱胸、鼓腮偏头“哼！”加踩点跺脚的可爱赌气短视频"
+      },
+      "cta": {
+        "url": "/effects/tsundere-hmph-stomp-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Tsundere Stomp AI",
+          "zh": "拍傲娇跺脚舞"
+        },
+        "previewImage": "/samples/tsundere-hmph-stomp-ai.jpg"
+      },
+      "overallRank": 25
+    },
+    {
+      "id": "mermaid",
+      "trendKey": "mermaid",
+      "hashtag": "#mermaid",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 4,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 144422,
+      "totalViews": 854000,
+      "creatorAccounts": 7,
+      "momentumScore": 165422,
+      "firstSeen": {
+        "hoursAgo": 480,
+        "en": "20 days ago",
+        "zh": "20 天前"
+      },
+      "title": {
+        "en": "Underwater Mermaid Fantasy Portrait",
+        "zh": "梦幻海底美人鱼写真"
+      },
+      "description": {
+        "en": "Transforms an everyday portrait into a glowing underwater mermaid scene with iridescent scales, coral reefs, and surface light rays.",
+        "zh": "将日常照片转换为梦幻海底美人鱼肖像，带有虹彩鱼尾、珊瑚礁与穿透海面的丁达尔光效"
+      },
+      "cta": {
+        "url": "/effects/ai-mermaid-filter",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Mermaid Filter",
+          "zh": "拍同款美人鱼写真"
+        },
+        "previewImage": "/samples/ai-mermaid-filter.jpg"
+      },
+      "overallRank": 26
+    },
+    {
+      "id": "sirene",
+      "trendKey": "sirene",
+      "hashtag": "#sirene",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 5,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 141698,
+      "totalViews": 467000,
+      "creatorAccounts": 5,
+      "momentumScore": 156698,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Bioluminescent Ocean Siren Restyle",
+        "zh": "深海发光人鱼公主写真"
+      },
+      "description": {
+        "en": "French-tagged variant of the mermaid portrait wave emphasizing bioluminescent water particles and ethereal ocean styling.",
+        "zh": "法语区走红的深海人鱼公主风格改图，突出梦幻荧光粒子与深海仙气妆造"
+      },
+      "cta": {
+        "url": "/effects/ai-mermaid-filter",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Mermaid Filter",
+          "zh": "拍同款美人鱼写真"
+        },
+        "previewImage": "/samples/ai-mermaid-filter.jpg"
+      },
+      "overallRank": 27
+    },
+    {
+      "id": "swaydance",
+      "trendKey": "swaydance",
+      "hashtag": "#swaydance",
+      "aliases": [
+        "babydance"
+      ],
+      "category": "dance-motion",
+      "categoryRank": 8,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 9898,
+      "totalViews": 3910000,
+      "creatorAccounts": 46,
+      "momentumScore": 147898,
+      "firstSeen": {
+        "hoursAgo": 672,
+        "en": "28 days ago",
+        "zh": "28 天前"
+      },
+      "title": {
+        "en": "Sway & Sassy Cat/Baby Groove",
+        "zh": "丝滑扭胯摇摆节奏舞"
+      },
+      "description": {
+        "en": "Smooth side-to-side hip-sway animation widely used on baby portraits and grumpy household cats.",
+        "zh": "在萌娃与高冷猫咪照片上广受欢迎的丝滑左右扭胯摇摆舞，反差萌拉满"
+      },
+      "cta": {
+        "url": "/effects/cat-dance-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Cat Dance AI",
+          "zh": "拍同款猫咪跳舞"
+        },
+        "previewImage": "/samples/cat-dance-ai.jpg"
+      },
+      "overallRank": 28
+    },
+    {
+      "id": "baile",
+      "trendKey": "baile",
+      "hashtag": "#baile",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 9,
+      "signal": "hot",
+      "isNew": true,
+      "delta24h": 2,
+      "totalViews": 33870000,
+      "creatorAccounts": 48,
+      "momentumScore": 144002,
+      "firstSeen": {
+        "hoursAgo": 720,
+        "en": "30 days ago",
+        "zh": "30 天前"
+      },
+      "title": {
+        "en": "Baile Angry Stomp & Finger-Point Dance",
+        "zh": "愤怒指人踩点跺脚舞 (Baile Angry)"
+      },
+      "description": {
+        "en": "Over 33.8M cumulative views: pairs a hilarious furious scowl and finger-pointing attitude with heavy rhythmic stomps from 1 photo.",
+        "zh": "累计超 3387 万播放的招牌情绪舞：皱眉瞪眼、指人握拳配魔性重踏舞步，越生气越好笑"
+      },
+      "cta": {
+        "url": "/effects/angry-dance",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Angry Dance AI",
+          "zh": "拍同款愤怒之舞"
+        },
+        "previewImage": "/samples/angry-dance.jpg"
+      },
+      "overallRank": 29
+    },
+    {
+      "id": "gangnam-style",
+      "trendKey": "gangnam style",
+      "hashtag": "#gangnamstyle",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 10,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 3460000,
+      "creatorAccounts": 48,
+      "momentumScore": 144000,
+      "firstSeen": {
+        "hoursAgo": 648,
+        "en": "27 days ago",
+        "zh": "27 天前"
+      },
+      "title": {
+        "en": "Classic K-Pop Horse-Riding Dance",
+        "zh": "经典骑马舞魔性复刻"
+      },
+      "description": {
+        "en": "Nostalgic crowd-pleaser animating portraits or characters into 10-second K-pop horse-riding dance clips.",
+        "zh": "让任意人物照片一键跳起高辨识度的经典骑马舞动作，输出竖屏搞笑短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 30
+    },
+    {
+      "id": "van-damme",
+      "trendKey": "van damme",
+      "hashtag": "#vandamme",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 11,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 3220000,
+      "creatorAccounts": 47,
+      "momentumScore": 141000,
+      "firstSeen": {
+        "hoursAgo": 696,
+        "en": "29 days ago",
+        "zh": "29 天前"
+      },
+      "title": {
+        "en": "80s Retro Funk Groove & Split",
+        "zh": "复古巴西 Funk 律动舞"
+      },
+      "description": {
+        "en": "Combines vintage 80s film grain with smooth Brazilian funk footwork from a single uploaded photo.",
+        "zh": "结合复古胶片滤镜与巴西 Funk 律动舞步，将静态人像变为动感怀旧短片"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 31
+    },
+    {
+      "id": "bad-times",
+      "trendKey": "bad times",
+      "hashtag": "#badtimes",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 12,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 2300000,
+      "creatorAccounts": 47,
+      "momentumScore": 141000,
+      "firstSeen": {
+        "hoursAgo": 792,
+        "en": "33 days ago",
+        "zh": "33 天前"
+      },
+      "title": {
+        "en": "Mini Character Hip-Hop Groove",
+        "zh": "萌系角色嘻哈街舞"
+      },
+      "description": {
+        "en": "Animates baby portraits or stylized characters into upbeat hip-hop footwork timed to catchy vocal hooks.",
+        "zh": "将宝宝照片或可爱角色驱动为踩点精准的嘻哈街舞短视频"
+      },
+      "cta": {
+        "url": "/effects/ai-baby-dance",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Baby Dance",
+          "zh": "生成 AI 宝宝跳舞"
+        },
+        "previewImage": "/samples/ai-baby-dance.jpg"
+      },
+      "overallRank": 32
+    },
+    {
+      "id": "poner-aretes",
+      "trendKey": "poner aretes",
+      "hashtag": "#poneraretes",
+      "aliases": [
+        "pusiera esto",
+        "brackets en una"
+      ],
+      "category": "photo-restyle",
+      "categoryRank": 6,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 1240000,
+      "creatorAccounts": 47,
+      "momentumScore": 141000,
+      "firstSeen": {
+        "hoursAgo": 600,
+        "en": "25 days ago",
+        "zh": "25 天前"
+      },
+      "title": {
+        "en": "Virtual Jewelry & Piercing Try-On",
+        "zh": "AI 虚拟耳饰与配饰试戴对比"
+      },
+      "description": {
+        "en": "Before-and-after photo restyle trend where creators preview earrings, studs, or accessories on their own selfie.",
+        "zh": "上传自拍生成佩戴耳环或精致饰品的前后对比图，低成本预览配饰上脸效果"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 33
+    },
+    {
+      "id": "ice-baby",
+      "trendKey": "ice baby",
+      "hashtag": "#icebaby",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 13,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 728000,
+      "creatorAccounts": 45,
+      "momentumScore": 135000,
+      "firstSeen": {
+        "hoursAgo": 192,
+        "en": "8 days ago",
+        "zh": "8 天前"
+      },
+      "title": {
+        "en": "Old-School Beat Step Routine",
+        "zh": "复古说唱踩点舞"
+      },
+      "description": {
+        "en": "Drives a single standing portrait through crisp old-school hip-hop step choreography.",
+        "zh": "上传单人站姿照片，自动生成跟随经典复古说唱节拍律动的舞蹈视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 34
+    },
+    {
+      "id": "iphone-kupi",
+      "trendKey": "iphone kupi",
+      "hashtag": "#iphonekupi",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 14,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 4060000,
+      "creatorAccounts": 44,
+      "momentumScore": 132000,
+      "firstSeen": {
+        "hoursAgo": 504,
+        "en": "21 days ago",
+        "zh": "21 天前"
+      },
+      "title": {
+        "en": "iPhone Kupi Viral Beat Dance",
+        "zh": "iPhone Kupi 魔性洗脑舞"
+      },
+      "description": {
+        "en": "Over 4M plays across Eastern European and global TikTok feeds turning everyday portraits into catchy beat-synced dances.",
+        "zh": "海外破 406 万播放的洗脑神曲舞蹈玩法，一张照片即可生成踩点魔性舞步"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 35
+    },
+    {
+      "id": "homealone",
+      "trendKey": "homealone",
+      "hashtag": "#homealone",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 15,
+      "signal": "rising",
+      "isNew": true,
+      "delta24h": 86079,
+      "totalViews": 9860000,
+      "creatorAccounts": 15,
+      "momentumScore": 131079,
+      "firstSeen": {
+        "hoursAgo": 48,
+        "en": "2 days ago",
+        "zh": "2 天前"
+      },
+      "title": {
+        "en": "Deck the Halls Holiday Living-Room Dance",
+        "zh": "圣诞客厅欢乐群舞短片"
+      },
+      "description": {
+        "en": "Explosive holiday trend turning a single photo into a festive living-room Christmas dance surrounded by twinkling string lights.",
+        "zh": "单日暴涨超百万播放的圣诞爆款玩法，上传照片即可融入彩灯闪烁的温馨客厅跳起节日欢快舞蹈"
+      },
+      "cta": {
+        "url": "/effects/ai-christmas-photo",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Christmas Photo",
+          "zh": "生成 AI 圣诞写真"
+        },
+        "previewImage": "/samples/ai-christmas-photo.jpg"
+      },
+      "overallRank": 36
+    },
+    {
+      "id": "lady-gaga-s",
+      "trendKey": "lady gaga's",
+      "hashtag": "#ladygagas",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 16,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 1260000,
+      "creatorAccounts": 36,
+      "momentumScore": 108000,
+      "firstSeen": {
+        "hoursAgo": 144,
+        "en": "6 days ago",
+        "zh": "6 天前"
+      },
+      "title": {
+        "en": "Supernatural Gothic Trio Crossover Clip",
+        "zh": "超自然暗黑古堡同框短片"
+      },
+      "description": {
+        "en": "Places a creator's uploaded portrait into a dramatic supernatural gothic drama scene with moody candlelit transitions.",
+        "zh": "上传个人照片生成暗黑超自然古堡氛围的多角色戏剧感同框短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 37
+    },
+    {
+      "id": "burning-bridges",
+      "trendKey": "burning bridges",
+      "hashtag": "#burningbridges",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 17,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 3660000,
+      "creatorAccounts": 35,
+      "momentumScore": 105000,
+      "firstSeen": {
+        "hoursAgo": 816,
+        "en": "34 days ago",
+        "zh": "34 天前"
+      },
+      "title": {
+        "en": "Cinematic Burning Bridge Walk-Away",
+        "zh": "火光断桥电影感转身大片"
+      },
+      "description": {
+        "en": "3.66M cumulative views: places a single portrait walking calmly away from a blazing bridge amid cinematic sparks and smoke.",
+        "zh": "累计 366 万播放的戏剧感大片：将人物照片融入火光与烟雾交织的燃烧断桥慢镜场景"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 38
+    },
+    {
+      "id": "gratis-o-consejos",
+      "trendKey": "gratis o consejos",
+      "hashtag": "#gratisoconsejos",
+      "aliases": [
+        "guarda este magnific"
+      ],
+      "category": "photo-restyle",
+      "categoryRank": 7,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 22000,
+      "creatorAccounts": 35,
+      "momentumScore": 105000,
+      "firstSeen": {
+        "hoursAgo": 312,
+        "en": "13 days ago",
+        "zh": "13 天前"
+      },
+      "title": {
+        "en": "Painted Body-Art Aesthetic Portrait",
+        "zh": "几何彩绘艺术风格肖像"
+      },
+      "description": {
+        "en": "Applies bold geometric color-block painting aesthetics to portrait photography inspired by iconic indie music-video art.",
+        "zh": "将人像照片重绘为几何色块油彩艺术风格，呈现鲜明的独立视觉海报质感"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 39
+    },
+    {
+      "id": "google",
+      "trendKey": "google",
+      "hashtag": "#google",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 8,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 5950000,
+      "creatorAccounts": 32,
+      "momentumScore": 96000,
+      "firstSeen": {
+        "hoursAgo": 768,
+        "en": "32 days ago",
+        "zh": "32 天前"
+      },
+      "title": {
+        "en": "One-Shot AI Studio Portrait Filter",
+        "zh": "一键影棚级质感人像滤镜"
+      },
+      "description": {
+        "en": "Clean studio lighting and color-graded portrait restyling from casual phone selfies.",
+        "zh": "把日常随手拍手机照片重塑为影棚级布光与细腻色调的质感人像"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 40
+    },
+    {
+      "id": "short-boyfriend",
+      "trendKey": "short boyfriend",
+      "hashtag": "#shortboyfriend",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 9,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 38000,
+      "creatorAccounts": 30,
+      "momentumScore": 90000,
+      "firstSeen": {
+        "hoursAgo": 504,
+        "en": "21 days ago",
+        "zh": "21 天前"
+      },
+      "title": {
+        "en": "Exaggerated Couple Height-Gap Meme",
+        "zh": "夸张身高差情侣搞笑合照"
+      },
+      "description": {
+        "en": "Playful couple photo edit exaggerating height differences for light-hearted comedy trends on TikTok.",
+        "zh": "上传情侣照片生成戏剧化反差身高差的幽默合照，适合情侣账号互动玩梗"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 41
+    },
+    {
+      "id": "ballondor",
+      "trendKey": "ballondor",
+      "hashtag": "#ballondor",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 18,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 6350000,
+      "creatorAccounts": 29,
+      "momentumScore": 87000,
+      "firstSeen": {
+        "hoursAgo": 576,
+        "en": "24 days ago",
+        "zh": "24 天前"
+      },
+      "title": {
+        "en": "Golden Trophy Stage Ceremony Clip",
+        "zh": "足球金奖颁奖台捧杯大片"
+      },
+      "description": {
+        "en": "6.35M views across sports fans turning a casual selfie into a spotlight gala trophy celebration clip.",
+        "zh": "累计 635 万播放的球迷热梗：上传自拍即可生成站在聚光灯颁奖典礼舞台举起金杯的高光短片"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 42
+    },
+    {
+      "id": "caricature",
+      "trendKey": "caricature",
+      "hashtag": "#caricature",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 10,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 1260000,
+      "creatorAccounts": 28,
+      "momentumScore": 84000,
+      "firstSeen": {
+        "hoursAgo": 600,
+        "en": "25 days ago",
+        "zh": "25 天前"
+      },
+      "title": {
+        "en": "Hand-Drawn Big-Head Caricature",
+        "zh": "手绘夸张大头漫画头像"
+      },
+      "description": {
+        "en": "Converts solo portraits, couples, or pets into expressive hand-drawn caricatures with bold ink lines and recognizable features.",
+        "zh": "将单人、情侣或宠物照片转换成线条鲜明、五官神似又夸张逗趣的手绘大头漫画"
+      },
+      "cta": {
+        "url": "/effects/ai-caricature",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Caricature",
+          "zh": "生成同款大头漫画"
+        },
+        "previewImage": "/samples/ai-caricature.jpg"
+      },
+      "overallRank": 43
+    },
+    {
+      "id": "borde-infinito-en-rascacielos",
+      "trendKey": "borde infinito en rascacielos",
+      "hashtag": "#bordeinfinitoenrascacielos",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 19,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 117000,
+      "creatorAccounts": 26,
+      "momentumScore": 78000,
+      "firstSeen": {
+        "hoursAgo": 312,
+        "en": "13 days ago",
+        "zh": "13 天前"
+      },
+      "title": {
+        "en": "100-Story Skyscraper Infinity Pool Drop Prank",
+        "zh": "百层摩天楼无边泳池火烈鸟滑落整蛊"
+      },
+      "description": {
+        "en": "Places a friend's photo onto a pink flamingo floatie tipping right over a 100-story rooftop infinity pool waterfall edge.",
+        "zh": "将照片人物放上百层摩天楼顶无边泳池边缘倾斜的粉色火烈鸟浮排，上演顺水流滑落的恐高整蛊大片"
+      },
+      "cta": {
+        "url": "/effects/infinity-pool-prank-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Infinity Pool Prank",
+          "zh": "拍高空泳池滑落"
+        },
+        "previewImage": "/samples/infinity-pool-prank-ai.jpg"
+      },
+      "overallRank": 44
+    },
+    {
+      "id": "sweater",
+      "trendKey": "sweater",
+      "hashtag": "#sweater",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 11,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 24663,
+      "totalViews": 435000,
+      "creatorAccounts": 16,
+      "momentumScore": 72663,
+      "firstSeen": {
+        "hoursAgo": 48,
+        "en": "2 days ago",
+        "zh": "2 天前"
+      },
+      "title": {
+        "en": "Eye-Matched Knit Sweater Portrait",
+        "zh": "瞳色呼应针织毛衣电影感写真"
+      },
+      "description": {
+        "en": "Pairs a subject's portrait with a custom-colored chunky knit sweater tuned to accentuate eye color and cinematic contrast.",
+        "zh": "根据人物气质与眼神细节生成特定配色的粗针毛衣质感肖像，突出冷暖视觉反差"
+      },
+      "cta": {
+        "url": "/effects/colored-sweater-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Colored Sweater AI",
+          "zh": "拍同款彩色毛衣照"
+        },
+        "previewImage": "/samples/colored-sweater-ai.jpg"
+      },
+      "overallRank": 45
+    },
+    {
+      "id": "auto-real-detras",
+      "trendKey": "auto real detras",
+      "hashtag": "#autorealdetras",
+      "aliases": [
+        "tu coche",
+        "vehiculo miniatura crea"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 20,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 414000,
+      "creatorAccounts": 20,
+      "momentumScore": 60000,
+      "firstSeen": {
+        "hoursAgo": 264,
+        "en": "11 days ago",
+        "zh": "11 天前"
+      },
+      "title": {
+        "en": "Miniature Car & Tiny Crew Optical Illusion",
+        "zh": "真车微缩模型与小人洗车奇观"
+      },
+      "description": {
+        "en": "Spanish-speaking CarTok trend pairing a real parked car, truck, or bike with miniature scale effects and tiny toy detail crews.",
+        "zh": "西语车主圈热门玩法：保持真实爱车外观不变，加入微缩比例错觉或迷你工程小人互动"
+      },
+      "cta": {
+        "url": "/effects/mini-workers-car-wash-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Mini Car Wash AI",
+          "zh": "拍迷你小人洗车"
+        },
+        "previewImage": "/samples/mini-workers-car-wash-ai.jpg"
+      },
+      "overallRank": 46
+    },
+    {
+      "id": "inbetweeners",
+      "trendKey": "inbetweeners",
+      "hashtag": "#inbetweeners",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 21,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 1220000,
+      "creatorAccounts": 18,
+      "momentumScore": 54000,
+      "firstSeen": {
+        "hoursAgo": 552,
+        "en": "23 days ago",
+        "zh": "23 天前"
+      },
+      "title": {
+        "en": "Brit-Com Slapstick Scene Cut",
+        "zh": "英式青春喜剧名场面卡点短片"
+      },
+      "description": {
+        "en": "Drops an uploaded friend portrait into awkward, fast-cut British teen-comedy misadventure scenes.",
+        "zh": "把朋友照片放进节奏轻快的英式青春喜剧尴尬名场面卡点视频中"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 47
+    },
+    {
+      "id": "edicion",
+      "trendKey": "edicion",
+      "hashtag": "#edicion",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 12,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 38338,
+      "totalViews": 39000,
+      "creatorAccounts": 5,
+      "momentumScore": 53338,
+      "firstSeen": {
+        "hoursAgo": 240,
+        "en": "10 days ago",
+        "zh": "10 天前"
+      },
+      "title": {
+        "en": "Creative Prompt Photo Restyle",
+        "zh": "创意指令氛围感改图"
+      },
+      "description": {
+        "en": "Spanish-language creator trend transforming ordinary snapshots into stylized editorial scenes with single-sentence prompts.",
+        "zh": "西语区热门的一句话创意改图玩法，将日常抓拍升级为杂志感视觉大片"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 48
+    },
+    {
+      "id": "titanic",
+      "trendKey": "titanic",
+      "hashtag": "#titanic",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 13,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 2822,
+      "creatorAccounts": 15,
+      "momentumScore": 45000,
+      "firstSeen": {
+        "hoursAgo": 17,
+        "en": "17 hours ago",
+        "zh": "17 小时前"
+      },
+      "title": {
+        "en": "Heart of the Ocean Sunset Liner Meme",
+        "zh": "夕阳游轮海洋之心蓝钻变装"
+      },
+      "description": {
+        "en": "Reimagines any selfie (especially bearded friends!) at the bow of a golden-sunset vintage ocean liner holding up a sparkling blue heart sapphire.",
+        "zh": "将个人自拍融入金色夕阳下的复古远洋游轮船头，迎着海风深情举起巨型心形蓝宝石项链"
+      },
+      "cta": {
+        "url": "/effects/heart-of-the-ocean-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Heart of the Ocean AI",
+          "zh": "拍海洋之心蓝钻"
+        },
+        "previewImage": "/samples/heart-of-the-ocean-ai.jpg"
+      },
+      "overallRank": 49
+    },
+    {
+      "id": "fotograf",
+      "trendKey": "fotograf",
+      "hashtag": "#fotograf",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 14,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 588,
+      "totalViews": 1270000,
+      "creatorAccounts": 13,
+      "momentumScore": 39588,
+      "firstSeen": {
+        "hoursAgo": 672,
+        "en": "28 days ago",
+        "zh": "28 天前"
+      },
+      "title": {
+        "en": "Editorial Portrait Variant Restyle",
+        "zh": "杂志感人像光影重绘"
+      },
+      "description": {
+        "en": "1.27M plays: transforms everyday portraits into crisp editorial studio variants while keeping facial identity intact.",
+        "zh": "累计 127 万播放：在保留人物真实五官的前提下重塑杂志棚拍光影与色调"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 50
+    },
+    {
+      "id": "se-tatue-mi",
+      "trendKey": "se tatue mi",
+      "hashtag": "#setatuemi",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 15,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 2580000,
+      "creatorAccounts": 13,
+      "momentumScore": 39000,
+      "firstSeen": {
+        "hoursAgo": 144,
+        "en": "6 days ago",
+        "zh": "6 天前"
+      },
+      "title": {
+        "en": "Couple & Sleeve Ink Prank Photo",
+        "zh": "情侣纹身与逼真花臂整蛊照"
+      },
+      "description": {
+        "en": "2.58M views in 6 days: adds hyper-convincing portrait or fine-line sleeve ink onto casual photos to test partner and family reactions.",
+        "zh": "6 天斩获 258 万播放：在日常照片手臂或背部生成以假乱真的纹身图案，发给家人朋友看反应"
+      },
+      "cta": {
+        "url": "/effects/fake-tattoo-prank-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Fake Tattoo Prank",
+          "zh": "试逼真纹身整蛊"
+        },
+        "previewImage": "/samples/fake-tattoo-prank-ai.jpg"
+      },
+      "overallRank": 51
+    },
+    {
+      "id": "speed-scene",
+      "trendKey": "speed scene",
+      "hashtag": "#speedscene",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 22,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 516000,
+      "creatorAccounts": 13,
+      "momentumScore": 39000,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Night Highway Drift Car Scene",
+        "zh": "暗夜公路超跑漂移大片"
+      },
+      "description": {
+        "en": "Turns a parked car snapshot into a neon midnight highway chase and drift sequence.",
+        "zh": "上传停放的汽车照片，生成霓虹夜景高速漂移与追逐镜头"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 52
+    },
+    {
+      "id": "grand-theft-auto",
+      "trendKey": "grand theft auto",
+      "hashtag": "#grandtheftauto",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 23,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 6010000,
+      "creatorAccounts": 12,
+      "momentumScore": 36000,
+      "firstSeen": {
+        "hoursAgo": 48,
+        "en": "2 days ago",
+        "zh": "2 天前"
+      },
+      "title": {
+        "en": "Stylized Open-World Character Cutscene",
+        "zh": "都市开放世界插画风转场短片"
+      },
+      "description": {
+        "en": "6.01M views: applies bold cel-shaded open-world game color grading and character reveal motion to everyday photos.",
+        "zh": "累计 601 万播放：为日常照片套用鲜明的美式开放世界插画色调与角色登场运镜"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 53
+    },
+    {
+      "id": "caseoh",
+      "trendKey": "caseoh",
+      "hashtag": "#caseoh",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 16,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 106000,
+      "creatorAccounts": 12,
+      "momentumScore": 36000,
+      "firstSeen": {
+        "hoursAgo": 96,
+        "en": "4 days ago",
+        "zh": "4 天前"
+      },
+      "title": {
+        "en": "Streamer Groove & Stomp Dance Clip",
+        "zh": "主播反差萌踩点跺脚热舞"
+      },
+      "description": {
+        "en": "Animates any portrait into high-energy comedic bounce and stomp dance choreography.",
+        "zh": "上传单人照片生成充满喜剧张力的重拍跺脚与摇摆热舞视频"
+      },
+      "cta": {
+        "url": "/effects/angry-dance",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Angry Dance AI",
+          "zh": "拍同款愤怒之舞"
+        },
+        "previewImage": "/samples/angry-dance.jpg"
+      },
+      "overallRank": 54
+    },
+    {
+      "id": "back-tattoo",
+      "trendKey": "back tattoo",
+      "hashtag": "#backtattoo",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 16,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 3200000,
+      "creatorAccounts": 11,
+      "momentumScore": 33000,
+      "firstSeen": {
+        "hoursAgo": 264,
+        "en": "11 days ago",
+        "zh": "11 天前"
+      },
+      "title": {
+        "en": "Ultra-Realistic Fresh Tattoo Prank",
+        "zh": "逼真新纹身整蛊爸妈滤镜"
+      },
+      "description": {
+        "en": "Over 5.7M combined plays across tattoo prank tags: wraps realistic black-and-grey ink and subtle fresh redness onto skin without altering room lighting.",
+        "zh": "多标签合计超 570 万播放的整蛊神器：锁死原图房间背景与皮肤毛孔，贴合带微红质感的逼真新纹身"
+      },
+      "cta": {
+        "url": "/effects/fake-tattoo-prank-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Fake Tattoo Prank",
+          "zh": "试逼真纹身整蛊"
+        },
+        "previewImage": "/samples/fake-tattoo-prank-ai.jpg"
+      },
+      "overallRank": 55
+    },
+    {
+      "id": "selflove",
+      "trendKey": "selflove",
+      "hashtag": "#selflove",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 17,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 1790,
+      "totalViews": 13000,
+      "creatorAccounts": 8,
+      "momentumScore": 25790,
+      "firstSeen": {
+        "hoursAgo": 24,
+        "en": "1 day ago",
+        "zh": "1 天前"
+      },
+      "title": {
+        "en": "Pencil-Sketch Back-Hug Portrait",
+        "zh": "铅笔手绘背后拥抱治愈照"
+      },
+      "description": {
+        "en": "English-tagged variant of the Self Hug Sketch wave where a charcoal-drawn double wraps warm arms around the subject.",
+        "zh": "英文圈流行的素描自我拥抱玩法，一张单人照即可生成手绘分身背后拥抱真人的温暖画面"
+      },
+      "cta": {
+        "url": "/effects/self-hug-sketch-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Self Hug Sketch AI",
+          "zh": "生成素描自我拥抱"
+        },
+        "previewImage": "/samples/self-hug-sketch-ai.jpg"
+      },
+      "overallRank": 56
+    },
+    {
+      "id": "crea-un",
+      "trendKey": "crea un",
+      "hashtag": "#creaun",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 24,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 524000,
+      "creatorAccounts": 6,
+      "momentumScore": 18000,
+      "firstSeen": {
+        "hoursAgo": 240,
+        "en": "10 days ago",
+        "zh": "10 天前"
+      },
+      "title": {
+        "en": "Holiday Snow-Globe & Duo Dance Clip",
+        "zh": "圣诞水晶球与双人同步热舞"
+      },
+      "description": {
+        "en": "Places uploaded portraits inside a glowing holiday snow globe or syncs two portraits into a cheerful seasonal dance.",
+        "zh": "将照片放入发光飘雪圣诞水晶球或生成节日双人同步趣味短片"
+      },
+      "cta": {
+        "url": "/effects/ai-christmas-photo",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Christmas Photo",
+          "zh": "生成 AI 圣诞写真"
+        },
+        "previewImage": "/samples/ai-christmas-photo.jpg"
+      },
+      "overallRank": 57
+    },
+    {
+      "id": "jensenhuang",
+      "trendKey": "jensenhuang",
+      "hashtag": "#jensenhuang",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 25,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 3400000,
+      "creatorAccounts": 5,
+      "momentumScore": 15000,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Leather-Jacket Keynote Swagger Clip",
+        "zh": "皮衣大佬发布会律动短片"
+      },
+      "description": {
+        "en": "3.4M total plays: animates tech and business portraits into upbeat dance and keynote swagger templates.",
+        "zh": "累计 340 万播放：将正装或皮衣人像照片一键驱动为反差感十足的街头律动短视频"
+      },
+      "cta": {
+        "url": "/effects/give-it-all-to-me-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Give It All to Me AI",
+          "zh": "拍重低音抖肩舞"
+        },
+        "previewImage": "/samples/give-it-all-to-me-ai.jpg"
+      },
+      "overallRank": 58
+    },
+    {
+      "id": "off-free-7-days",
+      "trendKey": "off free 7 days",
+      "hashtag": "#offfree7days",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 26,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 11000,
+      "creatorAccounts": 5,
+      "momentumScore": 15000,
+      "firstSeen": {
+        "hoursAgo": 24,
+        "en": "1 day ago",
+        "zh": "1 天前"
+      },
+      "title": {
+        "en": "Quick Portrait Sway & Pout Clip",
+        "zh": "单图轻快摇摆傲娇律动"
+      },
+      "description": {
+        "en": "Animates a static portrait into a playful sway and expressive head-tilt dance clip.",
+        "zh": "让静态半身人像做出轻快摇摆与傲娇偏头律动的短视频玩法"
+      },
+      "cta": {
+        "url": "/effects/tsundere-hmph-stomp-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Tsundere Stomp AI",
+          "zh": "拍傲娇跺脚舞"
+        },
+        "previewImage": "/samples/tsundere-hmph-stomp-ai.jpg"
+      },
+      "overallRank": 59
+    },
+    {
+      "id": "crie-esse",
+      "trendKey": "crie esse",
+      "hashtag": "#crieesse",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 27,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 867000,
+      "creatorAccounts": 4,
+      "momentumScore": 12000,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Portuguese Savanna Lion Ride Clip",
+        "zh": "葡语区单图骑雄狮短视频"
+      },
+      "description": {
+        "en": "Brazil & Portugal creator wave turning a single casual portrait into a sunlit savanna lion-riding video clip.",
+        "zh": "葡语区热传的一张照片骑雄狮玩法，上传生活照即可生成草原骑行大片"
+      },
+      "cta": {
+        "url": "/effects/lion-riding-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Lion Riding AI",
+          "zh": "拍同款骑狮子"
+        },
+        "previewImage": "/samples/lion-riding-ai.jpg"
+      },
+      "overallRank": 60
+    },
+    {
+      "id": "gtaplay",
+      "trendKey": "gtaplay",
+      "hashtag": "#gtaplay",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 28,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 43000,
+      "creatorAccounts": 4,
+      "momentumScore": 12000,
+      "firstSeen": {
+        "hoursAgo": 24,
+        "en": "1 day ago",
+        "zh": "1 天前"
+      },
+      "title": {
+        "en": "Stylized Action-Game Color Grade Clip",
+        "zh": "开放世界游戏滤镜短片"
+      },
+      "description": {
+        "en": "Applies bold illustrated action-game color grading and motion framing to a single uploaded portrait.",
+        "zh": "上传个人照片生成带标志性开放世界游戏色调与运镜效果的短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 61
+    },
+    {
+      "id": "mira-este-increible",
+      "trendKey": "mira este increible",
+      "hashtag": "#miraesteincreible",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 29,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 22000,
+      "creatorAccounts": 4,
+      "momentumScore": 12000,
+      "firstSeen": {
+        "hoursAgo": 168,
+        "en": "7 days ago",
+        "zh": "7 天前"
+      },
+      "title": {
+        "en": "Groomer vs. Dog Kung-Fu Salon Prank",
+        "zh": "小狗洗澡功夫反杀大战美容师"
+      },
+      "description": {
+        "en": "Places your dog or cat on a pet salon table with shampoo foam on its head, throwing playful kung-fu paw jabs at a shocked groomer.",
+        "zh": "把自家猫狗放上宠物美容台，顶着洗发泡沫摆出功夫架势与美容师上演泡泡横飞的搞笑反杀"
+      },
+      "cta": {
+        "url": "/effects/groomer-vs-dog-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Groomer vs Dog AI",
+          "zh": "拍小狗大战美容师"
+        },
+        "previewImage": "/samples/groomer-vs-dog-ai.jpg"
+      },
+      "overallRank": 62
+    },
+    {
+      "id": "more-hidden",
+      "trendKey": "more hidden",
+      "hashtag": "#morehidden",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 18,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 920000,
+      "creatorAccounts": 3,
+      "momentumScore": 9000,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "One-Prompt Cinema Still Restyle",
+        "zh": "一句话电影剧照级改图"
+      },
+      "description": {
+        "en": "920K views in 3 days: upgrades flat phone snapshots into anamorphic cinema stills with dramatic color grading.",
+        "zh": "3 天收获 92 万播放：把普通手机随手拍一键重塑为宽银幕电影剧照质感"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 63
+    },
+    {
+      "id": "escena-con-un-leon-usando",
+      "trendKey": "escena con un leon usando",
+      "hashtag": "#escenaconunleonusando",
+      "aliases": [
+        "asi hice este increible"
+      ],
+      "category": "photo-to-video",
+      "categoryRank": 30,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 195000,
+      "creatorAccounts": 3,
+      "momentumScore": 9000,
+      "firstSeen": {
+        "hoursAgo": 24,
+        "en": "1 day ago",
+        "zh": "1 天前"
+      },
+      "title": {
+        "en": "Big-Cat Martial-Arts Prank Clip",
+        "zh": "赤手搏猛兽反差整蛊短片"
+      },
+      "description": {
+        "en": "Slapstick comedy clip where an everyday person from one uploaded photo squares up in a martial-arts stance and sends a giant wild cat tumbling.",
+        "zh": "上传一张人物照片，上演赤手摆出功夫架势把猛兽打翻在地的无害荒诞整蛊视频"
+      },
+      "cta": {
+        "url": "/effects/tiger-fight-cctv-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Tiger Fight CCTV AI",
+          "zh": "拍监控赤手打老虎"
+        },
+        "previewImage": "/samples/tiger-fight-cctv-ai.jpg"
+      },
+      "overallRank": 64
+    },
+    {
+      "id": "blue-casual",
+      "trendKey": "blue casual",
+      "hashtag": "#bluecasual",
+      "aliases": [
+        "double portrait"
+      ],
+      "category": "photo-restyle",
+      "categoryRank": 19,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 440,
+      "totalViews": 306000,
+      "creatorAccounts": 2,
+      "momentumScore": 6440,
+      "firstSeen": {
+        "hoursAgo": 696,
+        "en": "29 days ago",
+        "zh": "29 天前"
+      },
+      "title": {
+        "en": "Blue Casual Double-Exposure Portrait",
+        "zh": "蓝调休闲双重曝光海报照"
+      },
+      "description": {
+        "en": "Creates a cool-toned magazine double-portrait composition layering two angles of the same person in coordinated blue casual wear.",
+        "zh": "用一张照片生成清冷蓝调穿搭的双人叠影写真，自带时尚杂志双重曝光海报感"
+      },
+      "cta": {
+        "url": "/tools/ai-image-generator",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Create in Image Studio",
+          "zh": "去 AI 生图制作"
+        }
+      },
+      "overallRank": 65
+    },
+    {
+      "id": "kingnasirdance",
+      "trendKey": "kingnasirdance",
+      "hashtag": "#kingnasirdance",
+      "aliases": [],
+      "category": "dance-motion",
+      "categoryRank": 17,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 491000,
+      "creatorAccounts": 2,
+      "momentumScore": 6000,
+      "firstSeen": {
+        "hoursAgo": 648,
+        "en": "27 days ago",
+        "zh": "27 天前"
+      },
+      "title": {
+        "en": "Footwork Bounce Routine Clip",
+        "zh": "街头快节奏碎步律动舞"
+      },
+      "description": {
+        "en": "Drives a single standing portrait through upbeat street footwork and shoulder-bounce choreography.",
+        "zh": "用一张站姿人像生成节奏感鲜明的街头碎步与耸肩舞蹈短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 66
+    },
+    {
+      "id": "pterodactyl",
+      "trendKey": "pterodactyl",
+      "hashtag": "#pterodactyl",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 31,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 54000,
+      "creatorAccounts": 2,
+      "momentumScore": 6000,
+      "firstSeen": {
+        "hoursAgo": 3,
+        "en": "3 hours ago",
+        "zh": "3 小时前"
+      },
+      "title": {
+        "en": "Runaway Pet Pterodactyl Leash Prank",
+        "zh": "街头遛翼龙挣脱牵引绳短片"
+      },
+      "description": {
+        "en": "Places the uploaded person into an outdoor street clip walking a giant pterodactyl on a leash right before it takes flight.",
+        "zh": "将个人照片融入街头遛翼龙搞笑场景，演绎宠物翼龙挣脱牵引绳起飞的奇幻反差"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 67
+    },
+    {
+      "id": "jawn-b2",
+      "trendKey": "jawn b2",
+      "hashtag": "#jawnb2",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 32,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 32000,
+      "creatorAccounts": 2,
+      "momentumScore": 6000,
+      "firstSeen": {
+        "hoursAgo": 24,
+        "en": "1 day ago",
+        "zh": "1 天前"
+      },
+      "title": {
+        "en": "Beat-Cut Portrait Flash Transition",
+        "zh": "快节奏闪白卡点转场短片"
+      },
+      "description": {
+        "en": "Turns uploaded snapshots into fast-paced beat-matched flash transitions ready for vertical feeds.",
+        "zh": "将照片片段自动处理为强鼓点闪白转场短视频"
+      },
+      "cta": {
+        "url": "/tools/image-to-video",
+        "kind": "studio-tool",
+        "label": {
+          "en": "Animate Photo in Studio",
+          "zh": "用图生视频制作"
+        }
+      },
+      "overallRank": 68
+    },
+    {
+      "id": "theboys",
+      "trendKey": "theboys",
+      "hashtag": "#theboys",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 33,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 27000,
+      "creatorAccounts": 2,
+      "momentumScore": 6000,
+      "firstSeen": {
+        "hoursAgo": 72,
+        "en": "3 days ago",
+        "zh": "3 天前"
+      },
+      "title": {
+        "en": "Comic Anti-Hero Groove Dance",
+        "zh": "美漫风角色魔性律动舞"
+      },
+      "description": {
+        "en": "Drops serious character or friend portraits into upbeat hip-hop bounce dance choreography for comedic contrast.",
+        "zh": "把冷峻严肃的人物肖像驱动为欢快街头律动舞蹈，制造强烈喜剧反差"
+      },
+      "cta": {
+        "url": "/effects/give-it-all-to-me-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Give It All to Me AI",
+          "zh": "拍重低音抖肩舞"
+        },
+        "previewImage": "/samples/give-it-all-to-me-ai.jpg"
+      },
+      "overallRank": 69
+    },
+    {
+      "id": "una-fotografia-para-generar",
+      "trendKey": "una fotografia para generar",
+      "hashtag": "#unafotografiaparagenerar",
+      "aliases": [],
+      "category": "photo-restyle",
+      "categoryRank": 20,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 8706,
+      "creatorAccounts": 2,
+      "momentumScore": 6000,
+      "firstSeen": {
+        "hoursAgo": 168,
+        "en": "7 days ago",
+        "zh": "7 天前"
+      },
+      "title": {
+        "en": "Instant Skin-Matched Tattoo Preview",
+        "zh": "一秒上身逼真纹身整蛊图"
+      },
+      "description": {
+        "en": "Spanish-language prank filter wrapping realistic fresh black-and-grey tattoo art onto bare arms in seconds.",
+        "zh": "西语圈流行的单图纹身整蛊玩法，保持原图光线与肤质不变生成逼真花臂"
+      },
+      "cta": {
+        "url": "/effects/fake-tattoo-prank-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Fake Tattoo Prank",
+          "zh": "试逼真纹身整蛊"
+        },
+        "previewImage": "/samples/fake-tattoo-prank-ai.jpg"
+      },
+      "overallRank": 70
+    },
+    {
+      "id": "deadlift",
+      "trendKey": "deadlift",
+      "hashtag": "#deadlift",
+      "aliases": [],
+      "category": "photo-to-video",
+      "categoryRank": 34,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 372000,
+      "creatorAccounts": 1,
+      "momentumScore": 3000,
+      "firstSeen": {
+        "hoursAgo": 240,
+        "en": "10 days ago",
+        "zh": "10 天前"
+      },
+      "title": {
+        "en": "Gym-to-Pro Bodybuilder Stage Reveal",
+        "zh": "不去健身房一秒变健美冠军"
+      },
+      "description": {
+        "en": "Transforms a casual gym or everyday snapshot into a spotlight pro-bodybuilder flexing reveal.",
+        "zh": "上传一张日常照或健身房随手拍，一分钟内变成聚光灯下浑身肌肉的健美舞台大片"
+      },
+      "cta": {
+        "url": "/effects/ai-muscle-generator",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try AI Muscle Generator",
+          "zh": "体验 AI 肌肉生成"
+        },
+        "previewImage": "/samples/ai-muscle-generator.jpg"
+      },
+      "overallRank": 71
+    },
+    {
+      "id": "contenido-viral-facilmente",
+      "trendKey": "contenido viral facilmente",
+      "hashtag": "#contenidoviralfacilmente",
+      "aliases": [
+        "lista para usar en"
+      ],
+      "category": "photo-restyle",
+      "categoryRank": 21,
+      "signal": "new",
+      "isNew": true,
+      "delta24h": 0,
+      "totalViews": 2036,
+      "creatorAccounts": 1,
+      "momentumScore": 3000,
+      "firstSeen": {
+        "hoursAgo": 120,
+        "en": "5 days ago",
+        "zh": "5 天前"
+      },
+      "title": {
+        "en": "Matching Couple Back-Tattoo Portrait",
+        "zh": "情侣配对背部纹身艺术照"
+      },
+      "description": {
+        "en": "Generates realistic matching back-tattoo portraits from a couple photo in under two minutes.",
+        "zh": "上传情侣照片自动生成背部带有逼真配对纹身图案的艺术肖像照"
+      },
+      "cta": {
+        "url": "/effects/fake-tattoo-prank-ai",
+        "kind": "direct-effect",
+        "label": {
+          "en": "Try Fake Tattoo Prank",
+          "zh": "试逼真纹身整蛊"
+        },
+        "previewImage": "/samples/fake-tattoo-prank-ai.jpg"
+      },
+      "overallRank": 72
+    }
+  ]
+}

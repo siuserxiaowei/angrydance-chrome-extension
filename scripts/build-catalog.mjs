@@ -228,10 +228,32 @@ export function buildAllArtifacts(repoRoot = REPO_ROOT) {
 
   const catalog = buildCatalogObject(trendsData, seasonalData);
 
+  // Preserve popup UI fields (helperEffects, templates, freeTools, growthLinks)
+  // in extension/data/catalog.json while embedding verified dataset summary metadata.
+  const extCatalogAbs = path.join(repoRoot, EXTENSION_CATALOG_REL);
+  let extCatalog = catalog;
+  if (fs.existsSync(extCatalogAbs)) {
+    try {
+      const existingExt = JSON.parse(fs.readFileSync(extCatalogAbs, 'utf8'));
+      if (existingExt && Array.isArray(existingExt.helperEffects) && Array.isArray(existingExt.freeTools)) {
+        extCatalog = {
+          ...existingExt,
+          schemaVersion: catalog.schemaVersion,
+          deterministicRevision: catalog.deterministicRevision,
+          license: catalog.license,
+          sources: catalog.sources,
+          summary: catalog.summary,
+        };
+      }
+    } catch {
+      // Fall back to canonical catalog if existing file is unreadable.
+    }
+  }
+
   const outputs = [
     {
       relPath: EXTENSION_CATALOG_REL,
-      content: `${JSON.stringify(catalog)}\n`,
+      content: `${JSON.stringify(extCatalog, null, 2)}\n`,
     },
     {
       relPath: DOCS_TRENDS_REL,
