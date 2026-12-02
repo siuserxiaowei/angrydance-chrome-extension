@@ -10,11 +10,14 @@
     <div class="shell">
       <header class="topbar">
         <a
+          id="brand-launch-link"
           class="brand-lockup"
-          href="https://angrydance.com/?utm_source=chrome_extension"
+          href="https://angrydance.com/?utm_source=chrome_extension&amp;utm_medium=popup_brand#studio"
           target="_blank"
           rel="noopener noreferrer"
-          data-launch-link
+          data-site-link
+          data-path="/"
+          data-surface="popup_brand"
         >
           <img
             class="brand-logo"
@@ -26,10 +29,10 @@
           <div class="brand-copy">
             <div class="brand-row">
               <span class="brand-title">Angry Dance</span>
-              <span class="eyebrow-pill" data-i18n="headerBadge">AI VIDEO LAUNCHER</span>
+              <span class="eyebrow-pill" data-i18n="headerBadge">AI VIDEO STUDIO</span>
             </div>
             <p class="brand-subtitle" data-i18n="headerSubtitle">
-              One-click AI dance, pet motion &amp; daily trend radar
+              One-click AI dance, seasonal templates &amp; $0 tools
             </p>
           </div>
         </a>
@@ -37,6 +40,7 @@
           id="lang-select"
           class="lang-pill"
           aria-label="Select extension interface language"
+          data-i18n-aria="ariaLangSelect"
         >
           <option value="en">EN</option>
           <option value="zh_CN">中文</option>
@@ -47,226 +51,311 @@
         </select>
       </header>
 
-      <main class="content">
-        <!-- Hero Card: Studio Generator -->
-        <a
-          class="hero-card lift"
-          href="https://angrydance.com/#studio?utm_source=chrome_extension"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-launch-link
+      <nav
+        class="tabbar"
+        role="tablist"
+        aria-label="Workspace sections"
+        data-i18n-aria="ariaMainTabs"
+      >
+        <button
+          id="tab-studio"
+          class="tab-btn is-active"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panel-studio"
+          tabindex="0"
+          data-tab="studio"
+          data-i18n="tabStudio"
         >
-          <div class="hero-main">
-            <div class="hero-header">
-              <span class="tag tag-brand" data-i18n="heroTag">STUDIO</span>
-              <span class="hero-cta">
-                <span data-i18n="cardStudioCta">Open Studio</span>
-                <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path
-                    d="M4 12L12 4M12 4H6M12 4V10"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </span>
+          Studio
+        </button>
+        <button
+          id="tab-trends"
+          class="tab-btn"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-trends"
+          tabindex="-1"
+          data-tab="trends"
+          data-i18n="tabTrends"
+        >
+          Trends &amp; Prompts
+        </button>
+        <button
+          id="tab-tools"
+          class="tab-btn"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-tools"
+          tabindex="-1"
+          data-tab="tools"
+          data-i18n="tabTools"
+        >
+          Free Tools
+        </button>
+      </nav>
+
+      <main class="panels">
+        <!-- TAB 1: STUDIO -->
+        <section
+          id="panel-studio"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-studio"
+        >
+          <a
+            id="hero-launch-link"
+            class="hero-card lift"
+            href="https://angrydance.com/?utm_source=chrome_extension&amp;utm_medium=popup_hero#studio"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-site-link
+            data-path="/"
+            data-surface="popup_hero"
+          >
+            <div class="hero-main">
+              <div class="hero-header">
+                <span class="tag tag-brand" data-i18n="heroTag">STUDIO</span>
+                <span class="hero-cta">
+                  <span data-i18n="cardStudioCta">Open Studio</span>
+                  <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path
+                      d="M4 12L12 4M12 4H6M12 4V10"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </div>
+              <h1 class="hero-title" data-i18n="cardStudioTitle">Studio Generator</h1>
+              <p class="hero-desc" data-i18n="cardStudioDesc">
+                Upload any portrait or pet photo &amp; pick motion
+              </p>
             </div>
-            <h1 class="hero-title" data-i18n="cardStudioTitle">Studio Generator</h1>
-            <p class="hero-desc" data-i18n="cardStudioDesc">
-              Upload any portrait or character photo &amp; pick motion
-            </p>
+          </a>
+
+          <div class="section-heading">
+            <span class="eyebrow" data-i18n="sectionEffects">SEASONAL &amp; VIRAL EFFECTS</span>
           </div>
-        </a>
 
-        <div class="section-heading">
-          <span class="eyebrow" data-i18n="sectionEffects">POPULAR EFFECTS &amp; RADAR</span>
-        </div>
+          <div id="featured-effects-grid" class="cards-grid"></div>
 
-        <!-- Quick-Launch Grid -->
-        <div class="cards-grid">
-          <a
-            class="launch-card lift"
-            href="https://angrydance.com/effects/dog-dance-ai?utm_source=chrome_extension"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-launch-link
-          >
-            <div class="card-top">
-              <span class="card-icon swatch-butter" aria-hidden="true">
-                <svg viewBox="0 0 20 20" fill="none">
-                  <circle cx="6.2" cy="6.5" r="1.8" fill="currentColor" />
-                  <circle cx="13.8" cy="6.5" r="1.8" fill="currentColor" />
-                  <circle cx="4" cy="10.5" r="1.5" fill="currentColor" />
-                  <circle cx="16" cy="10.5" r="1.5" fill="currentColor" />
-                  <path
-                    d="M10 9.5C7.6 9.5 6 11.4 6 13.4C6 14.9 7.2 16 8.7 16H11.3C12.8 16 14 14.9 14 13.4C14 11.4 12.4 9.5 10 9.5Z"
-                    fill="currentColor"
-                  />
-                </svg>
-              </span>
-              <span class="tag tag-butter" data-i18n="cardDogTag">HOT</span>
+          <form id="quick-image-form" class="helper-box" novalidate>
+            <div class="helper-top">
+              <label for="image-url-input" class="eyebrow" data-i18n="quickImageLabel">
+                IMAGE URL QUICK LAUNCH
+              </label>
+              <div class="helper-effect-wrap">
+                <label
+                  for="helper-effect-select"
+                  class="sr-only"
+                  data-i18n="quickImageEffectLabel"
+                >
+                  Effect
+                </label>
+                <select
+                  id="helper-effect-select"
+                  class="helper-select"
+                  aria-label="Choose target AI effect for image URL"
+                  data-i18n-aria="ariaEffectSelect"
+                ></select>
+              </div>
             </div>
-            <h2 class="card-title" data-i18n="cardDogTitle">Dog &amp; Pet Dance AI</h2>
-            <p class="card-desc" data-i18n="cardDogDesc">
-              Turn dog &amp; cat photos into viral dance clips
-            </p>
-          </a>
-
-          <a
-            class="launch-card lift"
-            href="https://angrydance.com/effects/ai-hug-video?utm_source=chrome_extension"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-launch-link
-          >
-            <div class="card-top">
-              <span class="card-icon swatch-rose" aria-hidden="true">
-                <svg viewBox="0 0 20 20" fill="none">
-                  <path
-                    d="M10 16.4C10 16.4 3.8 12.4 3.8 7.8C3.8 5.8 5.4 4.2 7.3 4.2C8.5 4.2 9.5 4.8 10 5.7C10.5 4.8 11.5 4.2 12.7 4.2C14.6 4.2 16.2 5.8 16.2 7.8C16.2 12.4 10 16.4 10 16.4Z"
-                    fill="currentColor"
-                  />
-                </svg>
-              </span>
-              <span class="tag tag-rose" data-i18n="cardHugTag">WARM</span>
+            <div class="helper-row">
+              <input
+                id="image-url-input"
+                type="url"
+                class="helper-input"
+                placeholder="Paste public image URL (https://...)"
+                data-i18n-placeholder="quickImagePlaceholder"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button type="submit" class="helper-btn" data-i18n="quickImageBtn">
+                Animate
+              </button>
             </div>
-            <h2 class="card-title" data-i18n="cardHugTitle">AI Hug Video</h2>
-            <p class="card-desc" data-i18n="cardHugDesc">
-              Animate single or duo photos into a warm embrace
+            <p id="helper-error" class="helper-error" role="alert" hidden></p>
+            <p class="helper-tip" data-i18n="tipRightClick">
+              Tip: Right-click any web image → “Animate with Angry Dance AI” to pick from 6 effects.
             </p>
-          </a>
+          </form>
+        </section>
 
-          <a
-            class="launch-card lift"
-            href="https://angrydance.com/tools/image-to-video?utm_source=chrome_extension"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-launch-link
-          >
-            <div class="card-top">
-              <span class="card-icon swatch-sky" aria-hidden="true">
-                <svg viewBox="0 0 20 20" fill="none">
-                  <rect
-                    x="3"
-                    y="4.5"
-                    width="14"
-                    height="11"
-                    rx="2.5"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                  />
-                  <path d="M8.5 7.8L12.8 10L8.5 12.2V7.8Z" fill="currentColor" />
-                </svg>
-              </span>
-              <span class="tag tag-sky" data-i18n="cardImg2VidTag">TOOL</span>
-            </div>
-            <h2 class="card-title" data-i18n="cardImg2VidTitle">Image to Video</h2>
-            <p class="card-desc" data-i18n="cardImg2VidDesc">
-              Cinematic camera &amp; character motion from 1 photo
-            </p>
-          </a>
-
-          <a
-            class="launch-card lift"
-            href="https://angrydance.com/trends?utm_source=chrome_extension"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-launch-link
-          >
-            <div class="card-top">
-              <span class="card-icon swatch-sage" aria-hidden="true">
-                <svg viewBox="0 0 20 20" fill="none">
-                  <path
-                    d="M3.5 13.5L7.8 9.2L10.8 12.2L16.5 6.5M16.5 6.5H12.5M16.5 6.5V10.5"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </span>
-              <span class="tag tag-sage" data-i18n="cardTrendsTag">LIVE</span>
-            </div>
-            <h2 class="card-title" data-i18n="cardTrendsTitle">Daily Viral AI Trend Radar</h2>
-            <p class="card-desc" data-i18n="cardTrendsDesc">
-              Live TikTok, Reels &amp; Shorts AI video trend tracker
-            </p>
-          </a>
-        </div>
-
-        <!-- Optional Image URL Quick-Launch Helper -->
-        <form id="quick-image-form" class="helper-box" novalidate>
-          <label for="image-url-input" class="eyebrow" data-i18n="quickImageLabel">
-            IMAGE URL QUICK LAUNCH
-          </label>
-          <div class="helper-row">
+        <!-- TAB 2: TRENDS & PROMPTS -->
+        <section
+          id="panel-trends"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-trends"
+          hidden
+        >
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="7.2" cy="7.2" r="4.8" stroke="currentColor" stroke-width="1.6" />
+              <path
+                d="M10.8 10.8L14 14"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
             <input
-              id="image-url-input"
-              type="url"
-              class="helper-input"
-              placeholder="Paste image URL (https://...) to animate"
-              data-i18n-placeholder="quickImagePlaceholder"
+              id="trends-search"
+              type="search"
+              class="search-input"
+              placeholder="Search Christmas, dance, pet, prank, 2027..."
+              data-i18n-placeholder="trendsSearchPlaceholder"
+              aria-label="Search offline trends and TikTok prompts"
+              data-i18n-aria="ariaTrendsSearch"
               autocomplete="off"
               spellcheck="false"
             />
-            <button type="submit" class="helper-btn" data-i18n="quickImageBtn">
-              Animate
+            <button
+              id="trends-search-clear"
+              type="button"
+              class="search-clear"
+              aria-label="Clear search query"
+              data-i18n-aria="ariaClearSearch"
+              hidden
+            >
+              ×
             </button>
           </div>
-          <p id="helper-error" class="helper-error" role="alert" hidden></p>
-          <p class="helper-tip" data-i18n="tipRightClick">
-            Tip: Right-click any web image → “Make This Photo Dance with Angry Dance AI”
-          </p>
-        </form>
+
+          <div
+            id="category-pills"
+            class="pills-row"
+            role="group"
+            aria-label="Filter templates by category"
+            data-i18n-aria="ariaCategoryFilters"
+          >
+            <button type="button" class="cat-pill is-active" data-category="all" aria-pressed="true" data-i18n="catAll">
+              All
+            </button>
+            <button type="button" class="cat-pill" data-category="seasonal" aria-pressed="false" data-i18n="catSeasonal">
+              Seasonal
+            </button>
+            <button type="button" class="cat-pill" data-category="dance" aria-pressed="false" data-i18n="catDance">
+              Dance
+            </button>
+            <button type="button" class="cat-pill" data-category="pet" aria-pressed="false" data-i18n="catPet">
+              Pet
+            </button>
+            <button type="button" class="cat-pill" data-category="prank" aria-pressed="false" data-i18n="catPrank">
+              Prank
+            </button>
+            <button type="button" class="cat-pill" data-category="saved" aria-pressed="false" data-i18n="catSaved">
+              Saved
+            </button>
+            <button type="button" class="cat-pill" data-category="recent" aria-pressed="false" data-i18n="catRecent">
+              Recent
+            </button>
+          </div>
+
+          <div id="trends-meta-row" class="trends-meta" hidden>
+            <span id="incognito-notice" class="meta-note" data-i18n="incognitoNotice" hidden>
+              Incognito mode: recent history is paused for privacy.
+            </span>
+            <button
+              id="clear-recents-btn"
+              type="button"
+              class="text-action-btn"
+              data-i18n="btnClearRecents"
+              hidden
+            >
+              Clear history
+            </button>
+          </div>
+
+          <div id="trends-list" class="trend-list"></div>
+          <p id="trends-empty" class="empty-state" hidden></p>
+        </section>
+
+        <!-- TAB 3: FREE TOOLS -->
+        <section
+          id="panel-tools"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-tools"
+          hidden
+        >
+          <div class="section-heading">
+            <span class="eyebrow" data-i18n="sectionFreeTools">
+              FREE $0 BROWSER CREATOR MICROTOOLS
+            </span>
+          </div>
+          <div id="free-tools-list" class="tool-list"></div>
+
+          <div class="section-heading">
+            <span class="eyebrow" data-i18n="sectionGrowth">CREDITS &amp; DOCUMENTATION</span>
+          </div>
+          <div id="growth-links-grid" class="growth-grid"></div>
+          <div id="docs-link-slot" class="docs-slot"></div>
+        </section>
       </main>
 
       <footer class="footer-bar">
         <a
-          href="https://angrydance.com/?utm_source=chrome_extension"
+          href="https://angrydance.com/?utm_source=chrome_extension&amp;utm_medium=popup_footer#studio"
           target="_blank"
           rel="noopener noreferrer"
-          data-launch-link
+          data-site-link
+          data-path="/"
+          data-surface="popup_footer"
           data-i18n="footerHome"
         >
           AngryDance.com
         </a>
         <span class="dot" aria-hidden="true">·</span>
         <a
-          href="https://angrydance.com/effects?utm_source=chrome_extension"
+          href="https://angrydance.com/effects?utm_source=chrome_extension&amp;utm_medium=popup_footer"
           target="_blank"
           rel="noopener noreferrer"
-          data-launch-link
+          data-site-link
+          data-path="/effects"
+          data-surface="popup_footer"
           data-i18n="footerEffects"
         >
-          All Effects
+          Effects
         </a>
         <span class="dot" aria-hidden="true">·</span>
         <a
-          href="https://angrydance.com/tools?utm_source=chrome_extension"
+          href="https://angrydance.com/trends?utm_source=chrome_extension&amp;utm_medium=popup_footer"
           target="_blank"
           rel="noopener noreferrer"
-          data-launch-link
-          data-i18n="footerTools"
+          data-site-link
+          data-path="/trends"
+          data-surface="popup_footer"
+          data-i18n="footerTrends"
         >
-          Free Tools
+          Trend Radar
         </a>
         <span class="dot" aria-hidden="true">·</span>
         <a
-          href="https://angrydance.com/invite?utm_source=chrome_extension"
+          href="https://angrydance.com/invite?utm_source=chrome_extension&amp;utm_medium=popup_footer"
           target="_blank"
           rel="noopener noreferrer"
-          data-launch-link
+          data-site-link
+          data-path="/invite"
+          data-surface="popup_footer"
           data-i18n="footerInvite"
         >
           Free Credits
         </a>
         <span class="dot" aria-hidden="true">·</span>
         <a
-          href="https://angrydance.com/privacy-policy?utm_source=chrome_extension"
+          href="https://angrydance.com/privacy-policy?utm_source=chrome_extension&amp;utm_medium=popup_footer"
           target="_blank"
           rel="noopener noreferrer"
-          data-launch-link
+          data-site-link
+          data-path="/privacy-policy"
+          data-surface="popup_footer"
           data-i18n="footerPrivacy"
         >
           Privacy
@@ -274,6 +363,8 @@
       </footer>
     </div>
 
-    <script src="popup.js" defer></script>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="popup.js"></script>
   </body>
 </html>
