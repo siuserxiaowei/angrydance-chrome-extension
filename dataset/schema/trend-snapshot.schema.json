@@ -1,0 +1,458 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/schema/trend-snapshot.schema.json",
+  "title": "Angry Dance Dataset Schema (Measured Trend Snapshots & Editorial Seasonal Templates)",
+  "description": "Validates both measured public trend snapshots (dataset/public-trends-*.json) and editorial seasonal template collections (dataset/seasonal-templates-*.json).",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/trendSnapshot"
+    },
+    {
+      "$ref": "#/$defs/seasonalTemplates"
+    }
+  ],
+  "$defs": {
+    "isoDate": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nullableIsoDate": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/isoDate"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "slugId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "internalPath": {
+      "type": "string",
+      "pattern": "^/(?:effects|tools)/[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "hashtag": {
+      "type": "string",
+      "pattern": "^#[A-Za-z0-9_]{2,64}$"
+    },
+    "bilingualText": {
+      "type": "object",
+      "required": ["en", "zh"],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "trendFirstSeen": {
+      "type": "object",
+      "required": ["hoursAgo", "en", "zh"],
+      "additionalProperties": false,
+      "properties": {
+        "hoursAgo": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "trendCta": {
+      "type": "object",
+      "required": ["url", "kind", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "$ref": "#/$defs/internalPath"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["direct-effect", "studio-tool"]
+        },
+        "label": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "previewImage": {
+          "type": "string",
+          "pattern": "^/[A-Za-z0-9_./-]+\\.(?:jpg|jpeg|png|webp|avif)$"
+        }
+      }
+    },
+    "trendItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "trendKey",
+        "hashtag",
+        "aliases",
+        "category",
+        "categoryRank",
+        "signal",
+        "isNew",
+        "delta24h",
+        "totalViews",
+        "creatorAccounts",
+        "momentumScore",
+        "firstSeen",
+        "title",
+        "description",
+        "cta",
+        "overallRank"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slugId"
+        },
+        "trendKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hashtag": {
+          "$ref": "#/$defs/hashtag"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "category": {
+          "type": "string",
+          "enum": ["photo-to-video", "photo-restyle", "dance-motion"]
+        },
+        "categoryRank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "signal": {
+          "type": "string",
+          "enum": ["hot", "rising", "new"]
+        },
+        "isNew": {
+          "type": "boolean"
+        },
+        "delta24h": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totalViews": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "creatorAccounts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "momentumScore": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "firstSeen": {
+          "$ref": "#/$defs/trendFirstSeen"
+        },
+        "title": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "description": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "cta": {
+          "$ref": "#/$defs/trendCta"
+        },
+        "overallRank": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "trendSummary": {
+      "type": "object",
+      "required": [
+        "reportDate",
+        "totalTrendsScanned",
+        "photoEligibleClusters",
+        "rankedCount",
+        "combined24hDelta",
+        "combinedTotalViews",
+        "combinedCreatorAccounts",
+        "directEffectCount",
+        "categoryCounts",
+        "rankingFormula",
+        "license"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "reportDate": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "totalTrendsScanned": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "photoEligibleClusters": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rankedCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "combined24hDelta": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "combinedTotalViews": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "combinedCreatorAccounts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "directEffectCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "categoryCounts": {
+          "type": "object",
+          "required": ["photo-to-video", "photo-restyle", "dance-motion"],
+          "additionalProperties": false,
+          "properties": {
+            "photo-to-video": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "photo-restyle": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "dance-motion": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "rankingFormula": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "const": "CC BY 4.0"
+        }
+      }
+    },
+    "trendSnapshot": {
+      "type": "object",
+      "title": "Measured Public Trend Snapshot",
+      "required": ["version", "updatedAt", "summary", "trends"],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "summary": {
+          "$ref": "#/$defs/trendSummary"
+        },
+        "trends": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/trendItem"
+          }
+        }
+      }
+    },
+    "templateLocaleCopy": {
+      "type": "object",
+      "required": ["title", "summary", "prompt", "aliases"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 260
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 16,
+          "maxLength": 420
+        },
+        "aliases": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        }
+      }
+    },
+    "seasonalTemplateItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "effectId",
+        "path",
+        "category",
+        "badge",
+        "startsAt",
+        "endsAt",
+        "inputRequirement",
+        "aspectRatio",
+        "recommendedAudio",
+        "hashtags",
+        "copy"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slugId"
+        },
+        "effectId": {
+          "$ref": "#/$defs/slugId"
+        },
+        "path": {
+          "$ref": "#/$defs/internalPath"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["seasonal", "dance", "pet", "prank", "portrait"]
+        },
+        "badge": {
+          "type": "string",
+          "enum": ["Seasonal", "Trending", "Evergreen"]
+        },
+        "startsAt": {
+          "$ref": "#/$defs/nullableIsoDate"
+        },
+        "endsAt": {
+          "$ref": "#/$defs/nullableIsoDate"
+        },
+        "inputRequirement": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 160
+        },
+        "aspectRatio": {
+          "type": "string",
+          "enum": ["9:16", "1:1", "16:9"]
+        },
+        "recommendedAudio": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 160
+        },
+        "hashtags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/hashtag"
+          }
+        },
+        "copy": {
+          "type": "object",
+          "required": ["en", "zh_CN", "ja", "ko", "es", "pt_BR"],
+          "additionalProperties": false,
+          "properties": {
+            "en": {
+              "$ref": "#/$defs/templateLocaleCopy"
+            },
+            "zh_CN": {
+              "$ref": "#/$defs/templateLocaleCopy"
+            },
+            "ja": {
+              "$ref": "#/$defs/templateLocaleCopy"
+            },
+            "ko": {
+              "$ref": "#/$defs/templateLocaleCopy"
+            },
+            "es": {
+              "$ref": "#/$defs/templateLocaleCopy"
+            },
+            "pt_BR": {
+              "$ref": "#/$defs/templateLocaleCopy"
+            }
+          }
+        }
+      }
+    },
+    "seasonalTemplates": {
+      "type": "object",
+      "title": "Editorial Seasonal Template Collection",
+      "required": ["version", "editorialDate", "license", "templates"],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "editorialDate": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "datasetType": {
+          "type": "string",
+          "const": "editorial-seasonal-collection"
+        },
+        "license": {
+          "type": "string",
+          "const": "CC BY 4.0"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "measuredSnapshotRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "editorialNote": {
+          "type": "string",
+          "minLength": 10
+        },
+        "templates": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/seasonalTemplateItem"
+          }
+        }
+      }
+    }
+  }
+}
