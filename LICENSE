@@ -1,13 +1,15 @@
-MIT License (Extension Source Code) & CC BY 4.0 (Public Trends Dataset)
+MIT License (Extension Source Code, Build Scripts & Docs) & CC BY 4.0 (Public Trends & Editorial Template Datasets)
 
 Copyright (c) 2026 Angry Dance (https://angrydance.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the Chrome Extension software and associated documentation files (under
-`extension/` and `docs/`), to deal in the Software without restriction,
-including without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, subject to the
-following conditions:
+of the browser extension software, build/verification/packaging scripts, JSON
+schemas, and associated documentation files (under `extension/`, `scripts/`,
+`dataset/schema/`, and `docs/`, excluding CC BY 4.0 dataset payloads listed
+below), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, subject to the following
+conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
@@ -18,7 +20,10 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
 ---
 
-Dataset License (`dataset/public-trends-2026-11.json`):
+Dataset License (`dataset/public-trends-2026-11.json`,
+`dataset/seasonal-templates-2026-12.json`, and generated catalog snapshots
+under `extension/data/` and `docs/data/`):
 Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
-When citing or redistributing the dataset, please credit:
+When citing or redistributing the measured trends dataset or December 2026
+editorial template collection, please credit:
 Angry Dance AI Viral Video Trend Radar (https://angrydance.com/trends)

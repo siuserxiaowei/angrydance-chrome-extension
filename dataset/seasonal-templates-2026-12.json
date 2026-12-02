@@ -1,0 +1,1043 @@
+{
+  "version": "2026-12",
+  "editorialDate": "2026-12-03",
+  "datasetType": "editorial-seasonal-collection",
+  "license": "CC BY 4.0",
+  "source": "https://angrydance.com/effects",
+  "measuredSnapshotRef": "./public-trends-2026-11.json",
+  "editorialNote": "Curated editorial collection of December 2026 holiday, New Year 2027, trending, and evergreen single-photo AI video templates. Separated intentionally from measured TikTok/Reels view rankings in public-trends-2026-11.json.",
+  "templates": [
+    {
+      "id": "jingle-bell-rock-dance-ai",
+      "effectId": "jingle-bell-rock-dance-ai",
+      "path": "/effects/jingle-bell-rock-dance-ai",
+      "category": "dance",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-01-05",
+      "inputRequirement": "1 clear full-body or three-quarter portrait photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Jingle Bell Rock upbeat 120 BPM holiday remix",
+      "hashtags": [
+        "#jinglebellrock",
+        "#christmasdance",
+        "#holidayai",
+        "#angrydance"
+      ],
+      "copy": {
+        "en": {
+          "title": "Jingle Bell Rock AI Dance",
+          "summary": "Turn one portrait into a festive Jingle Bell Rock dance routine with warm tree lights and crisp beat sync.",
+          "prompt": "Animate this portrait into an energetic Jingle Bell Rock holiday dance with glowing Christmas tree bokeh, playful shoulder pops, and smooth 9:16 camera sway.",
+          "aliases": [
+            "jingle bell rock",
+            "christmas rock dance",
+            "holiday dance ai",
+            "xmas dance video"
+          ]
+        },
+        "zh_CN": {
+          "title": "Jingle Bell Rock 圣诞摇摆舞",
+          "summary": "上传一张单人照，生成经典圣诞金曲卡点摇摆舞与暖色圣诞树光斑短片。",
+          "prompt": "将这张人像照片生成欢快的 Jingle Bell Rock 圣诞摇摆热舞视频，背景点缀暖金色圣诞树灯串，动作利落卡点，竖屏 9:16 电影级运镜。",
+          "aliases": [
+            "圣诞摇摆舞",
+            "圣诞卡点舞",
+            "铃儿响叮当跳舞",
+            "圣诞节热舞"
+          ]
+        },
+        "ja": {
+          "title": "ジングルベル・ロック AI ダンス",
+          "summary": "1枚の写真からクリスマスツリーの光に包まれた軽快なジングルベル・ロックダンス動画を生成。",
+          "prompt": "このポートレートを暖かなクリスマスツリーのイルミネーションの中で踊る軽快なジングルベル・ロックのダンス動画にアニメーション化。9:16の滑らかなカメラワーク。",
+          "aliases": [
+            "ジングルベルロック",
+            "クリスマスダンス",
+            "ホリデーダンス",
+            "クリスマス動画"
+          ]
+        },
+        "ko": {
+          "title": "징글벨 록 AI 댄스",
+          "summary": "인물 사진 한 장으로 따뜻한 트리 조명 아래 리듬감 넘치는 징글벨 록 댄스 쇼츠를 제작합니다.",
+          "prompt": "이 인물 사진을 따뜻한 크리스마스 트리 조명 배경에서 신나게 리듬을 타는 징글벨 록 댄스 영상으로 변환해 주세요. 9:16 세로 화면과 자연스러운 카메라 무빙.",
+          "aliases": [
+            "징글벨 록",
+            "크리스마스 댄스",
+            "연말 댄스 영상",
+            "크리스마스 쇼츠"
+          ]
+        },
+        "es": {
+          "title": "Baile IA Jingle Bell Rock",
+          "summary": "Convierte un retrato en una coreografía navideña de Jingle Bell Rock con luces cálidas y ritmo exacto.",
+          "prompt": "Anima este retrato en un alegre baile navideño estilo Jingle Bell Rock con luces cálidas de árbol de Navidad, pasos sincronizados y cámara vertical 9:16 fluida.",
+          "aliases": [
+            "jingle bell rock",
+            "baile navideño ia",
+            "baile de navidad",
+            "video navidad"
+          ]
+        },
+        "pt_BR": {
+          "title": "Dança IA Jingle Bell Rock",
+          "summary": "Transforme um retrato em uma coreografia animada de Jingle Bell Rock com luzes natalinas e batida sincronizada.",
+          "prompt": "Anime este retrato em uma dança festiva de Jingle Bell Rock com luzes douradas de árvore de Natal, passos no ritmo e movimento suave de câmera vertical 9:16.",
+          "aliases": [
+            "jingle bell rock",
+            "dança de natal ia",
+            "coreografia natalina",
+            "vídeo de natal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "christmas-dance-ai",
+      "effectId": "christmas-dance-ai",
+      "path": "/effects/christmas-dance-ai",
+      "category": "dance",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-01-05",
+      "inputRequirement": "1 clear solo or duo portrait photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Deck the Halls upbeat pop holiday groove",
+      "hashtags": [
+        "#christmasdance",
+        "#holidayvideo",
+        "#merrychristmas",
+        "#aichristmas"
+      ],
+      "copy": {
+        "en": {
+          "title": "AI Christmas Dance",
+          "summary": "Classic cozy-sweater holiday dance clip from a single selfie, ideal for festive greetings and group reels.",
+          "prompt": "Animate the subject into a cheerful Christmas sweater dance in a cozy decorated living room with soft falling snow outside the window and bright holiday lighting.",
+          "aliases": [
+            "christmas dance",
+            "holiday sweater dance",
+            "xmas dance",
+            "festive greeting video"
+          ]
+        },
+        "zh_CN": {
+          "title": "AI 圣诞热舞",
+          "summary": "单张照片一键变身节日毛衣圣诞热舞短片，适合圣诞祝福与好友整活。",
+          "prompt": "让照片中的人物在温馨圣诞客厅里跳起欢快的圣诞热舞，背景有圣诞树与窗外飘雪，灯光温暖自然，表情生动有感染力。",
+          "aliases": [
+            "圣诞跳舞",
+            "圣诞节祝福视频",
+            "圣诞毛衣舞",
+            "圣诞AI视频"
+          ]
+        },
+        "ja": {
+          "title": "AI クリスマスダンス",
+          "summary": "自撮り1枚でクリスマスの挨拶やSNS投稿にぴったりな楽しいホリデーダンス動画を作成。",
+          "prompt": "被写体がクリスマス飾りのある暖かい部屋で楽しく踊るホリデーダンス動画を生成。窓の外には柔らかな雪、明るく華やかな照明演出。",
+          "aliases": [
+            "クリスマスダンス",
+            "サンタダンス",
+            "クリスマス挨拶動画",
+            "冬ダンス"
+          ]
+        },
+        "ko": {
+          "title": "AI 크리스마스 댄스",
+          "summary": "셀카 한 장으로 연말 인사나 친구 공유용 포근한 크리스마스 댄스 클립을 만들어 보세요.",
+          "prompt": "포근하게 꾸며진 크리스마스 거실에서 인물 사진이 신나게 춤추는 영상을 생성해 주세요. 창밖의 잔잔한 눈송이와 따뜻한 홀리데이 조명.",
+          "aliases": [
+            "크리스마스 춤",
+            "크리스마스 인사 영상",
+            "연말 파티 영상",
+            "겨울 댄스"
+          ]
+        },
+        "es": {
+          "title": "Baile de Navidad con IA",
+          "summary": "Convierte una foto en un saludo navideño bailando con ambiente cálido de fiesta para compartir en Reels.",
+          "prompt": "Anima a la persona bailando con energía en una sala decorada de Navidad con árbol iluminado y suave nieve cayendo por la ventana.",
+          "aliases": [
+            "baile navidad",
+            "saludo navideño",
+            "video navideño ia",
+            "feliz navidad baile"
+          ]
+        },
+        "pt_BR": {
+          "title": "Dança de Natal com IA",
+          "summary": "Crie um vídeo festivo de dança natalina a partir de uma única selfie para enviar no WhatsApp e Reels.",
+          "prompt": "Anime a pessoa dançando alegremente em uma sala decorada para o Natal com luzes aconchegantes e brilho festivo em formato vertical 9:16.",
+          "aliases": [
+            "dança de natal",
+            "cartão de natal animado",
+            "feliz natal ia",
+            "vídeo natalino"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai-snow-globe-video",
+      "effectId": "ai-snow-globe-video",
+      "path": "/effects/ai-snow-globe-video",
+      "category": "portrait",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-01-15",
+      "inputRequirement": "1 clear portrait, couple, or pet photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Soft winter music box & chiming snow ambience",
+      "hashtags": [
+        "#snowglobe",
+        "#aisnowglobe",
+        "#winteraesthetic",
+        "#christmas2026"
+      ],
+      "copy": {
+        "en": {
+          "title": "AI Snow Globe Video",
+          "summary": "Place your portrait inside a handcrafted glass snow globe with swirling glitter snow and cinematic macro lighting.",
+          "prompt": "Transform this portrait into a magical miniature scene inside a crystal glass snow globe resting on a warm wooden table, with gentle swirling snowflakes and soft macro focus.",
+          "aliases": [
+            "snow globe",
+            "crystal ball winter",
+            "miniature snow video",
+            "winter portrait ai"
+          ]
+        },
+        "zh_CN": {
+          "title": "AI 梦幻水晶雪球视频",
+          "summary": "将人像或情侣照装进精致玻璃雪花球中，呈现飘雪微缩光影与微距电影感。",
+          "prompt": "将照片中的人物化作精致透明玻璃水晶雪球内的微缩冬日场景，细雪缓缓飘落，暖黄壁炉光反射在玻璃球面上，缓慢推进微距镜头。",
+          "aliases": [
+            "水晶球视频",
+            "雪花球特效",
+            "圣诞水晶球",
+            "冬日微缩"
+          ]
+        },
+        "ja": {
+          "title": "AI スノードーム動画",
+          "summary": "ポートレートを繊細なガラスのスノードームに閉じ込め、舞い上がる雪と温かな光で演出。",
+          "prompt": "この写真を木製テーブルの上の透明なガラス製スノードームの中のミニチュア世界に変換。きらめく雪が舞い、シネマティックなマクロ撮影風にゆっくりズーム。",
+          "aliases": [
+            "スノードーム",
+            "スノーグローブ",
+            "冬ポートレート",
+            "ミニチュア雪"
+          ]
+        },
+        "ko": {
+          "title": "AI 스노우볼 비디오",
+          "summary": "인물·커플 사진을 유리 스노우볼 속 미니어처 겨울 풍경으로 바꿔 주는 감성 영상 템플릿입니다.",
+          "prompt": "이 사진을 따뜻한 나무 테이블 위의 투명한 유리 스노우볼 속 미니어처 겨울 장면으로 변환해 주세요. 은은하게 흩날리는 눈송이와 시네마틱 매크로 조명.",
+          "aliases": [
+            "스노우볼",
+            "스노우글로브",
+            "겨울 감성 영상",
+            "크리스마스 선물 영상"
+          ]
+        },
+        "es": {
+          "title": "Video de Bola de Nieve IA",
+          "summary": "Coloca tu retrato dentro de una bola de nieve de cristal con copos brillantes y luz cálida de invierno.",
+          "prompt": "Transforma este retrato en una escena en miniatura dentro de una bola de nieve de cristal sobre una mesa de madera con copos cayendo suavemente y enfoque macro.",
+          "aliases": [
+            "bola de nieve",
+            "esfera navideña",
+            "retrato invierno ia",
+            "nieve cristal"
+          ]
+        },
+        "pt_BR": {
+          "title": "Vídeo Globo de Neve IA",
+          "summary": "Coloque seu retrato dentro de um globo de neve de vidro com flocos cintilantes e luz cinematográfica.",
+          "prompt": "Transforme este retrato em uma cena em miniatura dentro de um globo de neve de vidro sobre uma mesa de madeira, com flocos girando suavemente e foco macro cinematográfico.",
+          "aliases": [
+            "globo de neve",
+            "bola de neve natal",
+            "retrato inverno",
+            "miniatura natalina"
+          ]
+        }
+      }
+    },
+    {
+      "id": "santa-caught-on-camera-ai",
+      "effectId": "santa-caught-on-camera-ai",
+      "path": "/effects/santa-caught-on-camera-ai",
+      "category": "prank",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-28",
+      "inputRequirement": "1 living room, fireplace, or Christmas tree photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Subtle indoor security-cam hum with sleigh bells whisper",
+      "hashtags": [
+        "#santacaughtoncamera",
+        "#santaprank",
+        "#christmasmagic",
+        "#holidayprank"
+      ],
+      "copy": {
+        "en": {
+          "title": "Santa Caught on Camera AI",
+          "summary": "Animate your own living room photo with a realistic night-vision Santa sneaking gifts under the tree.",
+          "prompt": "Turn this living room photo into realistic nighttime home security camera footage where Santa Claus quietly places wrapped presents under the Christmas tree and waves softly.",
+          "aliases": [
+            "santa caught on camera",
+            "santa security cam",
+            "santa in living room",
+            "christmas prank ai"
+          ]
+        },
+        "zh_CN": {
+          "title": "AI 监控拍到圣诞老人",
+          "summary": "上传自家客厅或圣诞树照片，生成逼真夜视监控视角的圣诞老人悄悄放礼物整活视频。",
+          "prompt": "把这张客厅照片变成真实的夜间家庭监控画面：圣诞老人轻手轻脚走进画面，在圣诞树下放好礼物盒后朝镜头俏皮挥手，带轻微夜视颗粒质感。",
+          "aliases": [
+            "监控圣诞老人",
+            "圣诞老人来过",
+            "圣诞整蛊",
+            "客厅圣诞老人"
+          ]
+        },
+        "ja": {
+          "title": "防犯カメラに映ったサンタ AI",
+          "summary": "自宅のリビング写真から、サンタがツリーの下にプレゼントを置くリアルな夜間カメラ映像を作成。",
+          "prompt": "このリビング写真をリアルな夜間ホームカメラ映像風にアニメーション化。サンタクロースが静かにクリスマスツリーの下へプレゼントを置き、カメラに軽く手を振る。",
+          "aliases": [
+            "サンタ防犯カメラ",
+            "サンタ目撃動画",
+            "クリスマスサプライズ",
+            "サンタドッキリ"
+          ]
+        },
+        "ko": {
+          "title": "CCTV에 찍힌 산타 AI",
+          "summary": "우리 집 거실 사진에 산타가 몰래 선물을 두고 가는 리얼 야간 홈캠 영상을 만들어 가족을 놀라게 하세요.",
+          "prompt": "이 거실 사진을 사실적인 야간 홈캠 영상으로 변환해 주세요. 산타클로스가 조용히 크리스마스 트리 아래 선물을 내려놓고 카메라를 향해 살짝 손을 흔듭니다.",
+          "aliases": [
+            "산타 CCTV",
+            "산타 홈캠",
+            "크리스마스 깜짝 영상",
+            "산타 인증"
+          ]
+        },
+        "es": {
+          "title": "Papá Noel en Cámara de Seguridad IA",
+          "summary": "Convierte una foto de tu sala en un clip realista de cámara nocturna con Santa dejando regalos bajo el árbol.",
+          "prompt": "Convierte esta foto de la sala en una grabación nocturna realista de cámara de seguridad donde Santa Claus deja regalos en silencio bajo el árbol y saluda suavemente.",
+          "aliases": [
+            "santa en cámara",
+            "papá noel cctv",
+            "broma navidad",
+            "santa en casa"
+          ]
+        },
+        "pt_BR": {
+          "title": "Papai Noel na Câmera IA",
+          "summary": "Use uma foto da sua sala para criar uma gravação noturna realista do Papai Noel deixando presentes.",
+          "prompt": "Transforme esta foto da sala em uma filmagem noturna realista de câmera residencial mostrando o Papai Noel colocando presentes em silêncio sob a árvore de Natal.",
+          "aliases": [
+            "papai noel na câmera",
+            "câmera de segurança natal",
+            "surpresa de natal",
+            "papai noel em casa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai-elf-dance",
+      "effectId": "ai-elf-dance",
+      "path": "/effects/ai-elf-dance",
+      "category": "dance",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-01-05",
+      "inputRequirement": "1 clear front-facing portrait photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Playful North Pole toy-workshop holiday jingle",
+      "hashtags": [
+        "#elfdance",
+        "#aielf",
+        "#holidaymeme",
+        "#christmasfunny"
+      ],
+      "copy": {
+        "en": {
+          "title": "AI Elf Dance",
+          "summary": "Transform any friend or family selfie into a goofy North Pole elf kicking heels in Santa's workshop.",
+          "prompt": "Restyle and animate this portrait as a cheerful holiday elf in green-and-red attire doing a bouncy heel-kick dance inside a twinkling wooden toy workshop.",
+          "aliases": [
+            "elf dance",
+            "elf yourself ai",
+            "christmas elf video",
+            "funny holiday dance"
+          ]
+        },
+        "zh_CN": {
+          "title": "AI 圣诞小精灵热舞",
+          "summary": "把朋友或家人自拍变成搞笑北极小精灵，在圣诞玩具工坊里欢快踢腿跳舞。",
+          "prompt": "将这张人像变身为身穿红绿圣诞精灵装的俏皮小精灵，在灯火闪烁的木质玩具工坊里跳起轻快搞笑的踢腿舞，面部特征保持自然清晰。",
+          "aliases": [
+            "圣诞精灵舞",
+            "小精灵跳舞",
+            "圣诞搞笑视频",
+            "精灵变装"
+          ]
+        },
+        "ja": {
+          "title": "AI エルフダンス",
+          "summary": "友人や家族の写真をサンタ工房で陽気に踊るクリスマスの妖精エルフ動画に変身。",
+          "prompt": "この人物写真を赤と緑の衣装を着た陽気なクリスマスエルフに変身させ、キラキラ光るおもちゃ工房で軽快にステップを踏むダンス動画を生成。",
+          "aliases": [
+            "エルフダンス",
+            "クリスマス妖精",
+            "面白クリスマス動画",
+            "エルフ変身"
+          ]
+        },
+        "ko": {
+          "title": "AI 크리스마스 엘프 댄스",
+          "summary": "친구·가족 사진을 산타 공방에서 유쾌하게 춤추는 초록·빨강 엘프 영상으로 변신시켜 보세요.",
+          "prompt": "이 인물 사진을 초록색과 빨간색 의상을 입은 유쾌한 크리스마스 엘프로 바꾸고, 반짝이는 장난감 공방에서 신나게 발을 차며 춤추는 영상을 생성해 주세요.",
+          "aliases": [
+            "엘프 댄스",
+            "크리스마스 요정 춤",
+            "웃긴 크리스마스 영상",
+            "엘프 변신"
+          ]
+        },
+        "es": {
+          "title": "Baile de Elfo Navideño IA",
+          "summary": "Convierte cualquier selfie en un elfo divertido bailando con saltos en el taller de Santa.",
+          "prompt": "Transforma este retrato en un elfo navideño alegre vestido de verde y rojo bailando con saltos divertidos dentro de un taller de juguetes iluminado.",
+          "aliases": [
+            "baile de elfo",
+            "elfo navideño ia",
+            "video gracioso navidad",
+            "duende bailando"
+          ]
+        },
+        "pt_BR": {
+          "title": "Dança do Elfo de Natal IA",
+          "summary": "Transforme qualquer selfie em um elfo natalino animado dançando na oficina do Papai Noel.",
+          "prompt": "Transforme este retrato em um elfo de Natal divertido de roupa verde e vermelha dançando com passos animados dentro de uma oficina de brinquedos iluminada.",
+          "aliases": [
+            "dança do elfo",
+            "elfo de natal ia",
+            "vídeo engraçado natal",
+            "duende dançando"
+          ]
+        }
+      }
+    },
+    {
+      "id": "climb-2027-ai-video",
+      "effectId": "climb-2027-ai-video",
+      "path": "/effects/climb-2027-ai-video",
+      "category": "portrait",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-15",
+      "endsAt": "2027-01-20",
+      "inputRequirement": "1 clear full-body or portrait photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Uplifting New Year countdown synth build & fireworks",
+      "hashtags": [
+        "#climb2027",
+        "#newyear2027",
+        "#happynewyear2027",
+        "#2027goals"
+      ],
+      "copy": {
+        "en": {
+          "title": "Climb Into 2027 AI Video",
+          "summary": "Cinematic New Year countdown clip showing you climbing onto giant glowing 2027 numerals under fireworks.",
+          "prompt": "Animate the subject joyfully climbing onto giant golden illuminated 2027 numerals atop a festive rooftop as New Year fireworks burst across the midnight sky.",
+          "aliases": [
+            "climb 2027",
+            "2027 rooftop video",
+            "new year 2027 ai",
+            "happy new year 2027"
+          ]
+        },
+        "zh_CN": {
+          "title": "攀登 2027 新年大片",
+          "summary": "单张照片生成跨年烟花夜空下攀上巨型发光「2027」数字的仪式感大片。",
+          "prompt": "让照片中的人物自信地攀上天台巨型金色发光 2027 立体数字并向镜头挥手致意，夜空中绽放绚丽跨年烟花，电影级 9:16 升格运镜。",
+          "aliases": [
+            "攀登2027",
+            "2027跨年视频",
+            "2027新年大片",
+            "元旦烟花视频"
+          ]
+        },
+        "ja": {
+          "title": "2027年へ登る AI ニューイヤー動画",
+          "summary": "花火が上がる夜空の下、巨大な光の「2027」オブジェへ登るシネマティックな新年カウントダウン動画。",
+          "prompt": "被写体が屋上の巨大な金色に輝く2027の立体文字へ楽しそうに登り、夜空に打ち上がる新年花火の前で手を振るシネマティックな9:16動画を生成。",
+          "aliases": [
+            "2027年動画",
+            "あけおめ動画",
+            "カウントダウン2027",
+            "新年AI動画"
+          ]
+        },
+        "ko": {
+          "title": "2027 올라타기 AI 새해 영상",
+          "summary": "불꽃놀이 밤하늘 아래 거대한 황금빛 2027 숫자 위로 올라서는 시네마틱 새해 카운트다운 쇼츠입니다.",
+          "prompt": "사진 속 인물이 루프톱의 거대한 황금빛 2027 조형물 위로 환하게 웃으며 올라가 밤하늘 새해 불꽃놀이를 배경으로 손을 흔드는 9:16 영상을 만들어 주세요.",
+          "aliases": [
+            "2027 새해 영상",
+            "새해 카운트다운",
+            "2027 목표 영상",
+            "해피뉴이어 2027"
+          ]
+        },
+        "es": {
+          "title": "Sube al 2027 — Video de Año Nuevo IA",
+          "summary": "Video cinematográfico de Año Nuevo subiendo a enormes números iluminados de 2027 bajo fuegos artificiales.",
+          "prompt": "Anima a la persona subiendo con alegría a unas enormes letras doradas luminosas de 2027 en una azotea mientras estallan fuegos artificiales de Año Nuevo.",
+          "aliases": [
+            "año nuevo 2027",
+            "subir al 2027",
+            "feliz 2027 ia",
+            "fuegos artificiales 2027"
+          ]
+        },
+        "pt_BR": {
+          "title": "Subindo para 2027 — Vídeo Ano Novo IA",
+          "summary": "Clipe cinematográfico de Réveillon subindo nos números gigantes iluminados de 2027 sob fogos de artifício.",
+          "prompt": "Anime a pessoa subindo com entusiasmo nos números gigantes dourados iluminados de 2027 em um terraço enquanto fogos de Ano Novo iluminam o céu noturno.",
+          "aliases": [
+            "ano novo 2027",
+            "feliz 2027 ia",
+            "réveillon 2027",
+            "fogos 2027"
+          ]
+        }
+      }
+    },
+    {
+      "id": "goodbye-2026-welcome-2027-ai",
+      "effectId": "goodbye-2026-welcome-2027-ai",
+      "path": "/effects/goodbye-2026-welcome-2027-ai",
+      "category": "portrait",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-15",
+      "endsAt": "2027-01-20",
+      "inputRequirement": "1 clear portrait or milestone recap photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Nostalgic piano-to-sparkler New Year transition beat",
+      "hashtags": [
+        "#goodbye2026",
+        "#welcome2027",
+        "#2026recap",
+        "#newyearseve"
+      ],
+      "copy": {
+        "en": {
+          "title": "Goodbye 2026, Welcome 2027 AI",
+          "summary": "Emotional year-end transition where your portrait steps past a fading 2026 portal into a bright golden 2027 skyline.",
+          "prompt": "Animate this portrait walking gracefully from a warm nostalgic 2026 twilight arch into a sparkling golden 2027 sunrise with floating confetti and soft lens flare.",
+          "aliases": [
+            "goodbye 2026",
+            "welcome 2027",
+            "2026 year recap",
+            "new year transition ai"
+          ]
+        },
+        "zh_CN": {
+          "title": "再见 2026，你好 2027 转场大片",
+          "summary": "告别 2026、迈向 2027 的氛围感跨年转场短片，适合年度总结与朋友圈迎新。",
+          "prompt": "让照片中的人物从柔和复古的 2026 光影拱门缓缓迈步走向金色璀璨的 2027 晨光大道，空中飘落细碎金箔彩纸，温暖治愈电影色调。",
+          "aliases": [
+            "再见2026",
+            "你好2027",
+            "2026年度总结",
+            "跨年转场视频"
+          ]
+        },
+        "ja": {
+          "title": "さよなら2026・ようこそ2027 AI動画",
+          "summary": "2026年の思い出から黄金色に輝く2027年へ踏み出す、年末の振り返りに最適なエモーショナル動画。",
+          "prompt": "このポートレートが温かな2026年のアーチをくぐり抜け、紙吹雪が舞う金色に輝く2027年の朝日へと歩き出す感動的なトランジション動画を生成。",
+          "aliases": [
+            "さよなら2026",
+            "ようこそ2027",
+            "2026振り返り",
+            "年末年始動画"
+          ]
+        },
+        "ko": {
+          "title": "굿바이 2026, 웰컴 2027 AI 전환 영상",
+          "summary": "2026년을 뒤로하고 황금빛 2027년으로 걸어 들어가는 감성 연말 결산 숏폼 템플릿입니다.",
+          "prompt": "사진 속 인물이 따뜻한 2026년 노을 아치를 지나 반짝이는 황금빛 2027년 아침으로 걸어 나가는 감성 전환 영상을 생성해 주세요. 부드러운 컨페티와 렌즈 플레어.",
+          "aliases": [
+            "굿바이 2026",
+            "웰컴 2027",
+            "2026 연말 결산",
+            "새해 전환 영상"
+          ]
+        },
+        "es": {
+          "title": "Adiós 2026, Hola 2027 IA",
+          "summary": "Transición emotiva de fin de año cruzando de un 2026 nostálgico hacia un amanecer dorado de 2027.",
+          "prompt": "Anima este retrato caminando desde un cálido arco de despedida 2026 hacia un luminoso amanecer dorado de 2027 con confeti suave y destellos cinematográficos.",
+          "aliases": [
+            "adiós 2026",
+            "hola 2027",
+            "resumen 2026",
+            "transición año nuevo"
+          ]
+        },
+        "pt_BR": {
+          "title": "Tchau 2026, Olá 2027 IA",
+          "summary": "Transição emocionante de virada do ano saindo de 2026 para um amanhecer dourado de 2027.",
+          "prompt": "Anime este retrato caminhando de um portal acolhedor de despedida de 2026 para um amanhecer dourado vibrante de 2027 com confetes flutuando e brilho suave.",
+          "aliases": [
+            "tchau 2026",
+            "olá 2027",
+            "retrospectiva 2026",
+            "virada de ano ia"
+          ]
+        }
+      }
+    },
+    {
+      "id": "christmas-pet-ai",
+      "effectId": "christmas-pet-ai",
+      "path": "/effects/christmas-pet-ai",
+      "category": "pet",
+      "badge": "Seasonal",
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-01-05",
+      "inputRequirement": "1 clear dog or cat front-facing photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Bouncy holiday sleigh-bell pet bounce beat",
+      "hashtags": [
+        "#christmaspet",
+        "#santadog",
+        "#christmascat",
+        "#petai"
+      ],
+      "copy": {
+        "en": {
+          "title": "Christmas Pet AI",
+          "summary": "Dress your dog or cat in a tiny Santa hat and animate a festive holiday wiggle beside the tree.",
+          "prompt": "Animate this pet photo wearing a cozy red Santa hat and scarf, happily bouncing and wagging beside a twinkling Christmas tree with gift boxes.",
+          "aliases": [
+            "christmas pet",
+            "santa dog",
+            "christmas cat ai",
+            "holiday pet video"
+          ]
+        },
+        "zh_CN": {
+          "title": "AI 圣诞萌宠大片",
+          "summary": "给自家猫猫狗狗戴上圣诞帽和围巾，在圣诞树下欢快摇摆拜年卖萌。",
+          "prompt": "让照片里的宠物戴上可爱的红色圣诞帽和针织围巾，在挂满彩灯的圣诞树和礼盒旁开心摇摆卖萌，保留真实毛发质感与自然动作。",
+          "aliases": [
+            "圣诞宠物",
+            "圣诞狗狗",
+            "圣诞猫咪",
+            "萌宠圣诞视频"
+          ]
+        },
+        "ja": {
+          "title": "AI クリスマスペット動画",
+          "summary": "愛犬・愛猫にサンタ帽をかぶせて、クリスマスツリーのそばで可愛く踊るホリデー動画を作成。",
+          "prompt": "このペット写真に小さな赤いサンタ帽とマフラーを添え、光るクリスマスツリーとプレゼントのそばで楽しそうに揺れて喜ぶ可愛い動画を生成。",
+          "aliases": [
+            "クリスマスペット",
+            "サンタ犬",
+            "クリスマス猫",
+            "ペットホリデー動画"
+          ]
+        },
+        "ko": {
+          "title": "AI 크리스마스 반려동물 영상",
+          "summary": "강아지·고양이 사진에 산타 모자를 씌워 트리 옆에서 사랑스럽게 흔드는 크리스마스 클립을 완성하세요.",
+          "prompt": "이 반려동물 사진에 포근한 빨간 산타 모자와 목도리를 씌우고, 반짝이는 크리스마스 트리와 선물 상자 옆에서 신나게 몸을 흔드는 귀여운 영상을 만들어 주세요.",
+          "aliases": [
+            "크리스마스 강아지",
+            "크리스마스 고양이",
+            "산타 펫",
+            "반려동물 크리스마스"
+          ]
+        },
+        "es": {
+          "title": "Mascota Navideña IA",
+          "summary": "Ponle un gorrito de Santa a tu perro o gato y anímalo bailando junto al árbol de Navidad.",
+          "prompt": "Anima esta foto de mascota con un tierno gorro de Papá Noel y bufanda, moviéndose alegremente junto a un árbol de Navidad iluminado con regalos.",
+          "aliases": [
+            "mascota navideña",
+            "perro santa",
+            "gato navidad",
+            "video mascota navidad"
+          ]
+        },
+        "pt_BR": {
+          "title": "Pet de Natal IA",
+          "summary": "Coloque gorro de Papai Noel no seu cachorro ou gato e crie um clipe fofo ao lado da árvore.",
+          "prompt": "Anime esta foto de pet usando um gorro fofo de Papai Noel e cachecol, dançando alegremente ao lado de uma árvore de Natal iluminada com presentes.",
+          "aliases": [
+            "pet de natal",
+            "cachorro papai noel",
+            "gato natalino",
+            "vídeo pet natal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "huss-huss-dance-ai",
+      "effectId": "huss-huss-dance-ai",
+      "path": "/effects/huss-huss-dance-ai",
+      "category": "dance",
+      "badge": "Trending",
+      "startsAt": "2026-11-15",
+      "endsAt": null,
+      "inputRequirement": "1 clear full-body or upper-body portrait photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Huss Huss high-energy punchy beat-drop sound",
+      "hashtags": [
+        "#husshussdance",
+        "#husshuss",
+        "#aidance",
+        "#tiktokdance"
+      ],
+      "copy": {
+        "en": {
+          "title": "Huss Huss AI Dance",
+          "summary": "High-tempo Huss Huss arm-pump and shoulder-bounce choreography driven from a single photo.",
+          "prompt": "Animate this portrait performing the viral Huss Huss dance with sharp rhythmic arm pumps, energetic bounce, confident expression, and clean studio lighting.",
+          "aliases": [
+            "huss huss",
+            "huss huss dance",
+            "viral beat dance",
+            "trending dance ai"
+          ]
+        },
+        "zh_CN": {
+          "title": "Huss Huss 爆款魔性热舞",
+          "summary": "上传单张人像，一键跳起短视频飙升的 Huss Huss 强节奏甩臂卡点舞。",
+          "prompt": "让照片中的人物跳起充满爆发力的 Huss Huss 节奏卡点舞，手臂摆动干脆利落、肩部律动带感，表情自信有张力，镜头随鼓点轻微律动。",
+          "aliases": [
+            "huss huss 舞",
+            "魔性卡点舞",
+            "热门跳舞特效",
+            "抖音热舞"
+          ]
+        },
+        "ja": {
+          "title": "Huss Huss AI ダンス",
+          "summary": "1枚の写真からSNSで話題のハイテンポな Huss Huss ビートダンスをキレよく再現。",
+          "prompt": "このポートレートがトレンドのHuss Hussダンスをキレのある腕の動きとリズムバウンスで踊るエネルギッシュな9:16ショート動画を生成。",
+          "aliases": [
+            "huss huss",
+            "トレンドダンス",
+            "バズダンス",
+            "AIダンス動画"
+          ]
+        },
+        "ko": {
+          "title": "Huss Huss AI 댄스",
+          "summary": "사진 한 장으로 숏폼에서 화제인 강한 비트의 Huss Huss 댄스 챌린지를 바로 완성합니다.",
+          "prompt": "이 인물 사진이 화제의 Huss Huss 댄스를 절도 있는 팔 동작과 리드미컬한 바운스로 추는 역동적인 9:16 숏폼 영상을 생성해 주세요.",
+          "aliases": [
+            "huss huss",
+            "허스허스 댄스",
+            "틱톡 댄스 챌린지",
+            "트렌드 댄스"
+          ]
+        },
+        "es": {
+          "title": "Baile IA Huss Huss",
+          "summary": "Coreografía viral Huss Huss de alto ritmo con movimientos marcados a partir de una sola foto.",
+          "prompt": "Anima este retrato bailando la coreografía viral Huss Huss con movimientos de brazos marcados al ritmo, energía contagiosa y encuadre vertical 9:16.",
+          "aliases": [
+            "huss huss",
+            "baile viral ia",
+            "reto de baile",
+            "tiktok baile"
+          ]
+        },
+        "pt_BR": {
+          "title": "Dança IA Huss Huss",
+          "summary": "Coreografia viral Huss Huss cheia de ritmo e batida marcada gerada com apenas uma foto.",
+          "prompt": "Anime este retrato fazendo a coreografia viral Huss Huss com movimentos marcados no ritmo, energia alta e enquadramento vertical 9:16.",
+          "aliases": [
+            "huss huss",
+            "dança viral ia",
+            "trend de dança",
+            "tiktok dança"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angry-dance",
+      "effectId": "angry-dance",
+      "path": "/effects/angry-dance",
+      "category": "dance",
+      "badge": "Evergreen",
+      "startsAt": null,
+      "endsAt": null,
+      "inputRequirement": "1 clear portrait, character, or meme photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Comedic stomp & deadpan bass-drop meme beat",
+      "hashtags": [
+        "#angrydance",
+        "#memevideo",
+        "#aidance",
+        "#phototodance"
+      ],
+      "copy": {
+        "en": {
+          "title": "Angry Dance AI Filter",
+          "summary": "The signature deadpan angry-stomp meme dance that turns any serious portrait or character into instant comedy.",
+          "prompt": "Animate this photo into the signature Angry Dance meme routine with expressive furrowed brows, exaggerated rhythmic foot stomps, and punchy comedic timing.",
+          "aliases": [
+            "angry dance",
+            "angry stomp meme",
+            "signature dance filter",
+            "funny photo dance"
+          ]
+        },
+        "zh_CN": {
+          "title": "招牌愤怒之舞 AI 特效",
+          "summary": "核心爆款魔性怒气踩点舞，让任何严肃人像或二次元角色秒变高能搞笑反差短片。",
+          "prompt": "将这张照片生成招牌愤怒之舞魔性短片，眉头微皱带反差萌，配合极具喜剧节奏感的跺脚与甩手动作，画面清晰无水印。",
+          "aliases": [
+            "愤怒之舞",
+            "生气跳舞",
+            "反差搞笑舞",
+            "表情包跳舞"
+          ]
+        },
+        "ja": {
+          "title": "Angry Dance（アングリーダンス）AI",
+          "summary": "真顔の写真やキャラが一瞬でシュールに踊り出す、定番の怒りステップ・ミームダンス。",
+          "prompt": "この写真を定番のAngry Danceミーム動画にアニメーション化。しかめっ面のユーモラスな表情とリズミカルな足踏みダンスでコミカルに仕上げる。",
+          "aliases": [
+            "アングリーダンス",
+            "怒りダンス",
+            "ミーム動画",
+            "面白ダンス"
+          ]
+        },
+        "ko": {
+          "title": "앵그리 댄스 AI 필터",
+          "summary": "진지한 인물이나 캐릭터 사진을 단숨에 유쾌한 분노 스텝 밈 댄스로 바꾸는 시그니처 효과입니다.",
+          "prompt": "이 사진을 시그니처 앵그리 댄스 밈 영상으로 변환해 주세요. 살짝 찌푸린 코믹한 표정과 리드미컬한 발 구르기 동작이 살아있는 9:16 클립.",
+          "aliases": [
+            "앵그리 댄스",
+            "화난 춤",
+            "밈 댄스",
+            "웃긴 사진 영상"
+          ]
+        },
+        "es": {
+          "title": "Filtro IA Angry Dance",
+          "summary": "El baile meme insignia con gesto enojado que convierte cualquier retrato serio en comedia viral.",
+          "prompt": "Anima esta foto con el clásico baile meme Angry Dance: ceño fruncido cómico, pisotones marcados al ritmo y energía divertida en formato vertical 9:16.",
+          "aliases": [
+            "angry dance",
+            "baile enojado",
+            "meme baile ia",
+            "video gracioso"
+          ]
+        },
+        "pt_BR": {
+          "title": "Filtro IA Angry Dance",
+          "summary": "A dança meme assinatura com cara brava que transforma qualquer foto séria em humor instantâneo.",
+          "prompt": "Anime esta foto na dança meme assinatura Angry Dance, com expressão brava cômica, passos marcados na batida e ritmo divertido em 9:16.",
+          "aliases": [
+            "angry dance",
+            "dança brava",
+            "meme dança ia",
+            "vídeo engraçado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dog-dance-ai",
+      "effectId": "dog-dance-ai",
+      "path": "/effects/dog-dance-ai",
+      "category": "pet",
+      "badge": "Evergreen",
+      "startsAt": null,
+      "endsAt": null,
+      "inputRequirement": "1 clear full-body or sitting dog photo",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Upbeat happy-paw pop groove",
+      "hashtags": [
+        "#dogdanceai",
+        "#dancingdog",
+        "#petdance",
+        "#dogsoftiktok"
+      ],
+      "copy": {
+        "en": {
+          "title": "Dog Dance AI",
+          "summary": "Turn one dog photo into an adorable upright paw-grooving dance clip while preserving breed and fur detail.",
+          "prompt": "Animate this dog photo standing playfully and grooving to an upbeat rhythm with happy ear bounce, natural fur texture, and bright living-room daylight.",
+          "aliases": [
+            "dog dance",
+            "dancing dog ai",
+            "puppy dance video",
+            "pet dance"
+          ]
+        },
+        "zh_CN": {
+          "title": "狗狗跳舞 AI",
+          "summary": "上传一张狗狗照片，保持毛色与神态特征，一键生成魔性又可爱的站立摆臂跳舞短片。",
+          "prompt": "让照片里的狗狗俏皮站立并随欢快节拍扭动摇摆，耳朵随节奏轻晃，完整保留原本品种特征与真实毛发细节，自然室内光线。",
+          "aliases": [
+            "狗狗跳舞",
+            "宠物跳舞",
+            "小狗热舞",
+            "萌宠AI视频"
+          ]
+        },
+        "ja": {
+          "title": "犬ダンス AI",
+          "summary": "愛犬の写真1枚から、毛並みや可愛さをそのままにリズムよく踊るドッグダンス動画を生成。",
+          "prompt": "この犬の写真を元気なリズムに合わせて楽しく踊る動画にアニメーション化。犬種の特徴と自然な毛並みを保ち、明るい室内で愛嬌たっぷりに動く。",
+          "aliases": [
+            "犬ダンス",
+            "ペットダンス",
+            "踊る犬",
+            "愛犬AI動画"
+          ]
+        },
+        "ko": {
+          "title": "강아지 댄스 AI",
+          "summary": "반려견 사진 한 장으로 견종과 털 디테일을 살려 신나게 리듬 타는 댄스 쇼츠를 만들어 드립니다.",
+          "prompt": "이 강아지 사진이 경쾌한 리듬에 맞춰 발을 까딱이며 신나게 춤추는 영상을 생성해 주세요. 견종 특징과 자연스러운 털 질감을 그대로 유지합니다.",
+          "aliases": [
+            "강아지 춤",
+            "강아지 댄스",
+            "반려견 영상",
+            "멍멍이 댄스"
+          ]
+        },
+        "es": {
+          "title": "Baile de Perro IA",
+          "summary": "Convierte la foto de tu perro en un adorable video bailando al ritmo manteniendo su pelaje real.",
+          "prompt": "Anima esta foto de perro bailando alegremente al ritmo con patas juguetonas, orejas en movimiento y textura real del pelaje con luz natural.",
+          "aliases": [
+            "perro bailando",
+            "baile de perros ia",
+            "video mascota",
+            "perrito baile"
+          ]
+        },
+        "pt_BR": {
+          "title": "Dança de Cachorro IA",
+          "summary": "Transforme uma foto do seu cachorro em um clipe fofo dançando no ritmo preservando cada detalhe.",
+          "prompt": "Anime esta foto de cachorro dançando alegremente no ritmo com patinhas animadas, orelhas balançando e textura real do pelo em iluminação natural.",
+          "aliases": [
+            "cachorro dançando",
+            "dança de cachorro ia",
+            "pet dançando",
+            "vídeo de cachorro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai-hug-video",
+      "effectId": "ai-hug-video",
+      "path": "/effects/ai-hug-video",
+      "category": "portrait",
+      "badge": "Evergreen",
+      "startsAt": null,
+      "endsAt": null,
+      "inputRequirement": "1 duo photo or 2 combined portrait photos",
+      "aspectRatio": "9:16",
+      "recommendedAudio": "Warm acoustic guitar & gentle emotional strings",
+      "hashtags": [
+        "#aihug",
+        "#aihugvideo",
+        "#familymemories",
+        "#warmembrace"
+      ],
+      "copy": {
+        "en": {
+          "title": "AI Hug Video",
+          "summary": "Animate loved ones, family portraits, or old photos into a gentle, natural warm embrace.",
+          "prompt": "Animate the two people in this photo stepping softly toward each other into a tender, natural warm hug with gentle smiles and soft golden-hour lighting.",
+          "aliases": [
+            "ai hug",
+            "hug video generator",
+            "old photo hug",
+            "warm embrace ai"
+          ]
+        },
+        "zh_CN": {
+          "title": "AI 温暖拥抱视频",
+          "summary": "将双人合照或珍贵老照片自然驱动为温柔相拥的治愈短片，留住温暖瞬间。",
+          "prompt": "让照片中的两人轻柔走近并自然相拥，神态温和真挚，保留原有五官与服装细节，柔美暖阳光线与舒缓镜头微推。",
+          "aliases": [
+            "AI拥抱",
+            "老照片拥抱",
+            "双人拥抱视频",
+            "治愈亲情视频"
+          ]
+        },
+        "ja": {
+          "title": "AI ハグ動画",
+          "summary": "家族写真や思い出の写真を、自然で心温まる優しいハグ動画へとアニメーション化。",
+          "prompt": "写真の中の二人が優しく歩み寄り、自然で温かいハグを交わす感動的な動画を生成。柔らかな笑顔と穏やかな夕暮れの光で仕上げる。",
+          "aliases": [
+            "AIハグ",
+            "ハグ動画",
+            "思い出写真動画",
+            "家族ハグ"
+          ]
+        },
+        "ko": {
+          "title": "AI 포옹 비디오",
+          "summary": "소중한 가족 사진이나 추억 속 사진을 자연스럽고 따뜻한 포옹 영상으로 되살려 드립니다.",
+          "prompt": "사진 속 두 사람이 부드럽게 다가가 따뜻하고 자연스럽게 서로를 안아 주는 감동적인 영상을 생성해 주세요. 온화한 미소와 따뜻한 노을 빛.",
+          "aliases": [
+            "AI 포옹",
+            "옛날 사진 포옹",
+            "가족 포옹 영상",
+            "따뜻한 포옹"
+          ]
+        },
+        "es": {
+          "title": "Video de Abrazo con IA",
+          "summary": "Anima fotos familiares o retratos queridos en un abrazo cálido, natural y emotivo.",
+          "prompt": "Anima a las dos personas de esta foto acercándose suavemente para darse un abrazo cálido y natural con sonrisas tiernas e iluminación dorada.",
+          "aliases": [
+            "abrazo ia",
+            "video de abrazo",
+            "foto antigua abrazo",
+            "abrazo familiar"
+          ]
+        },
+        "pt_BR": {
+          "title": "Vídeo de Abraço com IA",
+          "summary": "Anime fotos de família ou lembranças especiais em um abraço acolhedor, natural e emocionante.",
+          "prompt": "Anime as duas pessoas desta foto se aproximando com carinho para um abraço quente e natural, com sorrisos suaves e luz dourada aconchegante.",
+          "aliases": [
+            "abraço ia",
+            "vídeo de abraço",
+            "foto antiga abraço",
+            "abraço família"
+          ]
+        }
+      }
+    }
+  ]
+}
