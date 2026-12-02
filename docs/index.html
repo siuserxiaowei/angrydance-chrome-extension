@@ -3,19 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Angry Dance AI — Open-Source Chrome Extension (MV3) &amp; 2026 Viral AI Video Trend Dataset</title>
+    <title>Angry Dance AI v1.2.0 — Browser Extension (MV3), 72-Cluster Trend Radar &amp; Dec 2026 Prompt Explorer</title>
     <meta
       name="description"
-      content="Open-source Manifest V3 Chrome Extension and CC BY 4.0 2026 Viral AI Photo-to-Video Trend Dataset for Angry Dance (angrydance.com). Animate portraits, dog &amp; cat dance clips, and AI hug videos from one photo."
+      content="Open-source Manifest V3 browser extension (v1.2.0, 6 locales, contextMenus-only), CC BY 4.0 dataset of 72 ranked single-photo AI video trends (observed Nov 18, 2026), and 12 Dec 2026 / New Year 2027 editorial prompt templates for Angry Dance (angrydance.com)."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://siuserxiaowei.github.io/angrydance-chrome-extension/" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Angry Dance AI — Chrome Extension &amp; 2026 Viral AI Video Trend Dataset" />
+    <meta property="og:title" content="Angry Dance AI v1.2.0 — Interactive Trend Radar, Prompt Explorer &amp; Open Extension" />
     <meta
       property="og:description"
-      content="Lightweight Manifest V3 browser companion (contextMenus-only) and CC BY 4.0 dataset of 45 ranked single-photo AI video trends."
+      content="Zero-host-permission Manifest V3 extension (Chrome, Edge, Firefox, Brave, Arc), 72 ranked single-photo AI video clusters (Nov 18, 2026, CC BY 4.0), and 12 Dec 2026 / New Year 2027 prompt templates."
     />
     <meta property="og:url" content="https://siuserxiaowei.github.io/angrydance-chrome-extension/" />
     <script type="application/ld+json">
@@ -24,13 +24,20 @@
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      "name": "Angry Dance AI Chrome Extension",
+      "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#extension",
+      "name": "Angry Dance AI Browser Extension",
       "applicationCategory": "MultimediaApplication",
-      "operatingSystem": "Chrome, Edge, Chromium",
-      "softwareVersion": "1.0.0",
+      "operatingSystem": "Chrome, Edge, Firefox, Brave, Arc",
+      "softwareVersion": "1.2.0",
+      "inLanguage": ["en", "zh-CN", "ja", "ko", "es", "pt-BR"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
       "license": "https://opensource.org/licenses/MIT",
       "url": "https://siuserxiaowei.github.io/angrydance-chrome-extension/",
-      "downloadUrl": "https://github.com/siuserxiaowei/angrydance-chrome-extension/releases/tag/v1.0.0",
+      "downloadUrl": "https://github.com/siuserxiaowei/angrydance-chrome-extension/releases/tag/v1.2.0",
       "isPartOf": {
         "@type": "WebSite",
         "name": "Angry Dance",
@@ -39,16 +46,93 @@
     },
     {
       "@type": "Dataset",
-      "name": "Angry Dance 2026 Viral AI Photo-to-Video & Dance Trend Dataset",
-      "description": "Open CC BY 4.0 dataset of 45 ranked single-photo AI dance, pet motion, and image-to-video social video clusters distilled from 556 short-form formats.",
-      "url": "https://angrydance.com/trends",
-      "sameAs": "https://siuserxiaowei.github.io/angrydance-chrome-extension/",
+      "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#dataset",
+      "name": "Angry Dance 2026 Viral AI Photo-to-Video & Dance Trend Dataset (Nov 18, 2026 Snapshot)",
+      "description": "Open CC BY 4.0 dataset of 72 ranked single-photo AI video, dance motion, and photo-restyle clusters distilled from 573 scanned short-form formats (396 single-photo eligible, 8,060,223 combined 24h view delta, 386,196,564 cumulative views, 2,554 cluster-account entries) observed on November 18, 2026.",
+      "url": "https://siuserxiaowei.github.io/angrydance-chrome-extension/snapshots/2026-11/",
+      "sameAs": "https://angrydance.com/trends",
+      "temporalCoverage": "2026-11-18",
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-12-03",
       "license": "https://creativecommons.org/licenses/by/4.0/",
+      "measurementTechnique": "Momentum Score = 24h View Delta + (Active Creator Accounts * 3,000)",
       "creator": {
         "@type": "Organization",
         "name": "Angry Dance",
         "url": "https://angrydance.com/"
-      }
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://siuserxiaowei.github.io/angrydance-chrome-extension/data/public-trends-2026-11.json"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#webpage",
+      "name": "Angry Dance AI — Interactive Trend Radar & Dec 2026 Prompt Explorer",
+      "description": "Searchable and sortable 72-cluster Nov 18, 2026 AI photo-to-video trend radar paired with 12 December 2026 and New Year 2027 editorial seasonal prompt templates and the open-source v1.2.0 browser extension.",
+      "url": "https://siuserxiaowei.github.io/angrydance-chrome-extension/",
+      "dateModified": "2026-12-03",
+      "mainEntity": {
+        "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#dataset"
+      },
+      "about": [
+        {
+          "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#extension"
+        },
+        {
+          "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#dataset"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://siuserxiaowei.github.io/angrydance-chrome-extension/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What permissions does the Angry Dance v1.2.0 browser extension require?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The extension requests only the single contextMenus permission and uses browser-local IndexedDB for saved favorites and recent launches. It requests zero host permissions, injects zero content scripts into web pages, and executes zero remote code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the 72 single-photo AI video trend clusters ranked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The November 18, 2026 snapshot scanned 573 short-form formats, filtered 396 single-photo eligible clusters, and ranked the top 72 clusters using the formula Momentum Score = 24h View Delta + (Active Creator Accounts * 3,000), spanning 8,060,223 24h delta views, 386,196,564 cumulative views, and 2,554 cluster-account entries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the 12 December 2026 and New Year 2027 seasonal prompt templates part of the Nov 18 measured view counts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The 12 December 2026 and New Year 2027 cards are curated editorial seasonal prompt templates designed for holiday and countdown production. They are clearly separated from the immutable November 18, 2026 measured dataset so no editorial prompt is ever presented with fabricated view counts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which browsers and languages are supported in v1.2.0?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Version 1.2.0 supports Chrome, Edge, Firefox, Brave, and Arc with 6 built-in extension UI locales (en, zh_CN, ja, ko, es, pt_BR). Links into angrydance.com route cleanly to the 4 canonical web studio locales (en, es, pt, zh) without redirect hops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cite or republish the 72-cluster trend dataset?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The November 18, 2026 trend dataset is released under CC BY 4.0 and can be cited via the immutable snapshot page at snapshots/2026-11/ or downloaded directly as JSON with attribution to Angry Dance (angrydance.com/trends)."
+          }
+        }
+      ]
     }
   ]
 }
@@ -95,7 +179,7 @@
       }
       a { color: var(--brand); text-decoration: none; }
       a:hover { text-decoration: underline; }
-      .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
       header.nav {
         display: flex;
         flex-wrap: wrap;
@@ -145,7 +229,7 @@
         line-height: 1.1;
         letter-spacing: -0.03em;
       }
-      .lead { margin: 0 0 22px; max-width: 760px; font-size: 17.5px; color: var(--ink-72); }
+      .lead { margin: 0 0 22px; max-width: 800px; font-size: 17px; color: var(--ink-72); }
       .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
       .btn {
         display: inline-flex;
@@ -163,7 +247,7 @@
       .btn:hover { text-decoration: none; transform: translateY(-1px); }
       .btn-primary { background: var(--brand); color: var(--on-brand); box-shadow: none; }
       .btn-primary:hover { background: var(--brand-hover); }
-      section { margin-top: 42px; }
+      section { margin-top: 44px; }
       h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.02em; }
       .sec-desc { margin: 0 0 18px; color: var(--ink-72); }
       .grid-3 {
@@ -182,7 +266,7 @@
       .card-cta { font-weight: 650; font-size: 14px; }
       .kpi-row {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
         gap: 12px;
         margin-bottom: 18px;
       }
@@ -192,7 +276,7 @@
         background: var(--surface);
         box-shadow: inset 0 0 0 1px var(--line);
       }
-      .kpi .val { font: 800 24px/1.15 var(--f-mono); }
+      .kpi .val { font: 800 22px/1.15 var(--f-mono); }
       .kpi .lbl { margin-top: 4px; font-size: 12.5px; color: var(--ink-72); }
       .table-wrap {
         overflow-x: auto;
@@ -202,7 +286,7 @@
       }
       table { width: 100%; border-collapse: collapse; font-size: 14px; }
       th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
-      th { font: 600 11.5px/1.2 var(--f-mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-54); }
+      th { font: 600 11.5px/1.2 var(--f-mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-54); white-space: nowrap; }
       tr:last-child td { border-bottom: 0; }
       .sub { font-size: 12.5px; color: var(--ink-72); margin-top: 2px; }
       .mono { font-family: var(--f-mono); }
@@ -236,12 +320,14 @@
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
-        gap: 14px;
+        gap: 16px;
         font-size: 14px;
         color: var(--ink-72);
       }
       .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
     </style>
+    <link rel="stylesheet" href="./assets/explorer.css" />
+    <script defer src="./assets/explorer.js"></script>
   </head>
   <body>
     <div class="wrap">
@@ -251,94 +337,477 @@
           <span>Angry Dance Open Ecosystem</span>
         </a>
         <nav class="nav-links" aria-label="Primary Links">
-          <a href="https://angrydance.com/">Web Studio (EN)</a>
-          <a href="https://angrydance.com/zh">中文工作台</a>
-          <a href="https://angrydance.com/effects">AI Effects</a>
-          <a href="https://angrydance.com/tools">Free Tools</a>
-          <a href="https://angrydance.com/tools/image-to-video">Image to Video</a>
-          <a href="https://angrydance.com/trends">Live Trend Radar</a>
+          <a href="#explorer">Prompt Explorer</a>
+          <a href="#dataset">72-Cluster Radar</a>
+          <a href="./snapshots/2026-11/">Nov 18 Snapshot</a>
+          <a href="https://angrydance.com/seasonal/christmas-dance">Christmas Dance</a>
+          <a href="https://angrydance.com/models">AI Models</a>
+          <a href="https://angrydance.com/chrome-extension">Extension Guide</a>
           <a href="https://github.com/siuserxiaowei/angrydance-chrome-extension">GitHub Repo</a>
         </nav>
       </header>
 
       <main>
         <section class="hero">
-          <span class="eyebrow">Manifest V3 Extension · CC BY 4.0 Open Dataset</span>
-          <h1>Angry Dance Chrome Extension &amp; 2026 Viral AI Photo-to-Video Trend Dataset</h1>
+          <span class="eyebrow">Extension v1.2.0 (6 Locales) · 72 Measured Clusters · 12 Dec 2026 Editorial Templates</span>
+          <h1>Angry Dance Browser Extension v1.2.0 &amp; Interactive AI Video Trend Radar</h1>
           <p class="lead">
-            Open-source browser launcher and right-click image companion for
-            <a href="https://angrydance.com/">Angry Dance</a> (<a href="https://angrydance.com/zh">愤怒之舞 AI 中文站</a>)
-            — turn a single portrait, couple photo, or pet snapshot into watermark-free AI dance, pet dance, and warm embrace clips powered by Kling 2.5 Turbo, Muse Video, Hailuo 2.3 Fast, and Nano Banana 2.
+            Open-source Manifest V3 companion for Chrome, Edge, Firefox, Brave, and Arc (<code>permissions: ["contextMenus"]</code> only + local IndexedDB, 6 UI locales: <code>en</code>, <code>zh_CN</code>, <code>ja</code>, <code>ko</code>, <code>es</code>, <code>pt_BR</code>) paired with our
+            <strong>CC BY 4.0</strong> dataset of <strong>72 ranked single-photo AI video clusters</strong> (observed Nov 18, 2026) and <strong>12 December 2026 &amp; New Year 2027 editorial prompt templates</strong> for
+            <a href="https://angrydance.com/">Angry Dance</a> (<a href="https://angrydance.com/zh">中文站</a>).
           </p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://angrydance.com/">Open Angry Dance Studio →</a>
-            <a class="btn" href="https://github.com/siuserxiaowei/angrydance-chrome-extension/releases/tag/v1.0.0">Download Extension v1.0.0 (.zip)</a>
-            <a class="btn" href="https://angrydance.com/trends">Explore Live AI Trend Radar</a>
-            <a class="btn" href="https://angrydance.com/zh">访问中文站 (/zh)</a>
+            <a class="btn btn-primary" href="https://angrydance.com/seasonal/christmas-dance?utm_source=github_pages&amp;utm_medium=hero">Launch Christmas Dance Hub →</a>
+            <a class="btn" href="https://github.com/siuserxiaowei/angrydance-chrome-extension/releases/tag/v1.2.0">Download Extension v1.2.0 (.zip)</a>
+            <a class="btn" href="./snapshots/2026-11/">Cite Nov 18 Snapshot (CC BY 4.0)</a>
+            <a class="btn" href="https://angrydance.com/trends">Live Trend Radar on angrydance.com</a>
           </div>
         </section>
 
-        <section id="workflows">
-          <h2>Direct One-Photo AI Video Workflows</h2>
+        <!-- Interactive Explorer Controls + Quick-Prompt Studio Launcher -->
+        <section id="explorer" aria-labelledby="explorer-heading">
+          <h2 id="explorer-heading">December 2026 &amp; New Year 2027 Prompt Explorer + 72-Cluster Search</h2>
           <p class="sec-desc">
-            Every launcher card inside the extension connects directly to a verified workflow on
-            <a href="https://angrydance.com/">angrydance.com</a> — upload one JPG, PNG, or WebP photo (up to 10 MB), preview exact credit cost upfront, and download watermark-free MP4 clips with automatic credit refunds if a run ever fails.
+            Filter the 12 editorial seasonal prompt templates and all 72 measured Nov 18, 2026 trend clusters in one place. Copy any prompt with one click or launch it straight into the
+            <a href="https://angrydance.com/tools/image-to-video">Angry Dance Image-to-Video Studio</a>. Works fully without JavaScript via static HTML below.
           </p>
-          <div class="grid-3">
-            <article class="card">
-              <span class="badge cat-dance-motion">SIGNATURE DANCE</span>
-              <h3>Angry Dance AI Video Filter</h3>
-              <p>Animate any clear portrait or character photo into expressive high-energy Angry Dance choreography in vertical 9:16 format.</p>
-              <a class="card-cta" href="https://angrydance.com/effects/angry-dance">Try Angry Dance AI →</a>
+
+          <div class="explorer-toolbar" role="search" aria-label="Search prompts and trend clusters">
+            <div class="explorer-search-row">
+              <div class="search-field">
+                <label class="sr-only" for="explorer-search">Search prompts, hashtags, titles, or categories</label>
+                <input
+                  id="explorer-search"
+                  type="search"
+                  placeholder="Search 72 clusters &amp; 12 seasonal prompts (e.g. christmas, 2027, dog, #vampirediaries, sweater)..."
+                  autocomplete="off"
+                />
+                <button
+                  id="explorer-search-clear"
+                  type="button"
+                  class="search-clear"
+                  aria-label="Clear search query"
+                  hidden
+                >
+                  ×
+                </button>
+              </div>
+              <div class="toolbar-actions">
+                <button id="copy-filter-link" type="button" class="btn-sm">Copy Filter Link</button>
+                <button id="reset-filters" type="button" class="btn-sm">Reset</button>
+              </div>
+            </div>
+
+            <div class="pill-row">
+              <div class="pill-group" role="group" aria-label="Filter by category">
+                <button type="button" class="pill" data-cat="all" aria-pressed="true">
+                  All <span class="pill-count">84</span>
+                </button>
+                <button type="button" class="pill" data-cat="seasonal" aria-pressed="false">
+                  Seasonal Dec 2026 <span class="pill-count">12</span>
+                </button>
+                <button type="button" class="pill" data-cat="dance-motion" aria-pressed="false">
+                  Dance <span class="pill-count">17</span>
+                </button>
+                <button type="button" class="pill" data-cat="photo-to-video" aria-pressed="false">
+                  Photo-to-Video <span class="pill-count">34</span>
+                </button>
+                <button type="button" class="pill" data-cat="photo-restyle" aria-pressed="false">
+                  Restyle <span class="pill-count">21</span>
+                </button>
+              </div>
+
+              <div class="explorer-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="explorer-status-text">15 SSR clusters + 12 editorial seasonal templates (progressive JSON loading)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Quick-Prompt Studio Launcher -->
+          <div class="studio-launcher" aria-labelledby="launcher-heading">
+            <div class="studio-launcher-head">
+              <h3 id="launcher-heading">Interactive Quick-Prompt Studio Launcher</h3>
+              <span class="studio-launcher-hint">
+                Click “Edit in Launcher” on any card below, or write your own motion prompt and jump directly into Studio.
+              </span>
+            </div>
+            <div class="studio-launcher-form">
+              <label class="sr-only" for="launcher-prompt">Studio motion prompt</label>
+              <textarea
+                id="launcher-prompt"
+                rows="3"
+              >Animate this single portrait into a joyful Jingle Bell Rock dance under warm golden Christmas tree lights, crisp 9:16 vertical framing, beat-synced shoulder pops and rhythmic footwork, locked facial likeness, gentle falling snow bokeh, zero text overlays.</textarea>
+              <div class="launcher-controls">
+                <a
+                  id="launcher-submit"
+                  class="btn-sm btn-sm-primary"
+                  href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+single+portrait+into+a+joyful+Jingle+Bell+Rock+dance+under+warm+golden+Christmas+tree+lights%2C+crisp+9%3A16+vertical+framing%2C+beat-synced+shoulder+pops+and+rhythmic+footwork%2C+locked+facial+likeness%2C+gentle+falling+snow+bokeh%2C+zero+text+overlays.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Studio →
+                </a>
+                <button id="launcher-copy" type="button" class="btn-sm">Copy Launcher Prompt</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-controls">
+            <strong>12 Editorial Seasonal Templates (December 2026 &amp; New Year 2027)</strong>
+            <span id="seasonal-count">12 of 12 editorial templates (curated studio prompts, separate from Nov 18 measured view counts)</span>
+          </div>
+
+          <div id="seasonal-grid" class="prompt-grid">
+            <article
+              class="prompt-card"
+              data-id="jingle-bell-rock-dance"
+              data-title="Jingle Bell Rock Beat-Sync Dance"
+              data-title-zh="铃儿响叮当卡点圣诞热舞"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="dance-motion"
+              data-model-hint="Kling 2.6 Motion Control"
+              data-workflow-url="https://angrydance.com/effects/jingle-bell-rock-dance-ai"
+              data-workflow-label="Try Jingle Bell Rock"
+              data-prompt="Animate this single full-body portrait into an upbeat Jingle Bell Rock dance choreography in 9:16 vertical video. Keep facial identity and winter outfit locked, festive living room fireplace and glowing Christmas tree behind, bouncy beat-synced hip sways and jazz hands, warm cinematic holiday bokeh, no text overlays."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-dance-motion">dance-motion</span>
+                </div>
+                <h3>Jingle Bell Rock Beat-Sync Dance</h3>
+                <p class="prompt-zh">铃儿响叮当卡点圣诞热舞 · Kling 2.6 Motion Control</p>
+                <p class="prompt-box">Animate this single full-body portrait into an upbeat Jingle Bell Rock dance choreography in 9:16 vertical video. Keep facial identity and winter outfit locked, festive living room fireplace and glowing Christmas tree behind, bouncy beat-synced hip sways and jazz hands, warm cinematic holiday bokeh, no text overlays.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+single+full-body+portrait+into+an+upbeat+Jingle+Bell+Rock+dance+choreography+in+9%3A16+vertical+video.+Keep+facial+identity+and+winter+outfit+locked%2C+festive+living+room+fireplace+and+glowing+Christmas+tree+behind%2C+bouncy+beat-synced+hip+sways+and+jazz+hands%2C+warm+cinematic+holiday+bokeh%2C+no+text+overlays.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/jingle-bell-rock-dance-ai">Try Jingle Bell Rock</a>
+              </div>
             </article>
 
-            <article class="card">
-              <span class="badge cat-dance-motion">PET MOTION</span>
-              <h3>Dog &amp; Cat Dance AI</h3>
-              <p>Turn sitting or standing dog and cat photos into viral hind-leg dance clips ready for TikTok, Reels, and YouTube Shorts.</p>
-              <a class="card-cta" href="https://angrydance.com/effects/dog-dance-ai">Dog Dance AI →</a>
-              &nbsp;·&nbsp;
-              <a class="card-cta" href="https://angrydance.com/effects/cat-dance-ai">Cat Dance AI →</a>
+            <article
+              class="prompt-card"
+              data-id="christmas-dance-spotlight"
+              data-title="Cozy Holiday Sweater Christmas Dance"
+              data-title-zh="圣诞毛衣雪夜热舞短片"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="dance-motion"
+              data-model-hint="Kling 2.6 / LTX 2.5 Fast"
+              data-workflow-url="https://angrydance.com/effects/christmas-dance-ai"
+              data-workflow-label="Try Christmas Dance AI"
+              data-prompt="Turn this portrait into a joyful 5-second Christmas dance reel in 9:16 vertical framing. Subject dances enthusiastically in front of twinkling fairy lights and softly drifting snowflakes, crisp camera bounce synced to 120 BPM holiday pop rhythm, natural cloth physics, locked facial likeness."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-dance-motion">dance-motion</span>
+                </div>
+                <h3>Cozy Holiday Sweater Christmas Dance</h3>
+                <p class="prompt-zh">圣诞毛衣雪夜热舞短片 · Kling 2.6 / LTX 2.5 Fast</p>
+                <p class="prompt-box">Turn this portrait into a joyful 5-second Christmas dance reel in 9:16 vertical framing. Subject dances enthusiastically in front of twinkling fairy lights and softly drifting snowflakes, crisp camera bounce synced to 120 BPM holiday pop rhythm, natural cloth physics, locked facial likeness.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Turn+this+portrait+into+a+joyful+5-second+Christmas+dance+reel+in+9%3A16+vertical+framing.+Subject+dances+enthusiastically+in+front+of+twinkling+fairy+lights+and+softly+drifting+snowflakes%2C+crisp+camera+bounce+synced+to+120+BPM+holiday+pop+rhythm%2C+natural+cloth+physics%2C+locked+facial+likeness.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/christmas-dance-ai">Try Christmas Dance AI</a>
+              </div>
             </article>
 
-            <article class="card">
-              <span class="badge cat-photo-to-video">WARM EMOTION</span>
-              <h3>AI Hug Video Generator</h3>
-              <p>Transform a two-person photo or beloved memory into a natural, heartfelt embrace animation in minutes.</p>
-              <a class="card-cta" href="https://angrydance.com/effects/ai-hug-video">Create AI Hug Video →</a>
+            <article
+              class="prompt-card"
+              data-id="climb-2027-countdown"
+              data-title="Climb Into 2027 Giant Numerals Reveal"
+              data-title-zh="攀登 2027 巨型霓虹数字跨年大片"
+              data-season-tag="Editorial · NYE 2027"
+              data-season-variant="ny2027"
+              data-category="photo-to-video"
+              data-model-hint="Kling 2.5 Turbo / Muse Video"
+              data-workflow-url="https://angrydance.com/effects/climb-2027-ai-video"
+              data-workflow-label="Try Climb 2027 AI"
+              data-prompt="Animate this single photo so the subject climbs triumphantly atop glowing monumental 3D golden 2027 numerals overlooking a midnight city skyline. Golden New Year fireworks burst across the dark blue sky, dramatic sweeping drone orbit camera, crisp rim lighting, faithful face preservation."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-ny2027">Editorial · NYE 2027</span>
+                  <span class="badge cat-photo-to-video">photo-to-video</span>
+                </div>
+                <h3>Climb Into 2027 Giant Numerals Reveal</h3>
+                <p class="prompt-zh">攀登 2027 巨型霓虹数字跨年大片 · Kling 2.5 Turbo / Muse Video</p>
+                <p class="prompt-box">Animate this single photo so the subject climbs triumphantly atop glowing monumental 3D golden 2027 numerals overlooking a midnight city skyline. Golden New Year fireworks burst across the dark blue sky, dramatic sweeping drone orbit camera, crisp rim lighting, faithful face preservation.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+single+photo+so+the+subject+climbs+triumphantly+atop+glowing+monumental+3D+golden+2027+numerals+overlooking+a+midnight+city+skyline.+Golden+New+Year+fireworks+burst+across+the+dark+blue+sky%2C+dramatic+sweeping+drone+orbit+camera%2C+crisp+rim+lighting%2C+faithful+face+preservation.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/climb-2027-ai-video">Try Climb 2027 AI</a>
+              </div>
             </article>
 
-            <article class="card">
-              <span class="badge cat-photo-to-video">CUSTOM STUDIO</span>
-              <h3>Image-to-Video Studio</h3>
-              <p>Write custom camera &amp; motion prompts across Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast (5–10s clips).</p>
-              <a class="card-cta" href="https://angrydance.com/tools/image-to-video">Launch Image to Video →</a>
+            <article
+              class="prompt-card"
+              data-id="reindeer-pet-dance"
+              data-title="Reindeer Antler Dog &amp; Cat Holiday Dance"
+              data-title-zh="驯鹿发箍萌宠圣诞双脚跳舞"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="dance-motion"
+              data-model-hint="Kling 2.6 / Hailuo 2.3 Fast"
+              data-workflow-url="https://angrydance.com/effects/dog-dance-ai"
+              data-workflow-label="Try Dog Dance AI"
+              data-prompt="Animate this sitting pet photo so the dog or cat stands playfully on hind legs wearing a tiny plush reindeer antler headband, bouncing side to side in front of wrapped holiday gift boxes and glowing string lights. Keep original fur pattern and eyes intact, 9:16 vertical video."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-dance-motion">dance-motion</span>
+                </div>
+                <h3>Reindeer Antler Dog &amp; Cat Holiday Dance</h3>
+                <p class="prompt-zh">驯鹿发箍萌宠圣诞双脚跳舞 · Kling 2.6 / Hailuo 2.3 Fast</p>
+                <p class="prompt-box">Animate this sitting pet photo so the dog or cat stands playfully on hind legs wearing a tiny plush reindeer antler headband, bouncing side to side in front of wrapped holiday gift boxes and glowing string lights. Keep original fur pattern and eyes intact, 9:16 vertical video.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+sitting+pet+photo+so+the+dog+or+cat+stands+playfully+on+hind+legs+wearing+a+tiny+plush+reindeer+antler+headband%2C+bouncing+side+to+side+in+front+of+wrapped+holiday+gift+boxes+and+glowing+string+lights.+Keep+original+fur+pattern+and+eyes+intact%2C+9%3A16+vertical+video.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/dog-dance-ai">Try Dog Dance AI</a>
+              </div>
             </article>
 
-            <article class="card">
-              <span class="badge">LIVE DATASET</span>
-              <h3>Daily Viral AI Trend Radar</h3>
-              <p>Interactive leaderboard tracking single-photo AI video &amp; photo-restyle formats surging across short-form platforms.</p>
-              <a class="card-cta" href="https://angrydance.com/trends">View Live Trend Leaderboard →</a>
+            <article
+              class="prompt-card"
+              data-id="snowglobe-miniature-walkout"
+              data-title="Winter Snowglobe Miniature Walk-Out"
+              data-title-zh="水晶雪球微缩手办破球出场"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="photo-to-video"
+              data-model-hint="Kling 2.5 Turbo / Nano Banana 2.1"
+              data-workflow-url="https://angrydance.com/effects/ai-action-figure-video"
+              data-workflow-label="Try Action Figure AI"
+              data-prompt="Transform the subject from this portrait into a stylized collectible miniature standing inside a crystal Christmas snowglobe on a cozy wooden desk. Swirling miniature snow settles as the glass dome lifts and the figure steps forward waving at the camera, macro shallow depth of field."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-photo-to-video">photo-to-video</span>
+                </div>
+                <h3>Winter Snowglobe Miniature Walk-Out</h3>
+                <p class="prompt-zh">水晶雪球微缩手办破球出场 · Kling 2.5 Turbo / Nano Banana 2.1</p>
+                <p class="prompt-box">Transform the subject from this portrait into a stylized collectible miniature standing inside a crystal Christmas snowglobe on a cozy wooden desk. Swirling miniature snow settles as the glass dome lifts and the figure steps forward waving at the camera, macro shallow depth of field.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Transform+the+subject+from+this+portrait+into+a+stylized+collectible+miniature+standing+inside+a+crystal+Christmas+snowglobe+on+a+cozy+wooden+desk.+Swirling+miniature+snow+settles+as+the+glass+dome+lifts+and+the+figure+steps+forward+waving+at+the+camera%2C+macro+shallow+depth+of+field.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/ai-action-figure-video">Try Action Figure AI</a>
+              </div>
             </article>
 
-            <article class="card">
-              <span class="badge cat-photo-restyle">BILINGUAL / 中文</span>
-              <h3>Angry Dance 中文创作台</h3>
-              <p>原生支持中英双语界面，一键体验宠物跳舞、愤怒之舞、AI 拥抱与骑狮子特效，按次积分包无订阅套路。</p>
-              <a class="card-cta" href="https://angrydance.com/zh">打开 Angry Dance 中文版 →</a>
+            <article
+              class="prompt-card"
+              data-id="nye-2027-fireworks-dance"
+              data-title="New Year 2027 Rooftop Fireworks Groove"
+              data-title-zh="2027 跨年天台烟花卡点舞"
+              data-season-tag="Editorial · NYE 2027"
+              data-season-variant="ny2027"
+              data-category="dance-motion"
+              data-model-hint="LTX 2.5 Fast (Native Audio)"
+              data-workflow-url="https://angrydance.com/effects/angry-dance"
+              data-workflow-label="Try Angry Dance AI"
+              data-prompt="Animate this portrait into an electric midnight New Year 2027 celebration dance on a skyscraper rooftop. Gold confetti falls slowly while bright silver and crimson fireworks ignite behind the subject, rhythmic shoulder-pop choreography, dynamic handheld push-in, locked identity."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-ny2027">Editorial · NYE 2027</span>
+                  <span class="badge cat-dance-motion">dance-motion</span>
+                </div>
+                <h3>New Year 2027 Rooftop Fireworks Groove</h3>
+                <p class="prompt-zh">2027 跨年天台烟花卡点舞 · LTX 2.5 Fast (Native Audio)</p>
+                <p class="prompt-box">Animate this portrait into an electric midnight New Year 2027 celebration dance on a skyscraper rooftop. Gold confetti falls slowly while bright silver and crimson fireworks ignite behind the subject, rhythmic shoulder-pop choreography, dynamic handheld push-in, locked identity.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+portrait+into+an+electric+midnight+New+Year+2027+celebration+dance+on+a+skyscraper+rooftop.+Gold+confetti+falls+slowly+while+bright+silver+and+crimson+fireworks+ignite+behind+the+subject%2C+rhythmic+shoulder-pop+choreography%2C+dynamic+handheld+push-in%2C+locked+identity.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/angry-dance">Try Angry Dance AI</a>
+              </div>
             </article>
+
+            <article
+              class="prompt-card"
+              data-id="fireplace-holiday-hug"
+              data-title="Fireside Holiday Reunion AI Hug"
+              data-title-zh="圣诞壁炉暖光双人拥抱纪念"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="photo-to-video"
+              data-model-hint="Kling 2.5 Turbo / Muse Video"
+              data-workflow-url="https://angrydance.com/effects/ai-hug-video"
+              data-workflow-label="Try AI Hug Video"
+              data-prompt="Gently animate the two people in this photo turning toward each other with genuine warm smiles and sharing a natural, heartfelt holiday hug beside a softly glowing fireplace and warm pine garland. Smooth 24fps film grain, gentle push-in camera, faithful facial features."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-photo-to-video">photo-to-video</span>
+                </div>
+                <h3>Fireside Holiday Reunion AI Hug</h3>
+                <p class="prompt-zh">圣诞壁炉暖光双人拥抱纪念 · Kling 2.5 Turbo / Muse Video</p>
+                <p class="prompt-box">Gently animate the two people in this photo turning toward each other with genuine warm smiles and sharing a natural, heartfelt holiday hug beside a softly glowing fireplace and warm pine garland. Smooth 24fps film grain, gentle push-in camera, faithful facial features.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Gently+animate+the+two+people+in+this+photo+turning+toward+each+other+with+genuine+warm+smiles+and+sharing+a+natural%2C+heartfelt+holiday+hug+beside+a+softly+glowing+fireplace+and+warm+pine+garland.+Smooth+24fps+film+grain%2C+gentle+push-in+camera%2C+faithful+facial+features.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/ai-hug-video">Try AI Hug Video</a>
+              </div>
+            </article>
+
+            <article
+              class="prompt-card"
+              data-id="colored-holiday-sweater-bw"
+              data-title="Festive Red Sweater B&amp;W Film Restyle"
+              data-title-zh="黑白胶片唯一红毛衣圣诞肖像"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="photo-restyle"
+              data-model-hint="Nano Banana 2.1"
+              data-workflow-url="https://angrydance.com/effects/colored-sweater-ai"
+              data-workflow-label="Try Colored Sweater AI"
+              data-prompt="Restyle this selfie into a high-contrast black-and-white 35mm winter portrait where only the cozy knit crimson Christmas sweater retains rich selective color. Subtle snow flurries drift past in slow motion, crisp eye catchlights, gentle 5-second dolly-in."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-photo-restyle">photo-restyle</span>
+                </div>
+                <h3>Festive Red Sweater B&amp;W Film Restyle</h3>
+                <p class="prompt-zh">黑白胶片唯一红毛衣圣诞肖像 · Nano Banana 2.1</p>
+                <p class="prompt-box">Restyle this selfie into a high-contrast black-and-white 35mm winter portrait where only the cozy knit crimson Christmas sweater retains rich selective color. Subtle snow flurries drift past in slow motion, crisp eye catchlights, gentle 5-second dolly-in.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Restyle+this+selfie+into+a+high-contrast+black-and-white+35mm+winter+portrait+where+only+the+cozy+knit+crimson+Christmas+sweater+retains+rich+selective+color.+Subtle+snow+flurries+drift+past+in+slow+motion%2C+crisp+eye+catchlights%2C+gentle+5-second+dolly-in.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/colored-sweater-ai">Try Colored Sweater AI</a>
+              </div>
+            </article>
+
+            <article
+              class="prompt-card"
+              data-id="tangled-christmas-lights-pet"
+              data-title="Tangled Fairy-Lights Pet Holiday Card"
+              data-title-zh="萌宠缠满圣诞彩灯搞笑贺卡"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="photo-restyle"
+              data-model-hint="Nano Banana 2.1 / Kling 2.5"
+              data-workflow-url="https://angrydance.com/effects/christmas-pet-ai"
+              data-workflow-label="Try Christmas Pet AI"
+              data-prompt="Restyle this pet photo into a studio holiday card with warm multicolored fairy lights playfully wrapped around the pet's shoulders, expressive curious head tilt, sparkling eye reflections, dark evergreen backdrop, subtle twinkling bulb glow animation."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-photo-restyle">photo-restyle</span>
+                </div>
+                <h3>Tangled Fairy-Lights Pet Holiday Card</h3>
+                <p class="prompt-zh">萌宠缠满圣诞彩灯搞笑贺卡 · Nano Banana 2.1 / Kling 2.5</p>
+                <p class="prompt-box">Restyle this pet photo into a studio holiday card with warm multicolored fairy lights playfully wrapped around the pet's shoulders, expressive curious head tilt, sparkling eye reflections, dark evergreen backdrop, subtle twinkling bulb glow animation.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Restyle+this+pet+photo+into+a+studio+holiday+card+with+warm+multicolored+fairy+lights+playfully+wrapped+around+the+pet%27s+shoulders%2C+expressive+curious+head+tilt%2C+sparkling+eye+reflections%2C+dark+evergreen+backdrop%2C+subtle+twinkling+bulb+glow+animation.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/christmas-pet-ai">Try Christmas Pet AI</a>
+              </div>
+            </article>
+
+            <article
+              class="prompt-card"
+              data-id="santa-sleigh-boss-entrance"
+              data-title="Santa Sleigh Slow-Mo Runway Entrance"
+              data-title-zh="雪橇慢镜霸气圣诞压轴进场"
+              data-season-tag="Editorial · Dec 2026"
+              data-season-variant="dec2026"
+              data-category="photo-to-video"
+              data-model-hint="Kling 2.5 Turbo"
+              data-workflow-url="https://angrydance.com/effects/boss-is-back-entrance-ai"
+              data-workflow-label="Try Boss Entrance AI"
+              data-prompt="Animate this portrait stepping off a glowing crimson winter sleigh onto a snow-dusted red carpet under camera flashes and swirling snowfall. Confident slow-motion forward stride, coat billowing naturally, golden streetlights in background, locked facial likeness."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-seasonal">Editorial · Dec 2026</span>
+                  <span class="badge cat-photo-to-video">photo-to-video</span>
+                </div>
+                <h3>Santa Sleigh Slow-Mo Runway Entrance</h3>
+                <p class="prompt-zh">雪橇慢镜霸气圣诞压轴进场 · Kling 2.5 Turbo</p>
+                <p class="prompt-box">Animate this portrait stepping off a glowing crimson winter sleigh onto a snow-dusted red carpet under camera flashes and swirling snowfall. Confident slow-motion forward stride, coat billowing naturally, golden streetlights in background, locked facial likeness.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+portrait+stepping+off+a+glowing+crimson+winter+sleigh+onto+a+snow-dusted+red+carpet+under+camera+flashes+and+swirling+snowfall.+Confident+slow-motion+forward+stride%2C+coat+billowing+naturally%2C+golden+streetlights+in+background%2C+locked+facial+likeness.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/boss-is-back-entrance-ai">Try Boss Entrance AI</a>
+              </div>
+            </article>
+
+            <article
+              class="prompt-card"
+              data-id="self-hug-2026-reflection"
+              data-title="Year-End 2026 Reflection Sketch Self-Hug"
+              data-title-zh="2026 年终治愈素描自我拥抱"
+              data-season-tag="Editorial · NYE 2027"
+              data-season-variant="ny2027"
+              data-category="photo-restyle"
+              data-model-hint="Nano Banana 2.1"
+              data-workflow-url="https://angrydance.com/effects/self-hug-sketch-ai"
+              data-workflow-label="Try Self Hug Sketch AI"
+              data-prompt="Blend photorealism and warm graphite pencil illustration so a gentle hand-drawn sketch version of the subject wraps an encouraging hug from behind the full-color real subject. Soft winter window light, emotional year-end reflection mood, subtle breathing parallax."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-ny2027">Editorial · NYE 2027</span>
+                  <span class="badge cat-photo-restyle">photo-restyle</span>
+                </div>
+                <h3>Year-End 2026 Reflection Sketch Self-Hug</h3>
+                <p class="prompt-zh">2026 年终治愈素描自我拥抱 · Nano Banana 2.1</p>
+                <p class="prompt-box">Blend photorealism and warm graphite pencil illustration so a gentle hand-drawn sketch version of the subject wraps an encouraging hug from behind the full-color real subject. Soft winter window light, emotional year-end reflection mood, subtle breathing parallax.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Blend+photorealism+and+warm+graphite+pencil+illustration+so+a+gentle+hand-drawn+sketch+version+of+the+subject+wraps+an+encouraging+hug+from+behind+the+full-color+real+subject.+Soft+winter+window+light%2C+emotional+year-end+reflection+mood%2C+subtle+breathing+parallax.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/effects/self-hug-sketch-ai">Try Self Hug Sketch AI</a>
+              </div>
+            </article>
+
+            <article
+              class="prompt-card"
+              data-id="apres-ski-2027-groove"
+              data-title="Alpine Chalet Après-Ski Beat-Sync Dance"
+              data-title-zh="雪山木屋冬日蹦迪卡点舞"
+              data-season-tag="Editorial · NYE 2027"
+              data-season-variant="ny2027"
+              data-category="dance-motion"
+              data-model-hint="Kling 2.6 Motion Control"
+              data-workflow-url="https://angrydance.com/seasonal/christmas-dance"
+              data-workflow-label="Seasonal Dance Hub"
+              data-prompt="Animate this single photo into a lively outdoor alpine ski chalet terrace dance at golden sunset. Crisp winter snow mountains behind, warm lantern glow, rhythmic shoulder-bounce and heel-toe groove synced to house beats, crisp 9:16 vertical cinematography."
+            >
+              <div>
+                <div class="prompt-card-meta">
+                  <span class="badge badge-ny2027">Editorial · NYE 2027</span>
+                  <span class="badge cat-dance-motion">dance-motion</span>
+                </div>
+                <h3>Alpine Chalet Après-Ski Beat-Sync Dance</h3>
+                <p class="prompt-zh">雪山木屋冬日蹦迪卡点舞 · Kling 2.6 Motion Control</p>
+                <p class="prompt-box">Animate this single photo into a lively outdoor alpine ski chalet terrace dance at golden sunset. Crisp winter snow mountains behind, warm lantern glow, rhythmic shoulder-bounce and heel-toe groove synced to house beats, crisp 9:16 vertical cinematography.</p>
+              </div>
+              <div class="prompt-card-actions">
+                <a class="btn-sm btn-sm-primary" href="https://angrydance.com/tools/image-to-video?prompt=Animate+this+single+photo+into+a+lively+outdoor+alpine+ski+chalet+terrace+dance+at+golden+sunset.+Crisp+winter+snow+mountains+behind%2C+warm+lantern+glow%2C+rhythmic+shoulder-bounce+and+heel-toe+groove+synced+to+house+beats%2C+crisp+9%3A16+vertical+cinematography.&amp;utm_source=github_pages&amp;utm_medium=prompt_explorer#studio">Launch Studio →</a>
+                <a class="btn-sm" href="https://angrydance.com/seasonal/christmas-dance">Seasonal Dance Hub</a>
+              </div>
+            </article>
+          </div>
+
+          <div id="seasonal-empty" class="empty-state" hidden>
+            No December 2026 / New Year 2027 editorial templates match your current filter. Try clearing the search query or switching to <strong>All</strong>.
           </div>
         </section>
 
-        <section id="dataset">
-          <h2>2026 Viral AI Photo-to-Video Trend Dataset (Top 15 Snapshot · CC BY 4.0)</h2>
+        <!-- Measured Nov 18, 2026 72-Cluster Dataset Table -->
+        <section id="dataset" aria-labelledby="dataset-heading">
+          <h2 id="dataset-heading">72-Cluster AI Photo-to-Video Trend Radar (Observed Nov 18, 2026 · CC BY 4.0)</h2>
           <p class="sec-desc">
-            Distilled from the open JSON snapshot (<code>dataset/public-trends-2026-11.json</code>) powering
+            Measured open snapshot from <a href="./data/public-trends-2026-11.json"><code>public-trends-2026-11.json</code></a> (<a href="./snapshots/2026-11/">immutable Nov 18 citation page</a>) powering
             <a href="https://angrydance.com/trends">angrydance.com/trends</a>. Ranked by
-            <code>24h View Delta + (Active Creator Accounts × 3,000)</code>.
-            For a side-by-side platform breakdown, see our
-            <a href="https://angrydance.com/blog/best-ai-angry-dance-meme-video-generators-2026">2026 AI Angry Dance &amp; Meme Video Generator Comparison Guide</a>.
+            <code>24h View Delta + (Active Creator Accounts × 3,000)</code>. Static HTML renders the Top 15 immediately; JavaScript progressively loads all <strong>72 ranked clusters</strong> with live search and sortable columns.
           </p>
 
           <div class="kpi-row">
@@ -351,265 +820,378 @@
               <div class="lbl">Single-Photo Eligible Clusters</div>
             </div>
             <div class="kpi">
+              <div class="val">72</div>
+              <div class="lbl">Ranked Clusters (Nov 18, 2026)</div>
+            </div>
+            <div class="kpi">
               <div class="val">+8,060,223</div>
-              <div class="lbl">24h View Delta (Top 45)</div>
+              <div class="lbl">Combined 24h View Delta</div>
             </div>
             <div class="kpi">
               <div class="val">386,196,564</div>
               <div class="lbl">Cumulative Views Tracked</div>
             </div>
+            <div class="kpi">
+              <div class="val">2,554</div>
+              <div class="lbl">Cluster-Account Entries</div>
+            </div>
+          </div>
+
+          <div class="table-controls">
+            <span id="trends-count">Showing 15 SSR clusters (all 72 load progressively with JS)</span>
+            <span>
+              <a href="./snapshots/2026-11/">Full Nov 18 Methodology &amp; BibTeX →</a>
+              &nbsp;·&nbsp;
+              <a href="./data/public-trends-2026-11.json">Download Raw JSON →</a>
+            </span>
           </div>
 
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>Rank</th>
+                  <th data-sort-col="overallRank" aria-sort="ascending">
+                    <button type="button" class="sort-btn" data-sort="overallRank" data-active="true">
+                      Rank <span class="sort-arrow" aria-hidden="true">▲</span>
+                    </button>
+                  </th>
                   <th>Trend Cluster (EN / 中文)</th>
                   <th>Category</th>
-                  <th class="num">24h Delta</th>
-                  <th class="num">Total Views</th>
-                  <th class="num">Creators</th>
-                  <th>Direct Workflow</th>
+                  <th class="num" data-sort-col="delta24h" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="delta24h">
+                      24h Delta <span class="sort-arrow" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="num" data-sort-col="totalViews" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="totalViews">
+                      Total Views <span class="sort-arrow" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="num" data-sort-col="creatorAccounts" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="creatorAccounts">
+                      Creators <span class="sort-arrow" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="num" data-sort-col="momentumScore" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="momentumScore">
+                      Score <span class="sort-arrow" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th>Prompt &amp; Workflow</th>
                 </tr>
               </thead>
-              <tbody>
-            <tr>
-              <td class="mono">#1</td>
-              <td>
-                <strong>Gothic Vampire Chapel Transformation</strong>
-                <div class="sub">哥特古堡吸血鬼变装转场 · <span class="mono">#vampirediaries</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+470,057</td>
-              <td class="num mono">29,660,000</td>
-              <td class="num mono">156</td>
-              <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#2</td>
-              <td>
-                <strong>Surreal Miniature &amp; Blister-Box Entrance Clips</strong>
-                <div class="sub">超现实微缩与破盒出场特效 · <span class="mono">#creercette</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+851,624</td>
-              <td class="num mono">8,660,000</td>
-              <td class="num mono">28</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/ai-action-figure-video">Try Action Figure Video →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#3</td>
-              <td>
-                <strong>Hibidi Skibidi Beat-Sync Meme Clip</strong>
-                <div class="sub">Hibidi Skibidi 魔性卡点短片 · <span class="mono">#hibidiskibidi</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+829,751</td>
-              <td class="num mono">2,450,000</td>
-              <td class="num mono">25</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/angry-dance">Try Angry Dance AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#4</td>
-              <td>
-                <strong>Open-World Action Loading Screen Intro</strong>
-                <div class="sub">开放世界游戏加载立绘大片 · <span class="mono">#grandtheftauto6</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+734,134</td>
-              <td class="num mono">734,000</td>
-              <td class="num mono">4</td>
-              <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#5</td>
-              <td>
-                <strong>Wassup Bass-Drop Groove Transition</strong>
-                <div class="sub">Wassup 街头重低音律动短片 · <span class="mono">#minutewassup</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+702,747</td>
-              <td class="num mono">2,960,000</td>
-              <td class="num mono">8</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/give-it-all-to-me-ai">Try Give It All to Me AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#6</td>
-              <td>
-                <strong>Savanna Lion Riding Video</strong>
-                <div class="sub">草原骑狮子大片 · <span class="mono">#lionriding</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+592,875</td>
-              <td class="num mono">3,310,000</td>
-              <td class="num mono">35</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/lion-riding-ai">Try Lion Riding AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#7</td>
-              <td>
-                <strong>Stadium Goal Celebration Highlight</strong>
-                <div class="sub">绿茵场进球高光时刻 · <span class="mono">#football</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+237,082</td>
-              <td class="num mono">36,500,000</td>
-              <td class="num mono">139</td>
-              <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#8</td>
-              <td>
-                <strong>Colored Sweater B&amp;W Portrait</strong>
-                <div class="sub">黑白电影感彩色毛衣肖像 · <span class="mono">#coloredsweater</span></div>
-              </td>
-              <td><span class="badge cat-photo-restyle">photo-restyle</span></td>
-              <td class="num mono">+537,179</td>
-              <td class="num mono">1,950,000</td>
-              <td class="num mono">20</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/colored-sweater-ai">Try Colored Sweater AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#9</td>
-              <td>
-                <strong>Self-Embrace Healing Sketch (Abrazo Propio)</strong>
-                <div class="sub">素描自我拥抱治愈写真 · <span class="mono">#timismo</span></div>
-              </td>
-              <td><span class="badge cat-photo-restyle">photo-restyle</span></td>
-              <td class="num mono">+401,050</td>
-              <td class="num mono">3,390,000</td>
-              <td class="num mono">58</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/self-hug-sketch-ai">Try Self Hug Sketch AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#10</td>
-              <td>
-                <strong>Holiday Sweater &amp; Tangled-Lights Pet Portrait</strong>
-                <div class="sub">圣诞毛衣与萌宠缠彩灯写真 · <span class="mono">#christmas</span></div>
-              </td>
-              <td><span class="badge cat-dance-motion">dance-motion</span></td>
-              <td class="num mono">+243,790</td>
-              <td class="num mono">2,410,000</td>
-              <td class="num mono">103</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/christmas-pet-ai">Try Christmas Pet AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#11</td>
-              <td>
-                <strong>Rabona Trick-Shot Football Clip</strong>
-                <div class="sub">插花脚神仙球射门短片 · <span class="mono">#lamineyamal</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+287,761</td>
-              <td class="num mono">19,120,000</td>
-              <td class="num mono">78</td>
-              <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#12</td>
-              <td>
-                <strong>Window Peek Comedy POV Scene</strong>
-                <div class="sub">窗外探头搞笑视角短片 · <span class="mono">#windowpeeper</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+1</td>
-              <td class="num mono">5,810,000</td>
-              <td class="num mono">166</td>
-              <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#13</td>
-              <td>
-                <strong>King Jin Boss-Walk Entrance</strong>
-                <div class="sub">霸气慢镜出场大片 · <span class="mono">#kingjin</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+348,347</td>
-              <td class="num mono">10,150,000</td>
-              <td class="num mono">37</td>
-              <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#14</td>
-              <td>
-                <strong>Street Car Cinema &amp; Miniature Crew Clip</strong>
-                <div class="sub">爱车电影大片与微缩洗车特效 · <span class="mono">#needforspeed</span></div>
-              </td>
-              <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
-              <td class="num mono">+255,597</td>
-              <td class="num mono">1,650,000</td>
-              <td class="num mono">59</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/mini-workers-car-wash-ai">Try Mini Car Wash AI →</a></td>
-            </tr>
-            <tr>
-              <td class="mono">#15</td>
-              <td>
-                <strong>Viral AI Baby Groove Dance</strong>
-                <div class="sub">爆款 AI 宝宝扭臀跳舞 · <span class="mono">#aibaby</span></div>
-              </td>
-              <td><span class="badge cat-dance-motion">dance-motion</span></td>
-              <td class="num mono">+28,700</td>
-              <td class="num mono">58,370,000</td>
-              <td class="num mono">133</td>
-              <td><a class="table-link" href="https://angrydance.com/effects/ai-baby-dance">Try AI Baby Dance →</a></td>
-            </tr>
+              <tbody id="trends-tbody">
+                <tr data-trend-id="vampire-diaries" data-rank="1" data-title-en="Gothic Vampire Chapel Transformation" data-title-zh="哥特古堡吸血鬼变装转场" data-hashtag="#vampirediaries" data-category="photo-to-video" data-delta24h="470057" data-views="29660000" data-creators="156" data-score="938057" data-cta-url="/tools/image-to-video" data-cta-label="Animate Photo in Studio" data-description-en="Creators upload a single portrait to generate a moody gothic drama reveal complete with chapel lighting transitions and vampire styling.">
+                  <td class="mono">#1</td>
+                  <td>
+                    <strong>Gothic Vampire Chapel Transformation</strong>
+                    <div class="sub">哥特古堡吸血鬼变装转场 · <span class="mono">#vampirediaries</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+470,057</td>
+                  <td class="num mono">29,660,000</td>
+                  <td class="num mono">156</td>
+                  <td class="num mono">938,057</td>
+                  <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
+                </tr>
+                <tr data-trend-id="creer-cette" data-rank="2" data-title-en="Surreal Miniature &amp; Blister-Box Entrance Clips" data-title-zh="超现实微缩与破盒出场特效" data-hashtag="#creercette" data-category="photo-to-video" data-delta24h="851624" data-views="8660000" data-creators="28" data-score="935624" data-cta-url="/effects/ai-action-figure-video" data-cta-label="Try Action Figure Video" data-description-en="French-speaking TikTok wave turning a static selfie into surreal micro-scenes like blister-pack toy walk-outs, giant banana leaves, or red-carpet arrivals.">
+                  <td class="mono">#2</td>
+                  <td>
+                    <strong>Surreal Miniature &amp; Blister-Box Entrance Clips</strong>
+                    <div class="sub">超现实微缩与破盒出场特效 · <span class="mono">#creercette</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+851,624</td>
+                  <td class="num mono">8,660,000</td>
+                  <td class="num mono">28</td>
+                  <td class="num mono">935,624</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/ai-action-figure-video">Try Action Figure Video →</a></td>
+                </tr>
+                <tr data-trend-id="hibidi-skibidi" data-rank="3" data-title-en="Hibidi Skibidi Beat-Sync Meme Clip" data-title-zh="Hibidi Skibidi 魔性卡点短片" data-hashtag="#hibidiskibidi" data-category="photo-to-video" data-delta24h="829751" data-views="2450000" data-creators="25" data-score="904751" data-cta-url="/effects/angry-dance" data-cta-label="Try Angry Dance AI" data-description-en="A fast-rising meme format where one portrait is animated into an expressive facial-motion and stomp clip timed to viral comedic audio.">
+                  <td class="mono">#3</td>
+                  <td>
+                    <strong>Hibidi Skibidi Beat-Sync Meme Clip</strong>
+                    <div class="sub">Hibidi Skibidi 魔性卡点短片 · <span class="mono">#hibidiskibidi</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+829,751</td>
+                  <td class="num mono">2,450,000</td>
+                  <td class="num mono">25</td>
+                  <td class="num mono">904,751</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/angry-dance">Try Angry Dance AI →</a></td>
+                </tr>
+                <tr data-trend-id="grand-theft-auto6" data-rank="4" data-title-en="Open-World Action Loading Screen Intro" data-title-zh="开放世界游戏加载立绘大片" data-hashtag="#grandtheftauto6" data-category="photo-to-video" data-delta24h="734134" data-views="734000" data-creators="4" data-score="746134" data-cta-url="/tools/image-to-video" data-cta-label="Animate Photo in Studio" data-description-en="Turns a personal photo into a stylized cel-shaded action-game loading screen with illustrated character key art and subtle camera parallax.">
+                  <td class="mono">#4</td>
+                  <td>
+                    <strong>Open-World Action Loading Screen Intro</strong>
+                    <div class="sub">开放世界游戏加载立绘大片 · <span class="mono">#grandtheftauto6</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+734,134</td>
+                  <td class="num mono">734,000</td>
+                  <td class="num mono">4</td>
+                  <td class="num mono">746,134</td>
+                  <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
+                </tr>
+                <tr data-trend-id="minute-wassup" data-rank="5" data-title-en="Wassup Bass-Drop Groove Transition" data-title-zh="Wassup 街头重低音律动短片" data-hashtag="#minutewassup" data-category="photo-to-video" data-delta24h="702747" data-views="2960000" data-creators="8" data-score="726747" data-cta-url="/effects/give-it-all-to-me-ai" data-cta-label="Try Give It All to Me AI" data-description-en="Animates a still portrait with confident hip-hop shoulder-bounce and morphing motion synced to throwback bass-heavy edits.">
+                  <td class="mono">#5</td>
+                  <td>
+                    <strong>Wassup Bass-Drop Groove Transition</strong>
+                    <div class="sub">Wassup 街头重低音律动短片 · <span class="mono">#minutewassup</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+702,747</td>
+                  <td class="num mono">2,960,000</td>
+                  <td class="num mono">8</td>
+                  <td class="num mono">726,747</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/give-it-all-to-me-ai">Try Give It All to Me AI →</a></td>
+                </tr>
+                <tr data-trend-id="lion-riding" data-rank="6" data-title-en="Savanna Lion Riding Video" data-title-zh="草原骑狮子大片" data-hashtag="#lionriding" data-category="photo-to-video" data-delta24h="592875" data-views="3310000" data-creators="35" data-score="697875" data-cta-url="/effects/lion-riding-ai" data-cta-label="Try Lion Riding AI" data-description-en="Upload one full-body or half-body photo and AI places you confidently riding a giant lion across a sunlit savanna in a 5-second tracking shot.">
+                  <td class="mono">#6</td>
+                  <td>
+                    <strong>Savanna Lion Riding Video</strong>
+                    <div class="sub">草原骑狮子大片 · <span class="mono">#lionriding</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+592,875</td>
+                  <td class="num mono">3,310,000</td>
+                  <td class="num mono">35</td>
+                  <td class="num mono">697,875</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/lion-riding-ai">Try Lion Riding AI →</a></td>
+                </tr>
+                <tr data-trend-id="football" data-rank="7" data-title-en="Stadium Goal Celebration Highlight" data-title-zh="绿茵场进球高光时刻" data-hashtag="#football" data-category="photo-to-video" data-delta24h="237082" data-views="36500000" data-creators="139" data-score="654082" data-cta-url="/tools/image-to-video" data-cta-label="Animate Photo in Studio" data-description-en="Animates a single portrait into an energetic stadium goal strike clip paired with crowd roar and broadcast replay framing.">
+                  <td class="mono">#7</td>
+                  <td>
+                    <strong>Stadium Goal Celebration Highlight</strong>
+                    <div class="sub">绿茵场进球高光时刻 · <span class="mono">#football</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+237,082</td>
+                  <td class="num mono">36,500,000</td>
+                  <td class="num mono">139</td>
+                  <td class="num mono">654,082</td>
+                  <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
+                </tr>
+                <tr data-trend-id="colored-sweater" data-rank="8" data-title-en="Colored Sweater B&amp;W Portrait" data-title-zh="黑白电影感彩色毛衣肖像" data-hashtag="#coloredsweater" data-category="photo-restyle" data-delta24h="537179" data-views="1950000" data-creators="20" data-score="597179" data-cta-url="/effects/colored-sweater-ai" data-cta-label="Try Colored Sweater AI" data-description-en="Turns a selfie into a moody black-and-white film portrait where only the knit sweater stays pastel-colored and the eyes pop sharply.">
+                  <td class="mono">#8</td>
+                  <td>
+                    <strong>Colored Sweater B&amp;W Portrait</strong>
+                    <div class="sub">黑白电影感彩色毛衣肖像 · <span class="mono">#coloredsweater</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-restyle">photo-restyle</span></td>
+                  <td class="num mono">+537,179</td>
+                  <td class="num mono">1,950,000</td>
+                  <td class="num mono">20</td>
+                  <td class="num mono">597,179</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/colored-sweater-ai">Try Colored Sweater AI →</a></td>
+                </tr>
+                <tr data-trend-id="ti-mismo" data-rank="9" data-title-en="Self-Embrace Healing Sketch (Abrazo Propio)" data-title-zh="素描自我拥抱治愈写真" data-hashtag="#timismo" data-category="photo-restyle" data-delta24h="401050" data-views="3390000" data-creators="58" data-score="575050" data-cta-url="/effects/self-hug-sketch-ai" data-cta-label="Try Self Hug Sketch AI" data-description-en="Over 3.39M views across 58+ creators: blends photorealism and graphite pencil sketch so a hand-drawn you hugs the full-color real you from behind.">
+                  <td class="mono">#9</td>
+                  <td>
+                    <strong>Self-Embrace Healing Sketch (Abrazo Propio)</strong>
+                    <div class="sub">素描自我拥抱治愈写真 · <span class="mono">#timismo</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-restyle">photo-restyle</span></td>
+                  <td class="num mono">+401,050</td>
+                  <td class="num mono">3,390,000</td>
+                  <td class="num mono">58</td>
+                  <td class="num mono">575,050</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/self-hug-sketch-ai">Try Self Hug Sketch AI →</a></td>
+                </tr>
+                <tr data-trend-id="christmas" data-rank="10" data-title-en="Holiday Sweater &amp; Tangled-Lights Pet Portrait" data-title-zh="圣诞毛衣与萌宠缠彩灯写真" data-hashtag="#christmas" data-category="dance-motion" data-delta24h="243790" data-views="2410000" data-creators="103" data-score="552790" data-cta-url="/effects/christmas-pet-ai" data-cta-label="Try Christmas Pet AI" data-description-en="Seasonal creator favorite converting people and pets into cozy holiday portraits with falling snow, antlers, and glowing string lights.">
+                  <td class="mono">#10</td>
+                  <td>
+                    <strong>Holiday Sweater &amp; Tangled-Lights Pet Portrait</strong>
+                    <div class="sub">圣诞毛衣与萌宠缠彩灯写真 · <span class="mono">#christmas</span></div>
+                  </td>
+                  <td><span class="badge cat-dance-motion">dance-motion</span></td>
+                  <td class="num mono">+243,790</td>
+                  <td class="num mono">2,410,000</td>
+                  <td class="num mono">103</td>
+                  <td class="num mono">552,790</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/christmas-pet-ai">Try Christmas Pet AI →</a></td>
+                </tr>
+                <tr data-trend-id="lamine-yamal" data-rank="11" data-title-en="Rabona Trick-Shot Football Clip" data-title-zh="插花脚神仙球射门短片" data-hashtag="#lamineyamal" data-category="photo-to-video" data-delta24h="287761" data-views="19120000" data-creators="78" data-score="521761" data-cta-url="/tools/image-to-video" data-cta-label="Animate Photo in Studio" data-description-en="Transforms one selfie into a smooth rabona trick-shot football clip under stadium floodlights with zero manual video editing.">
+                  <td class="mono">#11</td>
+                  <td>
+                    <strong>Rabona Trick-Shot Football Clip</strong>
+                    <div class="sub">插花脚神仙球射门短片 · <span class="mono">#lamineyamal</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+287,761</td>
+                  <td class="num mono">19,120,000</td>
+                  <td class="num mono">78</td>
+                  <td class="num mono">521,761</td>
+                  <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
+                </tr>
+                <tr data-trend-id="window-peeper" data-rank="12" data-title-en="Window Peek Comedy POV Scene" data-title-zh="窗外探头搞笑视角短片" data-hashtag="#windowpeeper" data-category="photo-to-video" data-delta24h="1" data-views="5810000" data-creators="166" data-score="498001" data-cta-url="/tools/image-to-video" data-cta-label="Animate Photo in Studio" data-description-en="Places the subject from a photo inside a humorous late-night diner window scene filmed from an outside-looking-in comedic POV.">
+                  <td class="mono">#12</td>
+                  <td>
+                    <strong>Window Peek Comedy POV Scene</strong>
+                    <div class="sub">窗外探头搞笑视角短片 · <span class="mono">#windowpeeper</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+1</td>
+                  <td class="num mono">5,810,000</td>
+                  <td class="num mono">166</td>
+                  <td class="num mono">498,001</td>
+                  <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
+                </tr>
+                <tr data-trend-id="king-jin" data-rank="13" data-title-en="King Jin Boss-Walk Entrance" data-title-zh="霸气慢镜出场大片" data-hashtag="#kingjin" data-category="photo-to-video" data-delta24h="348347" data-views="10150000" data-creators="37" data-score="459347" data-cta-url="/tools/image-to-video" data-cta-label="Animate Photo in Studio" data-description-en="Generates a high-contrast, slow-motion boss entrance clip from a single portrait with dramatic lighting and beat-matched camera push.">
+                  <td class="mono">#13</td>
+                  <td>
+                    <strong>King Jin Boss-Walk Entrance</strong>
+                    <div class="sub">霸气慢镜出场大片 · <span class="mono">#kingjin</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+348,347</td>
+                  <td class="num mono">10,150,000</td>
+                  <td class="num mono">37</td>
+                  <td class="num mono">459,347</td>
+                  <td><a class="table-link" href="https://angrydance.com/tools/image-to-video">Animate Photo in Studio →</a></td>
+                </tr>
+                <tr data-trend-id="needforspeed" data-rank="14" data-title-en="Street Car Cinema &amp; Miniature Crew Clip" data-title-zh="爱车电影大片与微缩洗车特效" data-hashtag="#needforspeed" data-category="photo-to-video" data-delta24h="255597" data-views="1650000" data-creators="59" data-score="432597" data-cta-url="/effects/mini-workers-car-wash-ai" data-cta-label="Try Mini Car Wash AI" data-description-en="Car owners upload a parked vehicle photo to generate neon street drift sequences or miniature hard-hat crews foam-washing their real ride.">
+                  <td class="mono">#14</td>
+                  <td>
+                    <strong>Street Car Cinema &amp; Miniature Crew Clip</strong>
+                    <div class="sub">爱车电影大片与微缩洗车特效 · <span class="mono">#needforspeed</span></div>
+                  </td>
+                  <td><span class="badge cat-photo-to-video">photo-to-video</span></td>
+                  <td class="num mono">+255,597</td>
+                  <td class="num mono">1,650,000</td>
+                  <td class="num mono">59</td>
+                  <td class="num mono">432,597</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/mini-workers-car-wash-ai">Try Mini Car Wash AI →</a></td>
+                </tr>
+                <tr data-trend-id="aibaby" data-rank="15" data-title-en="Viral AI Baby Groove Dance" data-title-zh="爆款 AI 宝宝扭臀跳舞" data-hashtag="#aibaby" data-category="dance-motion" data-delta24h="28700" data-views="58370000" data-creators="133" data-score="427700" data-cta-url="/effects/ai-baby-dance" data-cta-label="Try AI Baby Dance" data-description-en="Over 58M cumulative plays: parents upload one clear baby photo and animate it into a joyful, giggling full-body dance routine.">
+                  <td class="mono">#15</td>
+                  <td>
+                    <strong>Viral AI Baby Groove Dance</strong>
+                    <div class="sub">爆款 AI 宝宝扭臀跳舞 · <span class="mono">#aibaby</span></div>
+                  </td>
+                  <td><span class="badge cat-dance-motion">dance-motion</span></td>
+                  <td class="num mono">+28,700</td>
+                  <td class="num mono">58,370,000</td>
+                  <td class="num mono">133</td>
+                  <td class="num mono">427,700</td>
+                  <td><a class="table-link" href="https://angrydance.com/effects/ai-baby-dance">Try AI Baby Dance →</a></td>
+                </tr>
               </tbody>
             </table>
+            <div class="table-footer-bar">
+              <span id="trends-table-footer">SSR Top 15 rendered for zero-JS crawlers · Full 72 clusters load progressively via ./data/catalog.json</span>
+              <span>
+                <a href="./snapshots/2026-11/">View Top 20 Immutable Snapshot</a>
+              </span>
+            </div>
+          </div>
+
+          <div id="trends-empty" class="empty-state" hidden>
+            No Nov 18 trend clusters match your current search or category filter.
           </div>
         </section>
 
-        <section id="extension-architecture">
-          <h2>Privacy-First Manifest V3 Architecture &amp; Citation</h2>
+        <!-- Extension v1.2.0 Workflows & Architecture -->
+        <section id="extension-architecture" aria-labelledby="arch-heading">
+          <h2 id="arch-heading">Extension v1.2.0 Architecture, Privacy &amp; Creator Ecosystem</h2>
+          <p class="sec-desc">
+            Designed for strict browser store review and zero-tracking usage across Chrome, Edge, Firefox, Brave, and Arc.
+          </p>
           <div class="grid-3">
-            <div class="card">
-              <h3>Minimal Single Permission</h3>
+            <article class="card">
+              <span class="badge cat-dance-motion">ZERO HOST PERMISSIONS</span>
+              <h3>Single Permission + Local IndexedDB</h3>
               <p>
-                Requests <code>"permissions": ["contextMenus"]</code> only. Zero <code>&lt;all_urls&gt;</code> host permissions, zero content scripts injected into web pages, and zero remote code execution.
+                Requests <code>"permissions": ["contextMenus"]</code> only. Favorites, recent image launches, and custom prompt presets stay locally inside IndexedDB — zero <code>&lt;all_urls&gt;</code>, zero content scripts, zero remote code.
               </p>
-              <a class="card-cta" href="https://angrydance.com/privacy-policy">Read Privacy Policy →</a>
-            </div>
-            <div class="card">
-              <h3>Creator Referral &amp; 30% Affiliate Program</h3>
+              <a class="card-cta" href="https://angrydance.com/chrome-extension">Extension Overview →</a>
+            </article>
+
+            <article class="card">
+              <span class="badge cat-photo-to-video">CASCADING MENU · 6 LOCALES</span>
+              <h3>Multi-Effect Right-Click &amp; 3-Tab Popup</h3>
               <p>
-                AI newsletter writers, bloggers, and tutorial creators can earn bonus video generation credits or 30% net affiliate commissions via our partner ecosystem.
+                Right-click any web photo to launch cascading workflows (Angry Dance, Christmas Dance, Dog/Cat Dance, AI Hug, Action Figure, Studio) in <code>en</code>, <code>zh_CN</code>, <code>ja</code>, <code>ko</code>, <code>es</code>, and <code>pt_BR</code>.
               </p>
-              <a class="card-cta" href="https://angrydance.com/affiliates">30% Affiliate Program →</a>
-            </div>
-            <div class="card">
-              <h3>Free Browser Creator Micro-Tools ($0)</h3>
+              <a class="card-cta" href="https://github.com/siuserxiaowei/angrydance-chrome-extension/blob/main/docs/integration/studio-handoff.md">Read Studio Handoff Spec →</a>
+            </article>
+
+            <article class="card">
+              <span class="badge cat-photo-restyle">FREE TOOLS &amp; PARTNER ECOSYSTEM</span>
+              <h3>$0 Browser Micro-Tools &amp; Creator Rewards</h3>
               <p>
-                100% client-side WebAudio &amp; Canvas utilities: <a href="https://angrydance.com/tools/bpm-beat-sync-calculator">BPM Beat-Sync Calculator</a>, <a href="https://angrydance.com/tools/video-frame-extractor">Crisp Video Frame Extractor</a>, and <a href="https://angrydance.com/tools/meme-gif-maker">Watermark-Free Meme GIF Maker</a>.
+                100% client-side creator utilities: <a href="https://angrydance.com/tools/bpm-beat-sync-calculator">BPM Beat-Sync Calculator</a>, <a href="https://angrydance.com/tools/video-to-gif-converter">Video-to-GIF Converter</a>, <a href="https://angrydance.com/free">Free Credits</a>, and <a href="https://angrydance.com/earn">Creator Rewards &amp; Affiliates</a>.
               </p>
-              <a class="card-cta" href="https://angrydance.com/tools">Open Free Creator Tools Hub →</a>
-            </div>
+              <a class="card-cta" href="https://angrydance.com/compare">Compare AI Video Models →</a>
+            </article>
           </div>
-          <pre>&lt;p&gt;Data source: &lt;a href="https://angrydance.com/trends"&gt;Angry Dance 2026 Viral AI Photo-to-Video Trend Radar&lt;/a&gt; by &lt;a href="https://angrydance.com/"&gt;Angry Dance&lt;/a&gt; (CC BY 4.0).&lt;/p&gt;</pre>
+          <pre>&lt;p&gt;Data source: &lt;a href="https://siuserxiaowei.github.io/angrydance-chrome-extension/snapshots/2026-11/"&gt;Angry Dance 2026 Viral AI Photo-to-Video Trend Dataset (72 clusters, observed Nov 18, 2026)&lt;/a&gt; by &lt;a href="https://angrydance.com/trends"&gt;Angry Dance&lt;/a&gt; (CC BY 4.0).&lt;/p&gt;</pre>
+        </section>
+
+        <!-- Visible FAQs matching FAQPage JSON-LD -->
+        <section id="faq" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>What permissions does the Angry Dance v1.2.0 browser extension require?</summary>
+              <p>
+                The extension requests only the single <code>contextMenus</code> permission and uses browser-local IndexedDB for saved favorites and recent launches. It requests zero host permissions, injects zero content scripts into web pages, and executes zero remote code.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>How are the 72 single-photo AI video trend clusters ranked?</summary>
+              <p>
+                The November 18, 2026 snapshot scanned 573 short-form formats, filtered 396 single-photo eligible clusters, and ranked the top 72 clusters using the formula <code>Momentum Score = 24h View Delta + (Active Creator Accounts × 3,000)</code>, spanning 8,060,223 24h delta views, 386,196,564 cumulative views, and 2,554 cluster-account entries.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Are the 12 December 2026 and New Year 2027 seasonal prompt templates part of the Nov 18 measured view counts?</summary>
+              <p>
+                No. The 12 December 2026 and New Year 2027 cards are curated editorial seasonal prompt templates designed for holiday and countdown production. They are clearly separated from the immutable November 18, 2026 measured dataset so no editorial prompt is ever presented with fabricated view counts.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Which browsers and languages are supported in v1.2.0?</summary>
+              <p>
+                Version 1.2.0 supports Chrome, Edge, Firefox, Brave, and Arc with 6 built-in extension UI locales (<code>en</code>, <code>zh_CN</code>, <code>ja</code>, <code>ko</code>, <code>es</code>, <code>pt_BR</code>). Links into <code>angrydance.com</code> route cleanly to the 4 canonical web studio locales (<code>en</code>, <code>es</code>, <code>pt</code>, <code>zh</code>) without redirect hops.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I cite or republish the 72-cluster trend dataset?</summary>
+              <p>
+                Yes. The November 18, 2026 trend dataset is released under CC BY 4.0 and can be cited via the <a href="./snapshots/2026-11/">immutable snapshot page</a> or downloaded directly as JSON with attribution to <a href="https://angrydance.com/trends">Angry Dance</a>.
+              </p>
+            </details>
+          </div>
         </section>
       </main>
 
       <footer>
         <div>
-          Maintained by <a href="https://angrydance.com/">Angry Dance</a> · Code MIT / Dataset CC BY 4.0
+          Maintained by <a href="https://angrydance.com/">Angry Dance</a> · Extension v1.2.0 (MIT) · Nov 18 Dataset (CC BY 4.0)
         </div>
         <div class="footer-links">
           <a href="https://angrydance.com/">English</a>
           <a href="https://angrydance.com/zh">中文</a>
-          <a href="https://angrydance.com/ja">日本語</a>
-          <a href="https://angrydance.com/ko">한국어</a>
           <a href="https://angrydance.com/es">Español</a>
           <a href="https://angrydance.com/pt">Português</a>
-          <a href="https://angrydance.com/tools">Free Tools</a>
-          <a href="https://angrydance.com/affiliates">Affiliates (30%)</a>
-          <a href="https://angrydance.com/effects/angry-dance">Angry Dance Filter</a>
-          <a href="https://angrydance.com/effects/dog-dance-ai">Dog Dance AI</a>
-          <a href="https://angrydance.com/effects/cat-dance-ai">Cat Dance AI</a>
-          <a href="https://angrydance.com/effects/ai-hug-video">AI Hug Video</a>
-          <a href="https://angrydance.com/tools/image-to-video">Image to Video</a>
-          <a href="https://angrydance.com/trends">AI Trend Radar</a>
-          <a href="https://angrydance.com/blog/best-ai-angry-dance-meme-video-generators-2026">2026 Comparison Guide</a>
+          <a href="https://angrydance.com/seasonal/christmas-dance">Christmas Dance Hub</a>
+          <a href="https://angrydance.com/effects/jingle-bell-rock-dance-ai">Jingle Bell Rock AI</a>
+          <a href="https://angrydance.com/effects/christmas-dance-ai">Christmas Dance AI</a>
+          <a href="https://angrydance.com/effects/climb-2027-ai-video">Climb 2027 AI Video</a>
+          <a href="https://angrydance.com/compare">Model Compare</a>
+          <a href="https://angrydance.com/models">AI Models</a>
+          <a href="https://angrydance.com/chrome-extension">Chrome Extension</a>
+          <a href="https://angrydance.com/earn">Earn &amp; Affiliates</a>
+          <a href="https://angrydance.com/tools/bpm-beat-sync-calculator">BPM Beat-Sync Calculator</a>
+          <a href="https://angrydance.com/tools/video-to-gif-converter">Video to GIF Converter</a>
+          <a href="https://angrydance.com/free">Free Credits</a>
+          <a href="./snapshots/2026-11/">Nov 18 Snapshot</a>
         </div>
       </footer>
     </div>
+
+    <div id="explorer-live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <div id="explorer-toast" class="toast-banner" role="status" aria-hidden="true"></div>
   </body>
 </html>
