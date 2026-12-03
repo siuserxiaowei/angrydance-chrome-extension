@@ -8,22 +8,58 @@
     "description": "Short extension name (max 12 chars)."
   },
   "extDescription": {
-    "message": "Convierte fotos en videos virales de baile IA, mascotas bailando y abrazos IA en segundos. Lanzador rápido y menú contextual.",
+    "message": "Crea videos virales de baile IA, Navidad, mascotas y abrazos IA desde 1 foto. Menú contextual multiefecto, prompts y herramientas.",
     "description": "Store-compliant manifest summary in Spanish (<= 132 chars)."
   },
   "actionTitle": {
-    "message": "Angry Dance AI — Lanzador de Videos de Baile con IA",
+    "message": "Angry Dance AI — Estudio de Videos de Baile IA",
     "description": "Toolbar icon tooltip in Spanish."
   },
   "contextMenuTitle": {
-    "message": "Hacer bailar esta foto con Angry Dance AI",
-    "description": "Right-click context menu item shown on web images."
+    "message": "Animar con Angry Dance AI",
+    "description": "Parent right-click context menu item shown on web images."
+  },
+  "ctxAngryDance": {
+    "message": "Baile Furioso IA"
+  },
+  "ctxChristmasDance": {
+    "message": "Baile de Navidad IA"
+  },
+  "ctxJingleBellRock": {
+    "message": "Baile Jingle Bell Rock"
+  },
+  "ctxDogDance": {
+    "message": "Baile de Perros y Mascotas"
+  },
+  "ctxAiHug": {
+    "message": "Video de Abrazo con IA"
+  },
+  "ctxQuickStudio": {
+    "message": "Estudio Rápido"
+  },
+  "langAttr": {
+    "message": "es"
   },
   "headerBadge": {
-    "message": "LANZADOR DE VIDEO IA"
+    "message": "ESTUDIO VIDEO IA"
   },
   "headerSubtitle": {
-    "message": "Baile IA en un clic, mascotas y radar de tendencias"
+    "message": "Baile IA, plantillas festivas y herramientas $0"
+  },
+  "ariaLangSelect": {
+    "message": "Seleccionar idioma de la extensión"
+  },
+  "ariaMainTabs": {
+    "message": "Secciones del espacio de trabajo"
+  },
+  "tabStudio": {
+    "message": "Estudio"
+  },
+  "tabTrends": {
+    "message": "Tendencias"
+  },
+  "tabTools": {
+    "message": "Herramientas"
   },
   "heroTag": {
     "message": "ESTUDIO"
@@ -32,70 +68,121 @@
     "message": "Generador de Estudio"
   },
   "cardStudioDesc": {
-    "message": "Sube cualquier retrato o personaje y elige el baile"
+    "message": "Sube cualquier retrato o mascota y elige el baile"
   },
   "cardStudioCta": {
     "message": "Abrir Estudio"
   },
   "sectionEffects": {
-    "message": "EFECTOS POPULARES Y RADAR"
-  },
-  "cardDogTitle": {
-    "message": "Baile de Perros y Mascotas IA"
-  },
-  "cardDogDesc": {
-    "message": "Convierte fotos de perros y gatos en clips de baile"
-  },
-  "cardDogTag": {
-    "message": "TOP"
-  },
-  "cardHugTitle": {
-    "message": "Video de Abrazo con IA"
-  },
-  "cardHugDesc": {
-    "message": "Anima fotos individuales o en pareja en un abrazo"
-  },
-  "cardHugTag": {
-    "message": "CÁLIDO"
-  },
-  "cardImg2VidTitle": {
-    "message": "Imagen a Video"
-  },
-  "cardImg2VidDesc": {
-    "message": "Movimiento cinematográfico a partir de una sola foto"
-  },
-  "cardImg2VidTag": {
-    "message": "IA"
-  },
-  "cardTrendsTitle": {
-    "message": "Radar Diario de Tendencias IA"
-  },
-  "cardTrendsDesc": {
-    "message": "Tendencias en vivo de TikTok, Reels y Shorts"
-  },
-  "cardTrendsTag": {
-    "message": "VIVO"
+    "message": "EFECTOS DE TEMPORADA Y VIRALES"
   },
   "quickImageLabel": {
     "message": "LANZAR CON URL DE IMAGEN"
   },
+  "quickImageEffectLabel": {
+    "message": "Efecto"
+  },
+  "ariaEffectSelect": {
+    "message": "Elegir efecto IA para la URL de imagen"
+  },
   "quickImagePlaceholder": {
-    "message": "Pega la URL de la imagen (https://...)"
+    "message": "Pega URL pública de imagen (https://...)"
   },
   "quickImageBtn": {
     "message": "Animar"
   },
   "quickImageInvalid": {
-    "message": "Introduce una URL de imagen válida con http:// o https://."
+    "message": "Introduce una URL pública http:// o https:// (sin localhost, IP privada, data: ni credenciales)."
   },
   "tipRightClick": {
-    "message": "Consejo: Haz clic derecho en cualquier imagen → “Hacer bailar esta foto con Angry Dance AI”"
+    "message": "Consejo: Clic derecho en cualquier imagen → “Animar con Angry Dance AI” y elige entre 6 efectos."
+  },
+  "trendsSearchPlaceholder": {
+    "message": "Buscar Navidad, baile, mascota, broma, 2027..."
+  },
+  "ariaTrendsSearch": {
+    "message": "Buscar tendencias y prompts sin conexión"
+  },
+  "ariaClearSearch": {
+    "message": "Borrar búsqueda"
+  },
+  "ariaCategoryFilters": {
+    "message": "Filtrar plantillas por categoría"
+  },
+  "catAll": {
+    "message": "Todo"
+  },
+  "catSeasonal": {
+    "message": "Festivo"
+  },
+  "catDance": {
+    "message": "Baile"
+  },
+  "catPet": {
+    "message": "Mascota"
+  },
+  "catPrank": {
+    "message": "Broma"
+  },
+  "catSaved": {
+    "message": "Guardados"
+  },
+  "catRecent": {
+    "message": "Recientes"
+  },
+  "btnCopyPrompt": {
+    "message": "Copiar Prompt"
+  },
+  "btnLaunchStudio": {
+    "message": "Abrir Estudio"
+  },
+  "btnClearRecents": {
+    "message": "Borrar historial"
+  },
+  "ariaFavoriteAdd": {
+    "message": "Guardar plantilla en favoritos"
+  },
+  "ariaFavoriteRemove": {
+    "message": "Quitar plantilla de favoritos"
+  },
+  "toastCopied": {
+    "message": "¡Prompt de TikTok copiado!"
+  },
+  "toastRecentsCleared": {
+    "message": "Historial reciente borrado."
+  },
+  "copyFallbackHint": {
+    "message": "Portapapeles bloqueado — pulsa Ctrl/Cmd+C:"
+  },
+  "emptySearch": {
+    "message": "Sin coincidencias. Prueba buscar “Navidad”, “mascota” o “broma”."
+  },
+  "emptySaved": {
+    "message": "Aún no hay guardados. Toca la estrella en cualquier tarjeta para marcarla."
+  },
+  "emptyRecent": {
+    "message": "Aún no hay recientes. Abre un efecto desde el popup o clic derecho."
+  },
+  "incognitoNotice": {
+    "message": "Modo incógnito: el historial reciente está pausado por privacidad."
+  },
+  "sectionFreeTools": {
+    "message": "MICROHERRAMIENTAS GRATIS ($0) EN TU NAVEGADOR"
+  },
+  "sectionGrowth": {
+    "message": "CRÉDITOS Y DOCUMENTACIÓN"
+  },
+  "toolsOpenCta": {
+    "message": "Abrir"
   },
   "footerHome": {
     "message": "AngryDance.com"
   },
   "footerEffects": {
     "message": "Efectos"
+  },
+  "footerTrends": {
+    "message": "Tendencias"
   },
   "footerTools": {
     "message": "Herramientas"

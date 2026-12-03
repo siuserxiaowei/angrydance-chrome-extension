@@ -8,22 +8,58 @@
     "description": "Short extension name (max 12 chars)."
   },
   "extDescription": {
-    "message": "사진 한 장으로 바이럴 AI 댄스, 강아지·고양이 춤, AI 포옹 영상을 몇 초 만에 제작하세요. 우클릭 실행 및 트렌드 레이더 지원.",
+    "message": "사진 한 장으로 AI 댄스, 크리스마스 댄스, 반려동물 춤, AI 포옹 영상을 제작하세요. 우클릭 이펙트 메뉴, 프롬프트 & 무료 도구 지원.",
     "description": "Store-compliant manifest summary in Korean (<= 132 chars)."
   },
   "actionTitle": {
-    "message": "Angry Dance AI — 사진 댄스 비디오 빠른 실행기",
+    "message": "Angry Dance AI — 사진 댄스 비디오 스튜디오",
     "description": "Toolbar icon tooltip in Korean."
   },
   "contextMenuTitle": {
-    "message": "Angry Dance AI로 이 사진을 춤추게 만들기",
-    "description": "Right-click context menu item shown on web images."
+    "message": "Angry Dance AI로 애니메이션 만들기",
+    "description": "Parent right-click context menu item shown on web images."
+  },
+  "ctxAngryDance": {
+    "message": "앵그리 댄스 AI"
+  },
+  "ctxChristmasDance": {
+    "message": "AI 크리스마스 댄스"
+  },
+  "ctxJingleBellRock": {
+    "message": "징글벨 록 댄스 AI"
+  },
+  "ctxDogDance": {
+    "message": "강아지 & 반려동물 춤 AI"
+  },
+  "ctxAiHug": {
+    "message": "AI 포옹 비디오"
+  },
+  "ctxQuickStudio": {
+    "message": "빠른 스튜디오"
+  },
+  "langAttr": {
+    "message": "ko"
   },
   "headerBadge": {
-    "message": "AI 비디오 런처"
+    "message": "AI 비디오 스튜디오"
   },
   "headerSubtitle": {
-    "message": "원클릭 AI 댄스, 반려동물 모션 & 실시간 트렌드"
+    "message": "원클릭 AI 댄스, 시즌 템플릿 & $0 무료 도구"
+  },
+  "ariaLangSelect": {
+    "message": "확장 프로그램 인터페이스 언어 선택"
+  },
+  "ariaMainTabs": {
+    "message": "작업 영역 탭"
+  },
+  "tabStudio": {
+    "message": "스튜디오"
+  },
+  "tabTrends": {
+    "message": "트렌드 & 프롬프트"
+  },
+  "tabTools": {
+    "message": "무료 도구"
   },
   "heroTag": {
     "message": "스튜디오"
@@ -32,73 +68,124 @@
     "message": "스튜디오 생성기"
   },
   "cardStudioDesc": {
-    "message": "인물·캐릭터 사진 업로드 후 원하는 댄스 모션 선택"
+    "message": "인물·반려동물 사진 업로드 후 원하는 모션 선택"
   },
   "cardStudioCta": {
     "message": "스튜디오 열기"
   },
   "sectionEffects": {
-    "message": "인기 이펙트 & 트렌드 레이더"
-  },
-  "cardDogTitle": {
-    "message": "강아지 & 반려동물 춤 AI"
-  },
-  "cardDogDesc": {
-    "message": "강아지·고양이 사진을 귀여운 댄스 숏폼으로 변환"
-  },
-  "cardDogTag": {
-    "message": "인기"
-  },
-  "cardHugTitle": {
-    "message": "AI 포옹 비디오"
-  },
-  "cardHugDesc": {
-    "message": "사진 속 인물을 따뜻한 포옹 영상으로 자연스럽게 연결"
-  },
-  "cardHugTag": {
-    "message": "감동"
-  },
-  "cardImg2VidTitle": {
-    "message": "이미지 투 비디오"
-  },
-  "cardImg2VidDesc": {
-    "message": "사진 한 장으로 시네마틱 카메라 무빙과 모션 생성"
-  },
-  "cardImg2VidTag": {
-    "message": "도구"
-  },
-  "cardTrendsTitle": {
-    "message": "실시간 바이럴 AI 트렌드 레이더"
-  },
-  "cardTrendsDesc": {
-    "message": "틱톡, 릴스, 쇼츠 급상승 AI 영상 포맷 추적"
-  },
-  "cardTrendsTag": {
-    "message": "LIVE"
+    "message": "시즌 & 바이럴 이펙트"
   },
   "quickImageLabel": {
     "message": "이미지 URL 빠른 실행"
   },
+  "quickImageEffectLabel": {
+    "message": "이펙트"
+  },
+  "ariaEffectSelect": {
+    "message": "이미지 URL에 적용할 AI 이펙트 선택"
+  },
   "quickImagePlaceholder": {
-    "message": "이미지 URL(https://...) 붙여넣기"
+    "message": "공개 이미지 URL(https://...) 붙여넣기"
   },
   "quickImageBtn": {
     "message": "생성"
   },
   "quickImageInvalid": {
-    "message": "유효한 http:// 또는 https:// 이미지 URL을 입력해 주세요."
+    "message": "공개된 http:// 또는 https:// 이미지 URL을 입력해 주세요(로컬·사설 IP·인증 정보 불가)."
   },
   "tipRightClick": {
-    "message": "팁: 웹 이미지 우클릭 → ‘Angry Dance AI로 이 사진을 춤추게 만들기’ 선택"
+    "message": "팁: 웹 이미지 우클릭 → ‘Angry Dance AI로 애니메이션 만들기’에서 6가지 효과 바로 선택."
+  },
+  "trendsSearchPlaceholder": {
+    "message": "크리스마스, 댄스, 반려동물, 장난, 2027 검색..."
+  },
+  "ariaTrendsSearch": {
+    "message": "오프라인 트렌드 및 틱톡 프롬프트 검색"
+  },
+  "ariaClearSearch": {
+    "message": "검색어 지우기"
+  },
+  "ariaCategoryFilters": {
+    "message": "카테고리별 템플릿 필터"
+  },
+  "catAll": {
+    "message": "전체"
+  },
+  "catSeasonal": {
+    "message": "시즌"
+  },
+  "catDance": {
+    "message": "댄스"
+  },
+  "catPet": {
+    "message": "반려동물"
+  },
+  "catPrank": {
+    "message": "장난"
+  },
+  "catSaved": {
+    "message": "저장됨"
+  },
+  "catRecent": {
+    "message": "최근"
+  },
+  "btnCopyPrompt": {
+    "message": "프롬프트 복사"
+  },
+  "btnLaunchStudio": {
+    "message": "스튜디오 실행"
+  },
+  "btnClearRecents": {
+    "message": "기록 지우기"
+  },
+  "ariaFavoriteAdd": {
+    "message": "즐겨찾기에 저장"
+  },
+  "ariaFavoriteRemove": {
+    "message": "즐겨찾기에서 제거"
+  },
+  "toastCopied": {
+    "message": "틱톡 프롬프트가 복사되었습니다!"
+  },
+  "toastRecentsCleared": {
+    "message": "최근 실행 기록을 지웠습니다."
+  },
+  "copyFallbackHint": {
+    "message": "클립보드 제한됨 — Ctrl/Cmd+C로 복사:"
+  },
+  "emptySearch": {
+    "message": "일치하는 템플릿이 없습니다. ‘크리스마스’, ‘강아지’, ‘장난’을 검색해 보세요."
+  },
+  "emptySaved": {
+    "message": "저장된 템플릿이 없습니다. 카드의 별표를 눌러 북마크하세요."
+  },
+  "emptyRecent": {
+    "message": "최근 실행 기록이 없습니다. 팝업이나 우클릭 메뉴로 효과를 실행해 보세요."
+  },
+  "incognitoNotice": {
+    "message": "시크릿 모드에서는 최근 기록이 저장되지 않습니다."
+  },
+  "sectionFreeTools": {
+    "message": "$0 브라우저 무료 크리에이터 도구"
+  },
+  "sectionGrowth": {
+    "message": "무료 크레딧 & 문서"
+  },
+  "toolsOpenCta": {
+    "message": "열기"
   },
   "footerHome": {
     "message": "공식 사이트"
   },
   "footerEffects": {
-    "message": "전체 효과"
+    "message": "효과"
+  },
+  "footerTrends": {
+    "message": "트렌드"
   },
   "footerTools": {
-    "message": "무료 도구"
+    "message": "도구"
   },
   "footerInvite": {
     "message": "무료 크레딧"

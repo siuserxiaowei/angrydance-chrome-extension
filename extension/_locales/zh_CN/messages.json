@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "Angry Dance AI - AI 跳舞与拥抱视频生成器",
+    "message": "Angry Dance AI - AI 跳舞与圣诞视频生成器",
     "description": "Extension name in Simplified Chinese (max 45 chars)."
   },
   "extShortName": {
@@ -8,22 +8,58 @@
     "description": "Short extension name (max 12 chars)."
   },
   "extDescription": {
-    "message": "一键将照片变成爆款 AI 跳舞、狗狗宠物跳舞与 AI 拥抱视频。内置网页图片右键快捷生成与每日 AI 热门趋势雷达。",
+    "message": "一键将照片变成爆款 AI 跳舞、圣诞热舞、宠物跳舞与 AI 拥抱视频。支持右键多特效直达、离线提示词库与免费创作工具。",
     "description": "Store-compliant manifest summary in Simplified Chinese (<= 132 chars)."
   },
   "actionTitle": {
-    "message": "Angry Dance AI — 照片转跳舞视频快捷启动器",
+    "message": "Angry Dance AI — 照片转跳舞视频快捷工作台",
     "description": "Toolbar icon tooltip in Simplified Chinese."
   },
   "contextMenuTitle": {
-    "message": "使用 Angry Dance AI 让这张照片跳起来",
-    "description": "Right-click context menu item shown on web images."
+    "message": "用 Angry Dance AI 驱动这张图",
+    "description": "Parent right-click context menu item shown on web images."
+  },
+  "ctxAngryDance": {
+    "message": "招牌愤怒之舞 AI"
+  },
+  "ctxChristmasDance": {
+    "message": "AI 圣诞热舞"
+  },
+  "ctxJingleBellRock": {
+    "message": "Jingle Bell Rock 圣诞舞"
+  },
+  "ctxDogDance": {
+    "message": "狗狗与萌宠跳舞 AI"
+  },
+  "ctxAiHug": {
+    "message": "AI 温暖拥抱视频"
+  },
+  "ctxQuickStudio": {
+    "message": "快速打开 Studio 工作台"
+  },
+  "langAttr": {
+    "message": "zh-CN"
   },
   "headerBadge": {
     "message": "AI 视频工作台"
   },
   "headerSubtitle": {
-    "message": "一键启动 AI 跳舞、萌宠动效与每日热梗雷达"
+    "message": "一键启动 AI 跳舞、圣诞跨年模板与免费工具"
+  },
+  "ariaLangSelect": {
+    "message": "选择扩展界面语言"
+  },
+  "ariaMainTabs": {
+    "message": "工作区标签页"
+  },
+  "tabStudio": {
+    "message": "创作台"
+  },
+  "tabTrends": {
+    "message": "趋势与提示词"
+  },
+  "tabTools": {
+    "message": "免费工具"
   },
   "heroTag": {
     "message": "创作台"
@@ -32,64 +68,112 @@
     "message": "Studio 创作工作台"
   },
   "cardStudioDesc": {
-    "message": "上传人像或角色照片，自由定制舞蹈动作与镜头表现"
+    "message": "上传人像或萌宠照片，自由选择热门舞蹈动作"
   },
   "cardStudioCta": {
     "message": "打开工作台"
   },
   "sectionEffects": {
-    "message": "热门特效与趋势雷达"
-  },
-  "cardDogTitle": {
-    "message": "狗狗与宠物跳舞 AI"
-  },
-  "cardDogDesc": {
-    "message": "让猫狗萌宠照片秒变魔性卡点跳舞短视频"
-  },
-  "cardDogTag": {
-    "message": "爆款"
-  },
-  "cardHugTitle": {
-    "message": "AI 温暖拥抱视频"
-  },
-  "cardHugDesc": {
-    "message": "将单人或双人照片自然驱动为温情拥抱短片"
-  },
-  "cardHugTag": {
-    "message": "温情"
-  },
-  "cardImg2VidTitle": {
-    "message": "图生视频工具"
-  },
-  "cardImg2VidDesc": {
-    "message": "单张静态图片一键生成电影级运镜与自然动态"
-  },
-  "cardImg2VidTag": {
-    "message": "工具"
-  },
-  "cardTrendsTitle": {
-    "message": "每日爆款 AI 热梗雷达"
-  },
-  "cardTrendsDesc": {
-    "message": "每日追踪 TikTok、Reels 与 Shorts 飙升 AI 视频玩法"
-  },
-  "cardTrendsTag": {
-    "message": "实时"
+    "message": "节日热梗与爆款特效"
   },
   "quickImageLabel": {
-    "message": "图片链接直达生成"
+    "message": "图片链接指定特效直达"
+  },
+  "quickImageEffectLabel": {
+    "message": "特效"
+  },
+  "ariaEffectSelect": {
+    "message": "选择图片链接要使用的 AI 特效"
   },
   "quickImagePlaceholder": {
-    "message": "粘贴网页图片链接 (https://...) 直达创作台"
+    "message": "粘贴公开图片链接 (https://...)"
   },
   "quickImageBtn": {
     "message": "去生成"
   },
   "quickImageInvalid": {
-    "message": "请输入有效的 http:// 或 https:// 图片链接。"
+    "message": "请输入公开的 http:// 或 https:// 图片链接（不支持本地/内网地址、data: 或含账号密码链接）。"
   },
   "tipRightClick": {
-    "message": "提示：在任意网页图片上右键 → 选择「使用 Angry Dance AI 让这张照片跳起来」"
+    "message": "提示：右键任意网页图片 →「用 Angry Dance AI 驱动这张图」即可直选 6 大特效。"
+  },
+  "trendsSearchPlaceholder": {
+    "message": "搜索圣诞、跳舞、萌宠、整蛊、2027..."
+  },
+  "ariaTrendsSearch": {
+    "message": "搜索离线热梗与 TikTok 提示词"
+  },
+  "ariaClearSearch": {
+    "message": "清空搜索词"
+  },
+  "ariaCategoryFilters": {
+    "message": "按分类筛选模板"
+  },
+  "catAll": {
+    "message": "全部"
+  },
+  "catSeasonal": {
+    "message": "节日季"
+  },
+  "catDance": {
+    "message": "跳舞"
+  },
+  "catPet": {
+    "message": "萌宠"
+  },
+  "catPrank": {
+    "message": "整蛊"
+  },
+  "catSaved": {
+    "message": "已收藏"
+  },
+  "catRecent": {
+    "message": "最近使用"
+  },
+  "btnCopyPrompt": {
+    "message": "复制提示词"
+  },
+  "btnLaunchStudio": {
+    "message": "进工作台"
+  },
+  "btnClearRecents": {
+    "message": "清空记录"
+  },
+  "ariaFavoriteAdd": {
+    "message": "收藏该模板"
+  },
+  "ariaFavoriteRemove": {
+    "message": "取消收藏该模板"
+  },
+  "toastCopied": {
+    "message": "已复制 TikTok 提示词！"
+  },
+  "toastRecentsCleared": {
+    "message": "已清空最近使用记录。"
+  },
+  "copyFallbackHint": {
+    "message": "剪贴板受限，请按 Ctrl/Cmd+C 复制："
+  },
+  "emptySearch": {
+    "message": "未找到匹配模板，试试搜索“圣诞”、“萌宠”或“整蛊”。"
+  },
+  "emptySaved": {
+    "message": "还没有收藏模板，点击任意卡片星标即可随时收藏。"
+  },
+  "emptyRecent": {
+    "message": "暂无最近使用记录，从弹窗或网页右键启动特效后会自动展示。"
+  },
+  "incognitoNotice": {
+    "message": "无痕模式下已自动暂停记录最近使用历史。"
+  },
+  "sectionFreeTools": {
+    "message": "$0 浏览器本地免费创作工具"
+  },
+  "sectionGrowth": {
+    "message": "免费积分与扩展文档"
+  },
+  "toolsOpenCta": {
+    "message": "打开"
   },
   "footerHome": {
     "message": "官方网站"
@@ -97,11 +181,14 @@
   "footerEffects": {
     "message": "全部特效"
   },
+  "footerTrends": {
+    "message": "趋势雷达"
+  },
   "footerTools": {
     "message": "免费工具"
   },
   "footerInvite": {
-    "message": "邀请得积分"
+    "message": "免费积分"
   },
   "footerPrivacy": {
     "message": "隐私政策"

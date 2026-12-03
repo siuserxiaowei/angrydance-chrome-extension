@@ -1,0 +1,937 @@
+{
+  "version": "1.2.0",
+  "updatedAt": "2026-12-03",
+  "helperEffects": [
+    "angry-dance",
+    "christmas-dance-ai",
+    "jingle-bell-rock-dance-ai",
+    "dog-dance-ai",
+    "ai-hug-video",
+    "studio"
+  ],
+  "templates": [
+    {
+      "id": "christmas-dance-ai",
+      "effectId": "christmas-dance-ai",
+      "path": "/effects/christmas-dance-ai",
+      "categories": [
+        "seasonal",
+        "dance"
+      ],
+      "featured": true,
+      "swatch": "rose",
+      "icon": "sparkle",
+      "badge": "XMAS",
+      "hashtag": "#christmasdance",
+      "keywords": [
+        "christmas",
+        "xmas",
+        "holiday",
+        "santa",
+        "december",
+        "snow",
+        "sweater",
+        "圣诞",
+        "クリスマス",
+        "크리스마스",
+        "navidad",
+        "natal"
+      ],
+      "prompt": "Joyful Christmas dance in a cozy holiday knit sweater beside glowing tree lights, crisp beat-synced choreography, warm cinematic bokeh, vertical 9:16",
+      "title": {
+        "en": "AI Christmas Dance",
+        "zh_CN": "AI 圣诞热舞",
+        "ja": "AI クリスマスダンス",
+        "ko": "AI 크리스마스 댄스",
+        "es": "Baile de Navidad IA",
+        "pt_BR": "Dança de Natal IA"
+      },
+      "desc": {
+        "en": "Turn any photo into a festive holiday dance clip",
+        "zh_CN": "单张照片秒变节日氛围圣诞卡点热舞短视频",
+        "ja": "1枚の写真から華やかなクリスマスダンス動画を生成",
+        "ko": "사진 한 장으로 연말 분위기 크리스마스 댄스 영상 제작",
+        "es": "Convierte cualquier foto en un baile navideño festivo",
+        "pt_BR": "Transforme qualquer foto em uma dança natalina viral"
+      }
+    },
+    {
+      "id": "jingle-bell-rock-dance-ai",
+      "effectId": "jingle-bell-rock-dance-ai",
+      "path": "/effects/jingle-bell-rock-dance-ai",
+      "categories": [
+        "seasonal",
+        "dance"
+      ],
+      "featured": true,
+      "swatch": "butter",
+      "icon": "music",
+      "badge": "HOT",
+      "hashtag": "#jinglebellrock",
+      "keywords": [
+        "jingle",
+        "bell",
+        "rock",
+        "christmas",
+        "holiday",
+        "retro",
+        "party",
+        "铃儿响叮当",
+        "ジングルベル",
+        "징글벨",
+        "villancico",
+        "natal"
+      ],
+      "prompt": "Energetic Jingle Bell Rock dance routine with rhythmic clap and step moves, sparkling holiday stage lights, joyful expression, smooth 9:16 TikTok edit",
+      "title": {
+        "en": "Jingle Bell Rock Dance",
+        "zh_CN": "Jingle Bell Rock 圣诞舞",
+        "ja": "ジングルベルロックダンス",
+        "ko": "징글벨 록 댄스 AI",
+        "es": "Baile Jingle Bell Rock",
+        "pt_BR": "Dança Jingle Bell Rock"
+      },
+      "desc": {
+        "en": "Classic holiday hit choreography synced to every beat",
+        "zh_CN": "经典圣诞金曲卡点编舞，秒出派对爆款短片",
+        "ja": "定番ホリデーソングに合わせたノリノリ振付ダンス",
+        "ko": "클래식 크리스마스 히트곡 비트에 맞춘 경쾌한 댄스",
+        "es": "Coreografía festiva clásica sincronizada al ritmo",
+        "pt_BR": "Coreografia clássica de Natal sincronizada na batida"
+      }
+    },
+    {
+      "id": "angry-dance",
+      "effectId": "angry-dance",
+      "path": "/effects/angry-dance",
+      "categories": [
+        "dance"
+      ],
+      "featured": true,
+      "swatch": "butter",
+      "icon": "bolt",
+      "badge": "VIRAL",
+      "hashtag": "#angrydance",
+      "keywords": [
+        "angry",
+        "dance",
+        "stomp",
+        "meme",
+        "viral",
+        "tiktok",
+        "愤怒之舞",
+        "アングリーダンス",
+        "앵그리댄스",
+        "baile",
+        "dança"
+      ],
+      "prompt": "High-energy Angry Dance stomp routine with bold expressive facial attitude, snappy beat-drop shoulder bounce, punchy handheld camera feel, vertical 9:16",
+      "title": {
+        "en": "Angry Dance AI",
+        "zh_CN": "招牌愤怒之舞 AI",
+        "ja": "アングリーダンス AI",
+        "ko": "앵그리 댄스 AI",
+        "es": "Baile Furioso IA",
+        "pt_BR": "Dança Furiosa IA"
+      },
+      "desc": {
+        "en": "Signature stomp & beat-drop dance from one portrait",
+        "zh_CN": "上传单人照片一键生成魔性反差感招牌愤怒之舞",
+        "ja": "1枚の人物写真から迫力満点の定番ダンスを生成",
+        "ko": "인물 사진 한 장으로 강렬한 시그니처 스톰프 댄스 생성",
+        "es": "El baile viral de pisadas y ritmo a partir de 1 foto",
+        "pt_BR": "A dança viral de batida forte a partir de 1 foto"
+      }
+    },
+    {
+      "id": "dog-dance-ai",
+      "effectId": "dog-dance-ai",
+      "path": "/effects/dog-dance-ai",
+      "categories": [
+        "pet",
+        "dance"
+      ],
+      "featured": true,
+      "swatch": "sage",
+      "icon": "paw",
+      "badge": "PET",
+      "hashtag": "#dogdance",
+      "keywords": [
+        "dog",
+        "puppy",
+        "pet",
+        "cat",
+        "animal",
+        "cute",
+        "dance",
+        "狗狗",
+        "萌宠",
+        "犬",
+        "ペット",
+        "강아지",
+        "반려동물",
+        "perro",
+        "cachorro"
+      ],
+      "prompt": "Adorable dog standing on hind legs grooving happily on the beat in a sunlit living room, floppy ears bouncing naturally, crisp fur texture, vertical 9:16",
+      "title": {
+        "en": "Dog & Pet Dance AI",
+        "zh_CN": "狗狗与萌宠跳舞 AI",
+        "ja": "犬＆ペットダンス AI",
+        "ko": "강아지 & 반려동물 춤 AI",
+        "es": "Baile de Perros y Mascotas",
+        "pt_BR": "Dança de Cachorro e Pet"
+      },
+      "desc": {
+        "en": "Turn sitting dog or cat photos into viral dance clips",
+        "zh_CN": "让猫狗萌宠照片秒变双脚站立卡点跳舞短视频",
+        "ja": "愛犬・愛猫の写真をかわいいダンス動画に変換",
+        "ko": "강아지·고양이 사진을 귀여운 댄스 숏폼으로 변환",
+        "es": "Convierte fotos de perros y gatos en bailes virales",
+        "pt_BR": "Transforme fotos de cães e gatos em vídeos dançando"
+      }
+    },
+    {
+      "id": "ai-hug-video",
+      "effectId": "ai-hug-video",
+      "path": "/effects/ai-hug-video",
+      "categories": [
+        "seasonal"
+      ],
+      "featured": true,
+      "swatch": "rose",
+      "icon": "heart",
+      "badge": "WARM",
+      "hashtag": "#aihug",
+      "keywords": [
+        "hug",
+        "embrace",
+        "family",
+        "couple",
+        "memory",
+        "warm",
+        "holiday",
+        "拥抱",
+        "亲情",
+        "ハグ",
+        "포옹",
+        "abrazo",
+        "abraço"
+      ],
+      "prompt": "Two people gently turning toward each other into a warm heartfelt embrace, soft golden hour lighting, natural smiling expressions, smooth cinematic motion",
+      "title": {
+        "en": "AI Hug Video",
+        "zh_CN": "AI 温暖拥抱视频",
+        "ja": "AI ハグ動画",
+        "ko": "AI 포옹 비디오",
+        "es": "Video de Abrazo con IA",
+        "pt_BR": "Vídeo de Abraço com IA"
+      },
+      "desc": {
+        "en": "Animate family or duo photos into a heartfelt embrace",
+        "zh_CN": "将单人或双人合照自然驱动为温情拥抱纪念短片",
+        "ja": "家族やカップルの写真を温かいハグ動画に変換",
+        "ko": "가족·커플 사진을 따뜻한 포옹 영상으로 자연스럽게 연결",
+        "es": "Anima fotos de familia o pareja en un cálido abrazo",
+        "pt_BR": "Anime fotos de família ou casal em um abraço afetuoso"
+      }
+    },
+    {
+      "id": "gta-5-goodbye-ai",
+      "effectId": "gta-5-goodbye-ai",
+      "path": "/effects/gta-5-goodbye-ai",
+      "categories": [
+        "seasonal",
+        "prank"
+      ],
+      "featured": true,
+      "swatch": "sky",
+      "icon": "film",
+      "badge": "2027",
+      "hashtag": "#goodbye2026",
+      "keywords": [
+        "goodbye",
+        "2026",
+        "2027",
+        "new year",
+        "gta",
+        "walk away",
+        "recap",
+        "跨年",
+        "再见2026",
+        "新年",
+        "새해",
+        "añonuevo",
+        "anonovo"
+      ],
+      "prompt": "Dramatic cinematic Goodbye 2026 Welcome 2027 walk-away transition in open-world sunset lighting, cool slow-motion turn with fireworks glowing on the horizon",
+      "title": {
+        "en": "Goodbye 2026 / 2027",
+        "zh_CN": "再见 2026 / 迎接 2027",
+        "ja": "2026さよなら / 2027動画",
+        "ko": "굿바이 2026 / 2027 AI",
+        "es": "Adiós 2026 / Hola 2027",
+        "pt_BR": "Adeus 2026 / Olá 2027"
+      },
+      "desc": {
+        "en": "Cinematic year-end walk-away & 2027 hype transition",
+        "zh_CN": "跨年必拍电影感挥手告别 2026、霸气迈入 2027 转场",
+        "ja": "年末の振り返りに最適な2026→2027シネマティック演出",
+        "ko": "연말 결산용 굿바이 2026 & 2027 시네마틱 전환 영상",
+        "es": "Transición cinematográfica de despedida 2026 a 2027",
+        "pt_BR": "Transição cinematográfica de despedida 2026 para 2027"
+      }
+    },
+    {
+      "id": "christmas-pet-ai",
+      "effectId": "christmas-pet-ai",
+      "path": "/effects/christmas-pet-ai",
+      "categories": [
+        "seasonal",
+        "pet"
+      ],
+      "featured": false,
+      "swatch": "sage",
+      "icon": "paw",
+      "badge": "XMAS",
+      "hashtag": "#christmaspet",
+      "keywords": [
+        "christmas",
+        "pet",
+        "dog",
+        "cat",
+        "lights",
+        "antlers",
+        "santa",
+        "圣诞宠物",
+        "クリスマス",
+        "크리스마스",
+        "mascota",
+        "natal"
+      ],
+      "prompt": "Playful pet tangled in glowing warm fairy lights beside wrapped Christmas gifts, gentle head tilt and tail wag, soft falling snow outside the window, 9:16",
+      "title": {
+        "en": "Christmas Pet & Fairy Lights",
+        "zh_CN": "圣诞萌宠缠彩灯短片",
+        "ja": "クリスマスペット＆イルミ",
+        "ko": "크리스마스 반려동물 전구",
+        "es": "Mascota Navideña con Luces",
+        "pt_BR": "Pet de Natal com Pisca-Pisca"
+      },
+      "desc": {
+        "en": "Cozy holiday pet clip with glowing string lights & snow",
+        "zh_CN": "猫狗缠圣诞彩灯与飘雪氛围的节日萌宠贺卡视频",
+        "ja": "電飾と雪に包まれた愛犬・愛猫のホリデー動画",
+        "ko": "반짝이는 트리 전구와 눈 내리는 연말 반려동물 숏폼",
+        "es": "Video festivo de tu mascota rodeada de luces navideñas",
+        "pt_BR": "Clipe natalino do seu pet cercado por luzes de Natal"
+      }
+    },
+    {
+      "id": "cat-dance-ai",
+      "effectId": "cat-dance-ai",
+      "path": "/effects/cat-dance-ai",
+      "categories": [
+        "pet",
+        "dance"
+      ],
+      "featured": false,
+      "swatch": "butter",
+      "icon": "paw",
+      "badge": "PET",
+      "hashtag": "#catdance",
+      "keywords": [
+        "cat",
+        "kitten",
+        "kitty",
+        "pet",
+        "dance",
+        "meow",
+        "猫咪",
+        "猫",
+        "고양이",
+        "gato"
+      ],
+      "prompt": "Fluffy cat upright doing playful paw-sway dance moves on a cozy rug, rhythmic shoulder bounce synced to upbeat pop tempo, crisp whiskers and eyes, 9:16",
+      "title": {
+        "en": "Cat Dance AI",
+        "zh_CN": "猫咪跳舞 AI 特效",
+        "ja": "猫ダンス AI",
+        "ko": "고양이 댄스 AI",
+        "es": "Baile de Gatos IA",
+        "pt_BR": "Dança de Gatos IA"
+      },
+      "desc": {
+        "en": "Animate any cat portrait into a rhythmic paw-sway dance",
+        "zh_CN": "让高冷主子秒变节奏感拉满的魔性摇摆跳舞猫咪",
+        "ja": "愛猫の写真をリズムに乗ったダンスクリップに変換",
+        "ko": "고양이 사진을 리듬감 넘치는 댄스 클립으로 변환",
+        "es": "Anima fotos de gatos con pasos divertidos al compás",
+        "pt_BR": "Anime fotos de gatos em passos ritmados super fofos"
+      }
+    },
+    {
+      "id": "stadium-kiss-cam-prank-ai",
+      "effectId": "stadium-kiss-cam-prank-ai",
+      "path": "/effects/stadium-kiss-cam-prank-ai",
+      "categories": [
+        "prank"
+      ],
+      "featured": false,
+      "swatch": "rose",
+      "icon": "bolt",
+      "badge": "PRANK",
+      "hashtag": "#kisscam",
+      "keywords": [
+        "kiss",
+        "cam",
+        "stadium",
+        "prank",
+        "arena",
+        "jumbotron",
+        "comedy",
+        "整蛊",
+        "球场",
+        "ドッキリ",
+        "장난",
+        "broma",
+        "pegadinha"
+      ],
+      "prompt": "Arena jumbotron Kiss Cam broadcast frame zooms in on surprised subject in cheering stadium crowd, playful shy reaction, authentic sports broadcast overlay",
+      "title": {
+        "en": "Stadium Kiss Cam Prank",
+        "zh_CN": "球场大屏 Kiss Cam 整蛊",
+        "ja": "スタジアムキスカムドッキリ",
+        "ko": "스타디움 키스캠 장난 AI",
+        "es": "Broma Kiss Cam de Estadio",
+        "pt_BR": "Pegadinha Kiss Cam no Estádio"
+      },
+      "desc": {
+        "en": "Put any portrait onto a cheering arena jumbotron cam",
+        "zh_CN": "把照片人物放进万人欢呼的体育场大屏互动镜头",
+        "ja": "写真を満員スタジアムの大型ビジョン演出に合成",
+        "ko": "인물 사진을 경기장 전광판 키스캠 장면에 자연스럽게 연출",
+        "es": "Coloca cualquier foto en la pantalla gigante de un estadio",
+        "pt_BR": "Coloque qualquer foto no telão de um estádio lotado"
+      }
+    },
+    {
+      "id": "infinity-pool-prank-ai",
+      "effectId": "infinity-pool-prank-ai",
+      "path": "/effects/infinity-pool-prank-ai",
+      "categories": [
+        "prank"
+      ],
+      "featured": false,
+      "swatch": "sky",
+      "icon": "bolt",
+      "badge": "PRANK",
+      "hashtag": "#infinitypool",
+      "keywords": [
+        "pool",
+        "prank",
+        "vacation",
+        "luxury",
+        "comedy",
+        "meme",
+        "泳池",
+        "整蛊",
+        "プール",
+        "수영장",
+        "piscina"
+      ],
+      "prompt": "Luxury rooftop infinity pool prank reveal starting with dramatic skyline shimmer before a comedic splash twist, bright sunny resort lighting, vertical 9:16",
+      "title": {
+        "en": "Infinity Pool Prank AI",
+        "zh_CN": "无边泳池反转整蛊",
+        "ja": "インフィニティプールドッキリ",
+        "ko": "인피니티 풀 장난 AI",
+        "es": "Broma Piscina Infinita IA",
+        "pt_BR": "Pegadinha Piscina Infinita"
+      },
+      "desc": {
+        "en": "Resort skyline reveal with a viral comedic prank twist",
+        "zh_CN": "假装高空无边泳池度假的喜剧反转搞笑短视频",
+        "ja": "リゾート風からのコミカルなオチがウケるドッキリ動画",
+        "ko": "럭셔리 루프탑 수영장 반전 코미디 숏폼 생성",
+        "es": "Escena de piscina de lujo con un giro cómico viral",
+        "pt_BR": "Cena de piscina luxuosa com virada cômica viral"
+      }
+    },
+    {
+      "id": "fake-tattoo-prank-ai",
+      "effectId": "fake-tattoo-prank-ai",
+      "path": "/effects/fake-tattoo-prank-ai",
+      "categories": [
+        "prank"
+      ],
+      "featured": false,
+      "swatch": "butter",
+      "icon": "bolt",
+      "badge": "PRANK",
+      "hashtag": "#faketattoo",
+      "keywords": [
+        "tattoo",
+        "prank",
+        "ink",
+        "reaction",
+        "friends",
+        "纹身",
+        "整蛊",
+        "タトゥー",
+        "타투",
+        "tatuaje",
+        "tatuagem"
+      ],
+      "prompt": "Realistic temporary tattoo reveal as subject casually turns to camera with confident grin, natural daylight skin texture, authentic handheld selfie video feel",
+      "title": {
+        "en": "Fake Tattoo Prank AI",
+        "zh_CN": "逼真纹身整蛊特效",
+        "ja": "フェイクタトゥードッキリ",
+        "ko": "가짜 타투 장난 AI",
+        "es": "Broma de Tatuaje Falso IA",
+        "pt_BR": "Pegadinha de Tatuagem Falsa"
+      },
+      "desc": {
+        "en": "Lifelike ink reveal clip to surprise friends & family",
+        "zh_CN": "自然肤质融合的搞笑纹身展示片段，朋友看了都信",
+        "ja": "リアルなタトゥー演出で友達を驚かせるショート動画",
+        "ko": "친구들을 깜짝 놀라게 하는 자연스러운 타투 연출 클립",
+        "es": "Sorprende a amigos con un tatuaje ultrarrealista en video",
+        "pt_BR": "Surpreenda amigos com uma tatuagem realista em vídeo"
+      }
+    },
+    {
+      "id": "give-it-all-to-me-ai",
+      "effectId": "give-it-all-to-me-ai",
+      "path": "/effects/give-it-all-to-me-ai",
+      "categories": [
+        "dance"
+      ],
+      "featured": false,
+      "swatch": "sky",
+      "icon": "music",
+      "badge": "BEAT",
+      "hashtag": "#giveitalltome",
+      "keywords": [
+        "bass",
+        "drop",
+        "groove",
+        "shoulder",
+        "hiphop",
+        "dance",
+        "抖肩舞",
+        "重低音",
+        "ダンス",
+        "힙합",
+        "baile",
+        "dança"
+      ],
+      "prompt": "Confident hip-hop shoulder-bounce freestyle timed to heavy bass drop, smooth rhythmic head nod and hand groove, neon urban backdrop, vertical 9:16",
+      "title": {
+        "en": "Bass-Drop Groove Dance",
+        "zh_CN": "重低音抖肩卡点舞",
+        "ja": "ベースドロップグルーヴダンス",
+        "ko": "베이스드롭 그루브 댄스",
+        "es": "Baile Groove con Bajos",
+        "pt_BR": "Dança Groove no Grave"
+      },
+      "desc": {
+        "en": "Confident shoulder-bounce choreography on the bass drop",
+        "zh_CN": "踩点重低音的街头抖肩律动舞，出片率超高",
+        "ja": "重低音ビートに合わせたクールなショルダーダンス",
+        "ko": "강한 베이스 드롭에 맞춘 힙합 숄더 바운스 댄스",
+        "es": "Pasos urbanos de hombros al ritmo de graves potentes",
+        "pt_BR": "Passos urbanos de ombro sincronizados no grave pesado"
+      }
+    },
+    {
+      "id": "ai-baby-dance",
+      "effectId": "ai-baby-dance",
+      "path": "/effects/ai-baby-dance",
+      "categories": [
+        "dance"
+      ],
+      "featured": false,
+      "swatch": "butter",
+      "icon": "sparkle",
+      "badge": "CUTE",
+      "hashtag": "#aibaby",
+      "keywords": [
+        "baby",
+        "toddler",
+        "cute",
+        "dance",
+        "family",
+        "giggle",
+        "宝宝",
+        "萌娃",
+        "赤ちゃん",
+        "아기",
+        "bebé",
+        "bebê"
+      ],
+      "prompt": "Joyful giggling baby doing adorable full-body wiggle and wave dance in bright cozy room, soft natural daylight, smooth playful motion, vertical 9:16",
+      "title": {
+        "en": "AI Baby Groove Dance",
+        "zh_CN": "AI 萌娃扭臀跳舞",
+        "ja": "AI ベビーダンス",
+        "ko": "AI 아기 그루브 댄스",
+        "es": "Baile de Bebé con IA",
+        "pt_BR": "Dança de Bebê com IA"
+      },
+      "desc": {
+        "en": "Evergreen cute wiggle & wave dance from 1 baby photo",
+        "zh_CN": "上传清晰萌娃全身照，生成开心挥手扭动的爆款视频",
+        "ja": "赤ちゃんの写真から笑顔あふれるダンス動画を生成",
+        "ko": "아기 사진 한 장으로 사랑스러운 율동 댄스 영상 제작",
+        "es": "Convierte una foto de bebé en un baile tierno y alegre",
+        "pt_BR": "Transforme uma foto de bebê em uma dança super fofa"
+      }
+    },
+    {
+      "id": "leather-jacket-ceo-stage-ai",
+      "effectId": "leather-jacket-ceo-stage-ai",
+      "path": "/effects/leather-jacket-ceo-stage-ai",
+      "categories": [
+        "prank"
+      ],
+      "featured": false,
+      "swatch": "sky",
+      "icon": "film",
+      "badge": "STAGE",
+      "hashtag": "#keynoteceo",
+      "keywords": [
+        "leather",
+        "jacket",
+        "ceo",
+        "keynote",
+        "stage",
+        "tech",
+        "boss",
+        "黑皮衣",
+        "发布会",
+        "登台",
+        "キーノート",
+        "키노트",
+        "escenario",
+        "palco"
+      ],
+      "prompt": "Confident keynote entrance wearing a sleek black leather jacket stepping into glowing arena spotlights, crowd cheering, wide cinematic stage push-in, 9:16",
+      "title": {
+        "en": "Leather Jacket CEO Stage",
+        "zh_CN": "黑皮衣发布会登台大片",
+        "ja": "レザージャケットCEO登壇",
+        "ko": "가죽재킷 CEO 키노트 등장",
+        "es": "Entrada CEO Chaqueta de Cuero",
+        "pt_BR": "Entrada CEO Jaqueta de Couro"
+      },
+      "desc": {
+        "en": "Spotlight tech-keynote entrance in sleek leather style",
+        "zh_CN": "本人自拍一键换黑皮衣，在聚光灯与欢呼声中霸气登台",
+        "ja": "スポットライトを浴びる華麗なキーノート登壇シーン",
+        "ko": "스포트라이트 속 가죽 재킷 키노트 무대 등장 연출",
+        "es": "Entrada triunfal al escenario con estilo de keynote tech",
+        "pt_BR": "Entrada triunfal no palco com estilo keynote de tecnologia"
+      }
+    },
+    {
+      "id": "groomer-vs-dog-ai",
+      "effectId": "groomer-vs-dog-ai",
+      "path": "/effects/groomer-vs-dog-ai",
+      "categories": [
+        "pet",
+        "prank"
+      ],
+      "featured": false,
+      "swatch": "sage",
+      "icon": "paw",
+      "badge": "FUNNY",
+      "hashtag": "#groomervsdog",
+      "keywords": [
+        "dog",
+        "groomer",
+        "bath",
+        "pet",
+        "comedy",
+        "funny",
+        "宠物洗澡",
+        "美容",
+        "トリミング",
+        "미용",
+        "peluquero",
+        "banho"
+      ],
+      "prompt": "Hilarious dramatic reaction of a fluffy dog dodging a bubbly grooming brush with wide comedic eyes, bright pet salon lighting, crisp playful motion, 9:16",
+      "title": {
+        "en": "Groomer vs Dog Comedy",
+        "zh_CN": "宠物美容师 vs 狗狗搞笑",
+        "ja": "トリマー vs 愛犬コメディ",
+        "ko": "애견 미용사 vs 강아지 코미디",
+        "es": "Peluquero vs Perro Comedia",
+        "pt_BR": "Tosador vs Cachorro Comédia"
+      },
+      "desc": {
+        "en": "Playful salon comedy skit from one fluffy pet photo",
+        "zh_CN": "一张狗狗照片生成美容洗护现场的戏精搞笑反应短片",
+        "ja": "愛犬の写真からコミカルなトリミング劇を作成",
+        "ko": "반려견 사진으로 유쾌한 미용실 리액션 숏폼 제작",
+        "es": "Escena cómica de peluquería canina desde una foto",
+        "pt_BR": "Cena cômica de pet shop a partir de uma foto do seu cão"
+      }
+    },
+    {
+      "id": "lion-riding-ai",
+      "effectId": "lion-riding-ai",
+      "path": "/effects/lion-riding-ai",
+      "categories": [
+        "prank"
+      ],
+      "featured": false,
+      "swatch": "butter",
+      "icon": "film",
+      "badge": "EPIC",
+      "hashtag": "#lionriding",
+      "keywords": [
+        "lion",
+        "savanna",
+        "epic",
+        "ride",
+        "cinematic",
+        "骑狮子",
+        "草原",
+        "ライオン",
+        "사자",
+        "león",
+        "leão"
+      ],
+      "prompt": "Confident portrait subject riding a majestic lion striding across a golden sunlit savanna, dust catching warm rays, cinematic tracking shot, vertical 9:16",
+      "title": {
+        "en": "Savanna Lion Riding AI",
+        "zh_CN": "草原骑雄狮大片",
+        "ja": "サバンナライオン騎乗 AI",
+        "ko": "사바나 사자 라이딩 AI",
+        "es": "Montando un León IA",
+        "pt_BR": "Cavalgando um Leão IA"
+      },
+      "desc": {
+        "en": "5-second cinematic savanna lion ride from one photo",
+        "zh_CN": "只需一张照片，生成骑着雄狮漫步阳光草原的电影感大片",
+        "ja": "1枚の写真で黄金のサバンナをライオンと駆ける映像に",
+        "ko": "사진 한 장으로 황금빛 사바나 사자 라이딩 영상 생성",
+        "es": "Video cinematográfico de 5 segundos montando un león",
+        "pt_BR": "Vídeo cinematográfico de 5 segundos montando um leão"
+      }
+    }
+  ],
+  "freeTools": [
+    {
+      "id": "bpm-beat-sync-calculator",
+      "path": "/tools/bpm-beat-sync-calculator",
+      "swatch": "butter",
+      "icon": "music",
+      "badge": "$0",
+      "title": {
+        "en": "BPM Beat-Sync Calculator",
+        "zh_CN": "BPM 音乐卡点计算器",
+        "ja": "BPM ビート同期計算機",
+        "ko": "BPM 비트 싱크 계산기",
+        "es": "Calculadora BPM Beat-Sync",
+        "pt_BR": "Calculadora BPM Beat-Sync"
+      },
+      "desc": {
+        "en": "Tap or detect song BPM for exact TikTok cut timings",
+        "zh_CN": "实时测算音乐节拍，精准对齐短视频卡点切换帧",
+        "ja": "曲のBPMを計測してTikTok編集のカット間隔を算出",
+        "ko": "음악 BPM 측정 및 숏폼 컷 편집 타이밍 자동 계산",
+        "es": "Calcula el BPM exacto para cortes al ritmo en TikTok",
+        "pt_BR": "Calcule o BPM exato para cortes sincronizados no TikTok"
+      }
+    },
+    {
+      "id": "video-frame-extractor",
+      "path": "/tools/video-frame-extractor",
+      "swatch": "sky",
+      "icon": "frame",
+      "badge": "$0",
+      "title": {
+        "en": "Video Frame Extractor",
+        "zh_CN": "高清视频抽帧工具",
+        "ja": "高画質フレーム抽出ツール",
+        "ko": "고화질 비디오 프레임 추출기",
+        "es": "Extractor de Fotogramas",
+        "pt_BR": "Extrator de Frames de Vídeo"
+      },
+      "desc": {
+        "en": "Grab crisp PNG still frames locally in your browser",
+        "zh_CN": "纯本地无损提取视频任意时刻的高清 PNG 封面与底图",
+        "ja": "ブラウザ完結で動画から鮮明なPNG静止画を抽出",
+        "ko": "브라우저에서 바로 선명한 PNG 스틸 프레임 추출",
+        "es": "Extrae fotogramas PNG nítidos directo en tu navegador",
+        "pt_BR": "Extraia frames PNG nítidos localmente no navegador"
+      }
+    },
+    {
+      "id": "meme-gif-maker",
+      "path": "/tools/meme-gif-maker",
+      "swatch": "rose",
+      "icon": "sparkle",
+      "badge": "$0",
+      "title": {
+        "en": "Meme GIF Maker",
+        "zh_CN": "无水印表情包 GIF 制作",
+        "ja": "透かしなしミームGIF作成",
+        "ko": "워터마크 없는 밈 GIF 메이커",
+        "es": "Creador de GIFs de Memes",
+        "pt_BR": "Criador de GIFs de Memes"
+      },
+      "desc": {
+        "en": "Add captions & export watermark-free looping meme GIFs",
+        "zh_CN": "快速加字幕与贴纸，一键导出无水印循环表情包 GIF",
+        "ja": "字幕付きループGIFを透かしなしで即書き出し",
+        "ko": "자막 추가 후 워터마크 없는 루프 밈 GIF 즉시 저장",
+        "es": "Añade texto y exporta GIFs virales sin marca de agua",
+        "pt_BR": "Adicione legendas e exporte GIFs sem marca d'água"
+      }
+    },
+    {
+      "id": "video-to-gif-converter",
+      "path": "/tools/video-to-gif-converter",
+      "swatch": "sage",
+      "icon": "film",
+      "badge": "$0",
+      "title": {
+        "en": "Video to GIF Converter",
+        "zh_CN": "视频转 GIF 转换器",
+        "ja": "動画→GIF 変換ツール",
+        "ko": "비디오 GIF 변환기",
+        "es": "Convertidor de Video a GIF",
+        "pt_BR": "Conversor de Vídeo para GIF"
+      },
+      "desc": {
+        "en": "Trim MP4/WebM clips to lightweight GIFs — 100% private",
+        "zh_CN": "浏览器本地将 MP4/WebM 裁剪转为轻量高清 GIF 动图",
+        "ja": "MP4/WebMをローカル処理で軽量GIFへ安全に変換",
+        "ko": "MP4/WebM 영상을 로컬에서 가벼운 GIF로 빠르게 변환",
+        "es": "Convierte MP4/WebM a GIF ligero 100% en tu navegador",
+        "pt_BR": "Converta MP4/WebM em GIF leve 100% no navegador"
+      }
+    }
+  ],
+  "growthLinks": [
+    {
+      "id": "earn",
+      "path": "/earn",
+      "swatch": "sage",
+      "badge": "FREE",
+      "title": {
+        "en": "Earn Free Credits",
+        "zh_CN": "赚取免费积分",
+        "ja": "無料クレジット獲得",
+        "ko": "무료 크레딧 적립",
+        "es": "Ganar Créditos Gratis",
+        "pt_BR": "Ganhar Créditos Grátis"
+      },
+      "desc": {
+        "en": "Complete quick creator check-ins & tasks",
+        "zh_CN": "参与创作者打卡与任务领取免费生成积分",
+        "ja": "クリエイタータスクで無料生成クレジットを獲得",
+        "ko": "간단한 크리에이터 미션으로 무료 크레딧 적립",
+        "es": "Completa retos rápidos y gana créditos gratis",
+        "pt_BR": "Complete missões rápidas e ganhe créditos grátis"
+      }
+    },
+    {
+      "id": "invite",
+      "path": "/invite",
+      "swatch": "butter",
+      "badge": "+60",
+      "title": {
+        "en": "Invite Friends",
+        "zh_CN": "邀请好友得积分",
+        "ja": "友達招待 (+60)",
+        "ko": "친구 초대 (+60)",
+        "es": "Invitar Amigos (+60)",
+        "pt_BR": "Convidar Amigos (+60)"
+      },
+      "desc": {
+        "en": "+60 Free Credits per friend who joins",
+        "zh_CN": "每邀请 1 位好友加入，解锁 +60 免费积分",
+        "ja": "友達1人招待ごとに +60 無料クレジット",
+        "ko": "친구 초대 시 +60 무료 크레딧 지급",
+        "es": "+60 créditos gratis por cada amigo invitado",
+        "pt_BR": "+60 créditos grátis por amigo convidado"
+      }
+    },
+    {
+      "id": "docs",
+      "path": "https://siuserxiaowei.github.io/angrydance-chrome-extension/",
+      "external": true,
+      "swatch": "sky",
+      "badge": "DOCS",
+      "title": {
+        "en": "Chrome Extension Docs & Open Dataset",
+        "zh_CN": "Chrome 扩展文档与开源趋势数据集",
+        "ja": "拡張機能ドキュメント＆公開データセット",
+        "ko": "확장 프로그램 문서 & 오픈 데이터셋",
+        "es": "Docs de la Extensión y Dataset Abierto",
+        "pt_BR": "Docs da Extensão e Dataset Aberto"
+      },
+      "desc": {
+        "en": "Privacy architecture, shortcuts & CC BY 4.0 dataset",
+        "zh_CN": "零多余权限隐私说明、使用指南与 CC BY 4.0 数据集",
+        "ja": "プライバシー設計・使い方・CC BY 4.0 トレンドデータ",
+        "ko": "최소 권한 보안 구조, 가이드 및 CC BY 4.0 데이터셋",
+        "es": "Arquitectura privada, guía y dataset CC BY 4.0",
+        "pt_BR": "Arquitetura privada, guia e dataset CC BY 4.0"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "deterministicRevision": "2026-11-18+2026-12-03",
+  "license": {
+    "dataset": "CC BY 4.0",
+    "code": "MIT"
+  },
+  "sources": {
+    "measuredTrends": "dataset/public-trends-2026-11.json",
+    "editorialTemplates": "dataset/seasonal-templates-2026-12.json"
+  },
+  "summary": {
+    "measured": {
+      "reportDate": "2026-11-18",
+      "updatedAt": "2026-11-18T00:00:00Z",
+      "totalTrendsScanned": 573,
+      "photoEligibleClusters": 396,
+      "rankedCount": 72,
+      "combined24hDelta": 8060223,
+      "combinedTotalViews": 386196564,
+      "combinedCreatorAccounts": 2554,
+      "directEffectCount": 40,
+      "categoryCounts": {
+        "photo-to-video": 34,
+        "photo-restyle": 21,
+        "dance-motion": 17
+      },
+      "rankingFormula": "24h View Delta + (Active Creator Accounts × 3,000)",
+      "license": "CC BY 4.0"
+    },
+    "editorial": {
+      "version": "2026-12",
+      "editorialDate": "2026-12-03",
+      "templateCount": 12,
+      "badgeCounts": {
+        "Seasonal": 8,
+        "Trending": 1,
+        "Evergreen": 3
+      },
+      "categoryCounts": {
+        "dance": 5,
+        "portrait": 4,
+        "prank": 1,
+        "pet": 2
+      },
+      "license": "CC BY 4.0"
+    }
+  }
+}
